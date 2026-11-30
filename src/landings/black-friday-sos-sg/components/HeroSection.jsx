@@ -4,8 +4,6 @@ import cambridgeLogo from '../../novo-odeljenje/assets/logos/cambridge-logo-whit
 const savremenaGroupLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sos-sg-logo-2027.svg'
 const ministryLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/ministarstvo_prosvete_logo_color_white.png'
 
-const heroBackgroundImage = 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/black_friday_sos_sg_hero_background.png'
-
 function renderHighlightedText(text, highlights = [], className = 'highlight') {
   if (!highlights.length) return text
 
@@ -44,7 +42,7 @@ export function HeroSection() {
           <div className="black-friday-sos-sg-hero__mobile-image-wrap">
             <img
               className="black-friday-sos-sg-hero__mobile-image"
-              src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/black_friday_hero_mob_img.png"
+              src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sos-sg-jos-samo-danas-hero-img-mob.png"
               alt=""
             />
           </div>
@@ -65,8 +63,8 @@ export function HeroSection() {
           <LeadForm
             variant="dark"
             headerTitle="PRIJAVITE SE"
-            headerText="Prijavom rezervišete mesto po povlašćenim uslovima koji važe samo do 30.11., bez obaveze da izvršite upis."
-            headerTextHighlight="povlašćenim uslovima koji važe samo do 30.11."
+            headerText="Prijavom rezervišete mesto po povlašćenim uslovima koji važe još samo danas, bez obaveze da izvršite upis."
+            headerTextHighlight="povlašćenim uslovima koji važe još samo danas"
           />
         </div>
       </div>

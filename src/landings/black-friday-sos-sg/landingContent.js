@@ -9,7 +9,7 @@ export const landingData = {
     title: 'Black Friday popust do 42% na školarinu | Savremena',
     description:
       'Do 30. novembra ostvarite ekskluzivni popust do 42% na školarinu u Savremenoj osnovnoj školi i Savremenoj gimnaziji.',
-    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sos-sg-bf-og1200x628-3.jpg',
+    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/og_bf_sos-sg-jos-danas-1200x628-3.jpg',
   },
   hero: {
     titlePrefix: 'Ovo je',
@@ -17,9 +17,9 @@ export const landingData = {
     titleContinuation: 'u uspešnu budućnost vašeg deteta.',
     subtitle: '',
     paragraphs: [
-      'Dok se mnogi ove nedelje fokusiraju na sniženja i popuste na proizvode, obrazovni sistem Savremene vam poklanja nešto mnogo vrednije – priliku da investirate u budućnost svog deteta. Kroz ekskluzivni popust do 42% koji važi samo do 30.11, dobijate mogućnost da osigurate obrazovanje koje otvara vrata internacionalne budućnosti.',
+      'Dok se mnogi ove nedelje fokusiraju na sniženja i popuste na proizvode, obrazovni sistem Savremene vam poklanja nešto mnogo vrednije – priliku da investirate u budućnost svog deteta. Kroz ekskluzivni popust do 42% koji važi još samo danas, dobijate mogućnost da osigurate obrazovanje koje otvara vrata internacionalne budućnosti.',
     ],
-    paragraphBold: [['obrazovni sistem Savremene', 'ekskluzivni popust do 42%', 'do 30.11']],
+    paragraphBold: [['obrazovni sistem Savremene', 'ekskluzivni popust do 42%', 'još samo danas']],
     skills: [],
     conclusion: '',
   },
