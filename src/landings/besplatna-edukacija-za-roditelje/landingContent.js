@@ -6,14 +6,14 @@ export const parentEducationLandingData = {
   seo: {
     title: 'Besplatna predavanja za roditelje tinejdžera | Savremena gimnazija',
     description: 'Besplatna predavanja za sve roditelje tinejdžera. Sledeće: 9. i 16. decembar u 17h.',
-    ogImageUrl: 'https://www.savremena-gimnazija.edu.rs/wp-content/uploads/2026/11/poceo_je_upis_hero_001.png',
+    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/og_radionica_za_roditelje_1200x628.jpg',
   },
   hero: {
     label: 'Besplatno · otvoreno za sve roditelje',
     title: 'Podrška roditeljima u izazovima adolescencije',
     text: 'Savremena gimnazija organizuje besplatna predavanja i radionice za sve roditelje tinejdžera, bez obzira u koju školu dete ide.',
     event: 'Sledeće predavanje: sreda, 9. decembar, 17.00 · Savremena gimnazija',
-    imageUrl: 'https://www.savremena-gimnazija.edu.rs/wp-content/uploads/2026/11/poceo_je_upis_hero_001.png',
+    imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sg_edukacija_za_roditelje-hero.jpg',
   },
   events: [
     {
@@ -32,7 +32,7 @@ export const parentEducationLandingData = {
       speaker: 'Nemanja Popović',
       role: 'Psiholog, Fakultet Eduka',
       bio: 'Psiholog Nemanja Popović diplomirao je na Filozofskom fakultetu u Novom Sadu. Kroz primenu naučnih metodologija teži unapređenju forenzičke psihologije i strateškoj aplikaciji bihejvioralnih nauka radi povećanja opšte javne bezbednosti. Trenutno je zaposlen na Fakultetu organizacionih studija Eduka kao saradnik u nastavi.',
-      imageUrl: 'https://www.savremena-gimnazija.edu.rs/wp-content/uploads/2026/11/poceo_je_upis_hero_001.png',
+      imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/Nemanja_Popovic.png',
     },
     {
       id: 'drama-free',
@@ -51,7 +51,7 @@ export const parentEducationLandingData = {
       speaker: 'Svetlana Shapovaliants',
       role: 'Sertifikovani kouč, poslovni trener i fasilitator',
       bio: 'Svetlana Shapovaliants je međunarodni izvršni i timski kouč, fasilitator i stručnjak za razvoj liderstva sa više od 25 godina iskustva u radu sa korporacijama. Danas vodi sopstvenu konsultantsku praksu Ancora Imparo i specijalizovana je za sistemsko modelovanje, Clean Language metodologiju i unapređenje timske saradnje bez konflikata.',
-      imageUrl: 'https://www.savremena-gimnazija.edu.rs/wp-content/uploads/2026/11/poceo_je_upis_2.jpg',
+      imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/Svetlana_Shapovaliants.png',
     },
   ],
 }

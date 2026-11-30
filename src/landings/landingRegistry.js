@@ -41,6 +41,7 @@ import { defaultLandingData as softskillsSosSgLandingData } from './softskills-s
 import { PraviTrenutakSosSgLanding } from './pravi-trenutak-sos-sg/PraviTrenutakSosSgLanding'
 import { defaultLandingData as praviTrenutakSosSgLandingData } from './pravi-trenutak-sos-sg/landingContent'
 import { ParentEducationLanding } from './besplatna-edukacija-za-roditelje/ParentEducationLanding'
+import { ParentEducationThankYou } from './besplatna-edukacija-za-roditelje/ParentEducationThankYou'
 import { defaultLandingData as parentEducationLandingData } from './besplatna-edukacija-za-roditelje/landingContent'
 
 export const landingRegistry = {
@@ -156,6 +157,11 @@ export const landingRegistry = {
   },
   [parentEducationLandingData.slug]: {
     component: ParentEducationLanding,
+    fallbackData: parentEducationLandingData,
+    useStaticData: true,
+  },
+  [`${parentEducationLandingData.slug}/hvala`]: {
+    component: ParentEducationThankYou,
     fallbackData: parentEducationLandingData,
     useStaticData: true,
   },

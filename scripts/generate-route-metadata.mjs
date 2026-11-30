@@ -58,6 +58,14 @@ const landingData = [
   praviTrenutakIs,
   praviTrenutakIsSerbian,
   parentEducation,
+  {
+    ...parentEducation,
+    slug: `${parentEducation.slug}/hvala`,
+    seo: {
+      ...parentEducation.seo,
+      title: 'Prijava za predavanje je primljena | Savremena gimnazija',
+    },
+  },
 ]
 
 const defaultTitle = 'Savremena obrazovna grupa'
