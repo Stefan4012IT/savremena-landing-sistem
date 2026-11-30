@@ -3,6 +3,8 @@ import { LeadEventIdField } from '../../components/LeadEventIdField'
 import { pushLeadSubmitToDataLayer } from '../../services/leadEventId'
 import { submitLeadWebhook } from '../../services/leadWebhook'
 import cambridgeLogo from '../black-friday-is/assets/logos/cambridge-logo-white.png'
+import cambridgeLogoColor from '../novo-odeljenje/assets/cambridge-international-logo.webp'
+import ministryLogoColor from '../novo-odeljenje/assets/ministarstvo-prosvete-logo.webp'
 import { parentEducationLandingData } from './landingContent'
 
 const sgLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sg_2026_logo.svg'
@@ -155,8 +157,10 @@ export function ParentEducationLanding({ data = parentEducationLandingData }) {
         <header className="parent-education__header">
           <a href="https://www.savremena-gimnazija.edu.rs" aria-label="Savremena gimnazija"><img src={sgLogo} alt="Savremena gimnazija" /></a>
           <div className="parent-education__credentials" aria-label="Akreditacije">
-            <img src={cambridgeLogo} alt="Cambridge International Education" />
-            <img src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/ministarstvo_prosvete_logo_color_white.png" alt="Ministarstvo prosvete" />
+            <img className="parent-education__credential-logo parent-education__credential-logo--white" src={cambridgeLogo} alt="Cambridge International Education" />
+            <img className="parent-education__credential-logo parent-education__credential-logo--white" src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/ministarstvo_prosvete_logo_color_white.png" alt="Ministarstvo prosvete" />
+            <img className="parent-education__credential-logo parent-education__credential-logo--color" src={cambridgeLogoColor} alt="" aria-hidden="true" />
+            <img className="parent-education__credential-logo parent-education__credential-logo--color" src={ministryLogoColor} alt="" aria-hidden="true" />
           </div>
         </header>
         <div className="parent-education__container parent-education__hero-inner">
@@ -168,6 +172,7 @@ export function ParentEducationLanding({ data = parentEducationLandingData }) {
             <a className="parent-education__button" href={`#${events[0].id}`}>Prijavite se besplatno</a>
           </div>
         </div>
+        <img className="parent-education__hero-mobile-image" src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/edukacija_za_roditelje_hero_img_mob.png" alt="" />
       </section>
       <div className="parent-education__program-area">
         <div className="parent-education__program-main">

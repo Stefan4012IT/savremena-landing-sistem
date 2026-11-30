@@ -14,11 +14,13 @@
   h1, h2, h3 { font-family: 'Red Hat Display', Arial, sans-serif; letter-spacing: -0.035em; }
   &__hero { position: relative; isolation: isolate; min-height: 720px; overflow: hidden; background: #2c080a; color: #082347; }
   &__hero-image { position: absolute; z-index: 0; inset: 0; background-position: right center; background-size: cover; }
+  &__hero-mobile-image { display: none; }
   &__hero::after { display: none; }
   &__header { position: relative; z-index: 2; display: flex; width: min(1160px, calc(100% - 40px)); align-items: center; justify-content: space-between; gap: 24px; margin-inline: auto; padding: 28px 0; }
   &__header img { display: block; width: min(232px, 57vw); height: auto; }
   &__credentials { display: flex; align-items: center; gap: 18px; }
   &__credentials img { width: auto; height: 46px; max-width: 132px; object-fit: contain; }
+  &__credentials .parent-education__credential-logo--color { display: none; }
   &__hero-inner { position: relative; z-index: 2; display: grid; min-height: 610px; align-items: center; padding-block: 64px 116px; }
   &__hero-copy { width: min(640px, 100%); }
   &__eyebrow { display: block; margin: 0 0 5px !important; color: var(--pe-red); font-size: .88rem; font-weight: 850; letter-spacing: .08em; line-height: 1.2; text-transform: uppercase; }
@@ -87,6 +89,16 @@
   &__thank-you .parent-education__button { gap: 10px; margin-top: 12px; }
   &__thank-you-button-icon { display: grid; width: 36px; height: 36px; flex: 0 0 36px; place-items: center; border-radius: 50%; background: #fff; color: #082347; font-size: 32px; line-height: 1; }
 
+  @media (max-width: 991px) {
+    &__hero { min-height: 0; background: #fff url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/edukacija_za-roditelje_hero_backg_mob.jpg') center / cover no-repeat; }
+    &__hero-image { display: none; }
+    &__hero-inner { padding-bottom: 0; }
+    &__hero .parent-education__button { display: none; }
+    &__hero-mobile-image { position: relative; z-index: 2; display: block; width: 100%; max-width: 600px; height: auto; margin: 28px auto 0; }
+    &__credentials .parent-education__credential-logo--white { display: none; }
+    &__credentials .parent-education__credential-logo--color { display: block; }
+  }
+
   @media (max-width: 860px) {
     &__hero { min-height: auto; }
     &__hero-image { position: absolute; inset: 0; min-height: 0; margin: 0; background-position: right center; }
@@ -122,5 +134,9 @@
     &__speaker img { width: 78px; }
     &__registration-panel { padding-inline: 16px; }
     &__sticky { position: fixed; z-index: 30; right: 16px; bottom: 16px; left: 16px; display: flex; min-height: 48px; align-items: center; justify-content: center; border-radius: 999px; background: var(--pe-gold); color: #082347; font-weight: 900; text-decoration: none; box-shadow: 0 12px 32px rgba(0, 0, 0, .24); }
+  }
+
+  @media (max-width: 600px) {
+    &__hero-mobile-image { max-width: 100%; }
   }
 }
