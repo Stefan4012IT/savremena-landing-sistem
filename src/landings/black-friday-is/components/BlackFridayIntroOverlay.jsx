@@ -39,7 +39,11 @@ function drawPixelatedMessage(canvas, textureImage = null, isEnglish = false) {
     maskContext.textBaseline = 'middle'
     const measuredWidth = maskContext.measureText(text).width
     const scaleX = Math.min(1, maxWidth / measuredWidth)
-    const anchorX = (align === 'left' ? messageBoxLeft : messageBoxRight) + anchorOffset
+    const anchorX = align === 'left'
+      ? messageBoxLeft + anchorOffset
+      : align === 'right'
+        ? messageBoxRight + anchorOffset
+        : viewportWidth / 2 + anchorOffset
 
     maskContext.save()
     maskContext.translate(anchorX, centerY)
@@ -52,36 +56,14 @@ function drawPixelatedMessage(canvas, textureImage = null, isEnglish = false) {
     }
   }
 
-  const sideLineSize = isMobile
-    ? Math.min(viewportWidth * 0.15, viewportHeight * 0.075) * 0.9 * 0.92 * 0.9
-    : Math.min(viewportWidth * 0.19, viewportHeight * 0.14) * 0.7
   const blackFridaySize = isMobile
     ? Math.min(viewportWidth * 0.22, viewportHeight * 0.14) * 0.92 * 0.92 * 0.9
     : Math.min(viewportWidth * 0.27, viewportHeight * 0.25) * 0.9
-  const topLineY = viewportHeight * (isMobile ? 0.24 : 0.2)
-  const blackLineY = viewportHeight * (isMobile ? 0.37 : 0.39)
-  const fridayLineY = isMobile
-    ? blackLineY + Math.max(viewportHeight * 0.09, blackFridaySize * 1.04)
-    : viewportHeight * 0.58
-  const actionLineY = isMobile
-    ? fridayLineY + (blackLineY - topLineY)
-    : viewportHeight * 0.78
-  const rightLineOffset = isMobile ? 0 : -76
-  const verticalOffset = isMobile ? viewportHeight / 2 - (topLineY + actionLineY) / 2 : 0
+  const lines = isEnglish ? ['ONLY', 'TODAY'] : ['JOŠ', 'SAMO', 'DANAS']
+  const lineSpacing = Math.max(blackFridaySize * 1.04, viewportHeight * 0.095)
+  const firstLineY = viewportHeight / 2 - (lineSpacing * (lines.length - 1)) / 2
 
-  drawLine(isEnglish ? 'THIS IS NOT' : 'OVO NIJE', sideLineSize, 'left', topLineY + verticalOffset)
-  const blackMetrics = drawLine('BLACK', blackFridaySize, 'left', blackLineY + verticalOffset)
-  drawLine(
-    'FRIDAY',
-    blackFridaySize,
-    isMobile ? 'left' : 'right',
-    fridayLineY + verticalOffset,
-    isMobile
-      ? messageBoxWidth
-      : messageBoxWidth - blackMetrics.firstGlyphWidth + messageBoxWidth * 0.06,
-    isMobile ? blackMetrics.firstGlyphWidth : rightLineOffset,
-  )
-  drawLine(isEnglish ? 'A SALE' : 'AKCIJA', sideLineSize, 'right', actionLineY + verticalOffset, messageBoxWidth, rightLineOffset)
+  lines.forEach((line, index) => drawLine(line, blackFridaySize, 'center', firstLineY + lineSpacing * index))
 
   if (textureImage?.complete && textureImage.naturalWidth > 0) {
     const textureCanvas = document.createElement('canvas')
@@ -271,7 +253,7 @@ export function BlackFridayIntroOverlay() {
       textureImage = image
       redraw()
     }
-    image.src = 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/IS_landing_bf_hero_canvas.webp'
+    image.src = 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_jos_samo_danas_background_hero.webp'
 
     let stopBurst = () => {}
     const focusTimer = window.setTimeout(() => setPhase('focused'), 1200)
@@ -295,7 +277,7 @@ export function BlackFridayIntroOverlay() {
   if (phase === 'done') return null
 
   return (
-    <div className={`black-friday-is-intro-overlay black-friday-is-intro-overlay--${phase}`} role="status" aria-label={isEnglish ? 'This is not a Black Friday sale' : 'Ovo nije Black Friday akcija'}>
+    <div className={`black-friday-is-intro-overlay black-friday-is-intro-overlay--${phase}`} role="status" aria-label={isEnglish ? 'Only today' : 'Još samo danas'}>
       <canvas ref={layerRef} className="black-friday-is-intro-overlay__pixels" aria-hidden="true" />
       <canvas ref={particlesRef} className="black-friday-is-intro-overlay__particles" aria-hidden="true" />
     </div>

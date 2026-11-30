@@ -29,8 +29,8 @@ function EventStrip({ hero, isEnglish, className = '' }) {
 }
 
 function renderCampaignParagraph(paragraph, isEnglish) {
-  const emphasisPattern = isEnglish ? /(38%|30 November)/g : /(38%|30\.11\.)/g
-  const emphasizedParts = new Set(isEnglish ? ['38%', '30 November'] : ['38%', '30.11.'])
+  const emphasisPattern = isEnglish ? /(38%|only today)/g : /(38%|još samo danas)/g
+  const emphasizedParts = new Set(isEnglish ? ['38%', 'only today'] : ['38%', 'još samo danas'])
 
   return paragraph.split(emphasisPattern).map((part, index) => (
     emphasizedParts.has(part)
@@ -79,7 +79,7 @@ export function HeroSection() {
             <img
               className="black-friday-is-hero__mobile-layer-image"
               src={isEnglish
-                ? 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is-black-friday-mob-eng.png'
+                ? 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_jos_samo_danas_img_hero.png'
                 : 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is-black-friday-layer-hero-mob.png'}
               alt=""
             />

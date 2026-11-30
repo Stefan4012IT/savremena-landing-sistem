@@ -130,7 +130,7 @@ export const landingData = {
     eyebrow: '',
     title: 'Do 38% popusta na školarinu – prilika koju ne želite da propustite!',
     text:
-      'Obezbedite svom detetu vrhunsko obrazovanje uz 38% popusta na školarinu do 30.11! International School pruža inspirativno okruženje koje razvija talente, podstiče kreativnost i priprema za akademski i profesionalni uspeh širom sveta.',
+      'Obezbedite svom detetu vrhunsko obrazovanje uz 38% popusta na školarinu još samo danas! International School pruža inspirativno okruženje koje razvija talente, podstiče kreativnost i priprema za akademski i profesionalni uspeh širom sveta.',
   },
   enrollmentHelp: {
     title: 'Imate pitanja ili vam je potrebna pomoć oko upisa?',

@@ -9,8 +9,8 @@ export const defaultDataContent = {
   seo: {
     title: 'Black Friday popust do 38% na školarinu | International School',
     description:
-      'Do 30. novembra ostvarite popust do 38% na školarinu u International Schoolu. Izaberite međunarodno Cambridge obrazovanje za budućnost vašeg deteta.',
-    ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/bf-is-og-1200x628-srb.jpg',
+      'Još samo danas ostvarite popust do 38% na školarinu u International Schoolu. Izaberite međunarodno Cambridge obrazovanje za budućnost vašeg deteta.',
+    ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_og_jos_samo_danas_1200x628-srb.jpg',
   },
   hero: {
     ...baseDataContent.hero,
@@ -21,12 +21,12 @@ export const defaultDataContent = {
       { text: 'budućnost vašeg' },
       { text: 'deteta' },
     ],
-    eventDate: 'DO 30. NOVEMBRA',
+    eventDate: 'JOŠ SAMO DANAS',
     eventDescriptionStart: 'Upišite dete u International School i ostvarite popust do ',
     eventDescriptionEmphasis: '38% na školarinu.',
     copyParagraphs: [
       'Dok se mnogi ove nedelje fokusiraju na sniženja i popuste na proizvode, International School vam nudi nešto mnogo vrednije – priliku da investirate u budućnost svog deteta.',
-      'Kroz ekskluzivni popust do 38%, koji traje samo do 30.11., pružate svom detetu mogućnost da stekne obrazovanje koje ga priprema za najbolje univerzitete i otvara vrata internacionalne budućnosti.',
+      'Kroz ekskluzivni popust do 38%, koji traje još samo danas, pružate svom detetu mogućnost da stekne obrazovanje koje ga priprema za najbolje univerzitete i otvara vrata internacionalne budućnosti.',
       'Ne propustite priliku da obezbedite vrhunsko obrazovanje za srećnu i uspešnu budućnost svog deteta!',
     ],
     titleFirstLine: 'Upis za',
