@@ -48,8 +48,10 @@
   &__details strong { color: var(--pe-gold); font-size: .74rem; font-weight: 900; letter-spacing: .08em; line-height: 1; text-transform: uppercase; }
   &__speaker { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 22px; margin-top: 44px; align-items: start; }
   &__speaker img { width: 112px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+  &__speaker-summary { align-self: center; }
   &__speaker p { margin-top: 10px; font-size: .96rem; }
   &__speaker-name { margin-top: 0 !important; color: var(--pe-red); font-size: 1.15rem !important; font-weight: 900; }
+  &__speaker-bio { grid-column: 1 / -1; }
   &__registration-panel { min-width: 0; padding-top: clamp(72px, 9vw, 128px); background: #fff; }
   &__registration-sticky { position: sticky; top: 24px; padding: clamp(24px, 3.1vw, 38px); border-radius: 24px; background: var(--pe-red); color: #fff; transition: border-radius 220ms ease; }
   &__registration-sticky--at-bottom { border-bottom-right-radius: 0; border-bottom-left-radius: 0; }
@@ -109,7 +111,7 @@
     &__hero { display: block; }
     &__program-area { width: 100%; grid-template-columns: 1fr; gap: 0; }
     &__program-main .parent-education__container { width: min(100% - 40px, 780px); margin-inline: auto; }
-    &__registration-panel { padding: 56px 20px; }
+    &__registration-panel { padding: 0 20px 56px; }
     &__registration-sticky { position: static; width: min(100%, 560px); margin-inline: auto; }
     &__registration-sticky--at-bottom { border-radius: 24px; }
     &__why-grid { grid-template-columns: 1fr; gap: 0; }
@@ -130,10 +132,13 @@
     &__button { width: 100%; margin-top: 24px; }
     &__event { padding-block: 64px; }
     &__event--sand { padding-block: 0; }
-    &__speaker { grid-template-columns: 78px minmax(0, 1fr); gap: 16px; }
+    &__speaker { grid-template-columns: 78px minmax(0, 1fr); gap: 16px; align-items: center; }
     &__speaker img { width: 78px; }
+    &__speaker p { margin-top: 0; }
+    &__speaker-bio { grid-column: 1 / -1; }
     &__registration-panel { padding-inline: 16px; }
-    &__sticky { position: fixed; z-index: 30; right: 16px; bottom: 16px; left: 16px; display: flex; min-height: 48px; align-items: center; justify-content: center; border-radius: 999px; background: var(--pe-gold); color: #082347; font-weight: 900; text-decoration: none; box-shadow: 0 12px 32px rgba(0, 0, 0, .24); }
+    &__sticky { position: fixed; z-index: 30; right: 16px; bottom: 16px; left: 16px; display: flex; min-height: 48px; align-items: center; justify-content: center; border-radius: 999px; background: var(--pe-gold); color: #082347; font-weight: 900; text-decoration: none; box-shadow: 0 12px 32px rgba(0, 0, 0, .24); transition: opacity 180ms ease, transform 180ms ease; }
+    &__sticky--hidden { opacity: 0; pointer-events: none; transform: translateY(18px); }
   }
 
   @media (max-width: 600px) {

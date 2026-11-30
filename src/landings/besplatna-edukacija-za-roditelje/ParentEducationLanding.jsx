@@ -98,7 +98,8 @@ function EventSection({ event, index }) {
           </div>
           <div className="parent-education__speaker">
             <img src={event.imageUrl} alt="" />
-            <div><p className="parent-education__speaker-name">{event.speaker}</p><p>{event.role}</p><p>{event.bio}</p></div>
+            <div className="parent-education__speaker-summary"><p className="parent-education__speaker-name">{event.speaker}</p><p>{event.role}</p></div>
+            <p className="parent-education__speaker-bio">{event.bio}</p>
           </div>
         </div>
       </div>
@@ -136,7 +137,7 @@ function RegistrationPanel({ events, slug }) {
   }, [])
 
   return (
-    <aside ref={panelRef} className="parent-education__registration-panel" aria-label="Prijava za besplatna predavanja">
+    <aside ref={panelRef} id="prijava" className="parent-education__registration-panel" aria-label="Prijava za besplatna predavanja">
       <div ref={cardRef} className={`parent-education__registration-sticky${isAtBottom ? ' parent-education__registration-sticky--at-bottom' : ''}`}>
         <p className="parent-education__form-label">Besplatna prijava</p>
         <h2>Rezervišite svoje mesto</h2>
@@ -149,6 +150,29 @@ function RegistrationPanel({ events, slug }) {
 
 export function ParentEducationLanding({ data = parentEducationLandingData }) {
   const { hero, events, slug } = data
+  const [hideMobileSticky, setHideMobileSticky] = useState(false)
+
+  useEffect(() => {
+    const updateMobileSticky = () => {
+      if (window.innerWidth > 640) {
+        setHideMobileSticky(false)
+        return
+      }
+
+      const pageBottom = window.scrollY + window.innerHeight
+      const isAtPageBottom = pageBottom >= document.documentElement.scrollHeight - 72
+      setHideMobileSticky((current) => current === isAtPageBottom ? current : isAtPageBottom)
+    }
+
+    updateMobileSticky()
+    window.addEventListener('scroll', updateMobileSticky, { passive: true })
+    window.addEventListener('resize', updateMobileSticky)
+
+    return () => {
+      window.removeEventListener('scroll', updateMobileSticky)
+      window.removeEventListener('resize', updateMobileSticky)
+    }
+  }, [])
 
   return (
     <main className="parent-education">
@@ -196,7 +220,7 @@ export function ParentEducationLanding({ data = parentEducationLandingData }) {
           <a href="tel:+381114011223">011/4011-223</a>
         </div>
       </footer>
-      <a className="parent-education__sticky" href={`#${events[0].id}`}>Prijavite se besplatno</a>
+      <a className={`parent-education__sticky${hideMobileSticky ? ' parent-education__sticky--hidden' : ''}`} href="#prijava">Prijavite se besplatno</a>
     </main>
   )
 }
