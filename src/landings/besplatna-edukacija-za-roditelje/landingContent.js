@@ -36,7 +36,7 @@ export const parentEducationLandingData = {
     },
     {
       id: 'drama-free',
-      label: 'Bolje razumevanje zahtevnog odnosa',
+      label: 'Radionica za bolje razumevanje zahtevnog odnosa',
       title: '#DramaFree: od napetosti do povezanosti',
       text: 'Adolescencija donosi intenzivne emocije i nove izazove, i mladima i roditeljima. Na predstojećoj radionici u okviru ove inicijative Svetlana Shapovaliants, autorka knjige i pristupa #DramaFree, govori o tome kako da u trenucima napetosti bolje razumemo sebe i svoje dete i izađemo iz kruga međusobnog optuživanja.',
       takeaways: [

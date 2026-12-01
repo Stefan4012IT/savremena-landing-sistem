@@ -152,6 +152,13 @@ export function ParentEducationLanding({ data = parentEducationLandingData }) {
   const { hero, events, slug } = data
   const [hideMobileSticky, setHideMobileSticky] = useState(false)
 
+  function handleFinalCtaClick(event) {
+    if (window.innerWidth >= 992) return
+
+    event.preventDefault()
+    document.getElementById('prijava')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+
   useEffect(() => {
     const updateMobileSticky = () => {
       if (window.innerWidth > 640) {
@@ -209,7 +216,7 @@ export function ParentEducationLanding({ data = parentEducationLandingData }) {
         </div>
         <RegistrationPanel events={events} slug={slug} />
       </div>
-      <section className="parent-education__final"><div className="parent-education__container"><h2>Zajedno kroz izazove adolescencije.</h2><p>Informišite se, učite i pronađite podršku za izazove savremenog roditeljstva.</p><a className="parent-education__button parent-education__button--light" href={`#${events[0].id}`}>Prijavite se besplatno</a></div></section>
+      <section className="parent-education__final"><div className="parent-education__container"><h2>Zajedno kroz izazove adolescencije.</h2><p>Informišite se, učite i pronađite podršku za izazove savremenog roditeljstva.</p><a className="parent-education__button parent-education__button--light" href={`#${events[0].id}`} onClick={handleFinalCtaClick}>Prijavite se besplatno</a></div></section>
       <footer className="parent-education__footer">
         <a href="https://www.savremena-gimnazija.edu.rs" aria-label="Savremena gimnazija">
           <img src={footerLogo} alt="Savremena gimnazija" />
