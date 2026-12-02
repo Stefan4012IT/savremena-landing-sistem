@@ -11,7 +11,7 @@ const eventCopy = {
     ],
     date: '5. decembar',
     time: '11:00',
-    location: 'Terazije 3, Beograd',
+    location: 'Terazije 23, Beograd',
     agendaLabel: 'Program događaja',
     agenda: [
       {
@@ -51,7 +51,7 @@ const eventCopy = {
     ],
     date: '5 December',
     time: '11:00',
-    location: 'Terazije 3, Belgrade',
+    location: 'Terazije 23, Belgrade',
     agendaLabel: 'Event programme',
     agenda: [
       {
