@@ -7,6 +7,7 @@ type ParentEducationLeadPayload = {
   event: string
   consent: boolean
   lead_event_id?: string
+  page_url?: string
 }
 
 export async function sendParentEducationLeadToGoogleSheets(payload: ParentEducationLeadPayload) {
@@ -30,6 +31,7 @@ export async function sendParentEducationLeadToGoogleSheets(payload: ParentEduca
         event: payload.event,
         consent: payload.consent,
         lead_event_id: payload.lead_event_id ?? '',
+        source_url: payload.page_url ?? '',
       },
     }),
     signal: AbortSignal.timeout(5000),

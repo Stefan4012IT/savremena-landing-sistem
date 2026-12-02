@@ -1,6 +1,8 @@
 const SHEET_NAME = 'Form Responses 1';
 const SPREADSHEET_ID_PROPERTY = 'PARENT_EDUCATION_SHEET_ID';
 const SECRET_PROPERTY = 'PARENT_EDUCATION_WEBHOOK_SECRET';
+const LEAD_EVENT_ID_COLUMN = 8;
+const SOURCE_COLUMN = 9;
 
 const HEADERS = [
   'Timestamp',
@@ -54,6 +56,7 @@ function doPost(event) {
         String(lead.event || ''),
         'Da',
         eventId,
+        String(lead.source_url || ''),
       ]);
 
       return json({ success: true });
@@ -71,10 +74,16 @@ function getSheet(spreadsheetId) {
   const sheet = spreadsheet.getSheetByName(SHEET_NAME) || spreadsheet.insertSheet(SHEET_NAME);
 
   if (sheet.getLastRow() === 0) {
-    sheet.appendRow([...HEADERS, 'Lead event ID']);
+    sheet.appendRow([...HEADERS, 'Lead event ID', 'Source']);
     sheet.setFrozenRows(1);
-  } else if (!sheet.getRange(1, 8).getValue()) {
-    sheet.getRange(1, 8).setValue('Lead event ID');
+  } else {
+    if (!sheet.getRange(1, LEAD_EVENT_ID_COLUMN).getValue()) {
+      sheet.getRange(1, LEAD_EVENT_ID_COLUMN).setValue('Lead event ID');
+    }
+
+    if (!sheet.getRange(1, SOURCE_COLUMN).getValue()) {
+      sheet.getRange(1, SOURCE_COLUMN).setValue('Source');
+    }
   }
 
   return sheet;
@@ -84,8 +93,7 @@ function hasLeadEventId(sheet, eventId) {
   const lastRow = sheet.getLastRow();
   if (lastRow < 2) return false;
 
-  const leadEventColumn = sheet.getLastColumn();
-  const eventIds = sheet.getRange(2, leadEventColumn, lastRow - 1, 1).getValues().flat();
+  const eventIds = sheet.getRange(2, LEAD_EVENT_ID_COLUMN, lastRow - 1, 1).getValues().flat();
   return eventIds.includes(eventId);
 }
 
