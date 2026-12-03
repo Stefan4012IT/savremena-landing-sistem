@@ -6,6 +6,7 @@ type ParentEducationLeadPayload = {
   'area-code': string
   event: string
   consent: boolean
+  seg_student?: boolean
   lead_event_id?: string
   page_url?: string
 }
@@ -30,6 +31,7 @@ export async function sendParentEducationLeadToGoogleSheets(payload: ParentEduca
         area_code: payload['area-code'],
         event: payload.event,
         consent: payload.consent,
+        seg_student: payload.seg_student ?? false,
         lead_event_id: payload.lead_event_id ?? '',
         source_url: payload.page_url ?? '',
       },

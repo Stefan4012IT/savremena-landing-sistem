@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { LeadEventIdField } from '../../components/LeadEventIdField'
-import { pushLeadSubmitToDataLayer } from '../../services/leadEventId'
+import { createLeadEventId, pushLeadSubmitToDataLayer } from '../../services/leadEventId'
 import { submitLeadWebhook } from '../../services/leadWebhook'
 import cambridgeLogo from '../black-friday-is/assets/logos/cambridge-logo-white.png'
 import cambridgeLogoColor from '../novo-odeljenje/assets/cambridge-international-logo.webp'
@@ -30,20 +30,24 @@ function EventForm({ events, slug }) {
     setMessage('')
 
     try {
+      // Each workshop registration needs its own ID so the Sheet can keep both entries.
+      const submissionLeadEventId = createLeadEventId()
+
       await submitLeadWebhook({
         name: formData.get('name'),
         email: formData.get('email'),
         phoneNumber: formData.get('phone'),
         event: formData.get('event'),
         consent: Boolean(formData.get('consent')),
+        segStudent: Boolean(formData.get('seg_student')),
         institution: 'sg',
         formName,
         landingSlug: slug,
-        leadEventId: formData.get('lead_event_id'),
+        leadEventId: submissionLeadEventId,
         website: formData.get('website'),
         pageUrl: window.location.href,
       })
-      pushLeadSubmitToDataLayer(formData.get('lead_event_id'), { institution: 'sg', formName, landingSlug: slug })
+      pushLeadSubmitToDataLayer(submissionLeadEventId, { institution: 'sg', formName, landingSlug: slug })
       sessionStorage.setItem('parent-education-event', String(formData.get('event') || ''))
       window.location.assign('/besplatna-edukacija-za-roditelje/hvala')
     } catch (error) {
@@ -67,6 +71,7 @@ function EventForm({ events, slug }) {
       <input name="name" placeholder="Ime i prezime" autoComplete="name" required />
       <input name="email" type="email" placeholder="E-mail" autoComplete="email" required />
       <input name="phone" type="tel" placeholder="Telefon (opciono, za SMS podsetnik)" autoComplete="tel" />
+      <label className="parent-education__check"><input name="seg_student" type="checkbox" /><span>Moje dete je učenik jedne od škola Savremena Education Group.</span></label>
       <label className="parent-education__check"><input name="consent" type="checkbox" required /><span>Saglasan/na sam da Savremena gimnazija obrađuje moje podatke radi organizacije predavanja, slanja potvrde i podsetnika, u skladu sa <a href="https://www.savremena-gimnazija.edu.rs/privatnost-korisnika/" target="_blank" rel="noreferrer">Politikom privatnosti</a>.</span></label>
       {status === 'error' ? <p className="parent-education__form-error" role="alert">{message}</p> : null}
       <button type="submit" disabled={status === 'submitting'}>{status === 'submitting' ? 'Slanje...' : 'Prijavite se besplatno'}</button>

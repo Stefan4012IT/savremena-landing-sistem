@@ -15,13 +15,13 @@ export function normalizeLeadAffiliation(institution = '') {
   return 'SG'
 }
 
-function generateLeadEventId() {
+export function createLeadEventId() {
   return `ld_${Date.now()}_${Math.random().toString(36).slice(2, 10)}`
 }
 
 export function getLeadEventId() {
   if (!leadEventId) {
-    leadEventId = generateLeadEventId()
+    leadEventId = createLeadEventId()
   }
 
   return leadEventId

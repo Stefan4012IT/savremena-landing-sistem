@@ -88,6 +88,7 @@ function validateLeadPayload(body: Record<string, unknown>) {
   const parentEducationLanding = isParentEducationLanding(landingSlug)
   const eventName = sanitizeText(body.event, 240)
   const consent = body.consent === true || body.consent === 'true' || body.consent === 'on'
+  const segStudent = body.seg_student === true || body.segStudent === true || body.seg_student === 'true' || body.segStudent === 'true' || body.seg_student === 'on' || body.segStudent === 'on'
   const validLeadEventId = /^ld_\d{10,13}_[a-z0-9]{4,16}$/.test(leadEventId) ? leadEventId : ''
   const minChildAge = isOpenDaySecondaryLanding(landingSlug) ? 5 : 4
   const maxChildAge = isOpenDaySecondaryLanding(landingSlug) ? 19 : 20
@@ -185,6 +186,7 @@ function validateLeadPayload(body: Record<string, unknown>) {
       page_url: pageUrl,
       event: eventName,
       consent,
+      seg_student: segStudent,
     },
   }
 }
@@ -246,6 +248,7 @@ export default {
       validation.sanitizedData.email,
       validation.sanitizedData['phone-number'],
       validation.sanitizedData.institution,
+      validation.sanitizedData.event,
     ].join(':')
 
     if (isDuplicate(dedupeKey)) {

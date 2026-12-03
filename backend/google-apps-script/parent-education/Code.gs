@@ -3,6 +3,7 @@ const SPREADSHEET_ID_PROPERTY = 'PARENT_EDUCATION_SHEET_ID';
 const SECRET_PROPERTY = 'PARENT_EDUCATION_WEBHOOK_SECRET';
 const LEAD_EVENT_ID_COLUMN = 8;
 const SOURCE_COLUMN = 9;
+const SEG_STUDENT_COLUMN = 10;
 
 const HEADERS = [
   'Timestamp',
@@ -57,6 +58,7 @@ function doPost(event) {
         'Da',
         eventId,
         String(lead.source_url || ''),
+        lead.seg_student ? 'Da' : 'Ne',
       ]);
 
       return json({ success: true });
@@ -74,7 +76,7 @@ function getSheet(spreadsheetId) {
   const sheet = spreadsheet.getSheetByName(SHEET_NAME) || spreadsheet.insertSheet(SHEET_NAME);
 
   if (sheet.getLastRow() === 0) {
-    sheet.appendRow([...HEADERS, 'Lead event ID', 'Source']);
+    sheet.appendRow([...HEADERS, 'Lead event ID', 'Source', 'Dete je učenik Savremena Education Group']);
     sheet.setFrozenRows(1);
   } else {
     if (!sheet.getRange(1, LEAD_EVENT_ID_COLUMN).getValue()) {
@@ -83,6 +85,10 @@ function getSheet(spreadsheetId) {
 
     if (!sheet.getRange(1, SOURCE_COLUMN).getValue()) {
       sheet.getRange(1, SOURCE_COLUMN).setValue('Source');
+    }
+
+    if (!sheet.getRange(1, SEG_STUDENT_COLUMN).getValue()) {
+      sheet.getRange(1, SEG_STUDENT_COLUMN).setValue('Dete je učenik Savremena Education Group');
     }
   }
 

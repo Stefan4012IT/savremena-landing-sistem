@@ -15,6 +15,7 @@ Skripta upisuje u tab `Form Responses 1` sledeće kolone, prema postojećem Shee
 7. Saglasan/saglasna
 8. Lead event ID (skrivena tehnička kolona za sprečavanje duplikata)
 9. Source (puni URL stranice sa koje je poslata prijava, uključujući UTM parametre)
+10. Dete je učenik Savremena Education Group (Da/Ne)
 
 Ako se tab već zove drugačije, promeniti `SHEET_NAME` u `Code.gs` pre deploya.
 
