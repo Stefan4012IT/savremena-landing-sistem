@@ -7,15 +7,10 @@
   }
 
   &__heading {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    column-gap: clamp(32px, 7vw, 128px);
-    row-gap: 12px;
-    align-items: start;
+    display: block;
   }
 
   &__heading > p {
-    grid-column: 1 / -1;
     margin: 0;
     color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
@@ -31,19 +26,15 @@
   }
 
   &__heading > div p {
-    margin: 0;
+    max-width: none;
+    margin: 20px 0 0;
     color: var(--color-text);
-    font-size: clamp(0.9rem, 1vw, 1.05rem);
-    font-weight: 800;
-    line-height: 1.14;
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    line-height: 1.45;
   }
 
   &__heading > div p + p {
     margin-top: 18px;
-    border-left: 3px solid #ffa707;
-    padding-left: 14px;
-    color: #082347;
-    font-weight: 800;
   }
 
   &__grid {

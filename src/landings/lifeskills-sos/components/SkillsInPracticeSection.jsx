@@ -12,8 +12,7 @@ export function SkillsInPracticeSection() {
           <p>{skillsInPractice.eyebrow}</p>
           <h2>{skillsInPractice.title}</h2>
           <div>
-            <p>{skillsInPractice.intro}</p>
-            {skillsInPractice.conclusion ? <p>{skillsInPractice.conclusion}</p> : null}
+            {skillsInPractice.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
         </header>
 

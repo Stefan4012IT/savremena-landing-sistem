@@ -16,12 +16,12 @@ export const landingData = {
       'U Savremenoj osnovnoj školi vaše dete stiče mnogo više od akademskog znanja – razvija samostalnost, snalažljivost i veštine za ceo život.',
     ],
     skills: [
-      'Kulinarstvo i zdrava ishrana',
-      'Praktične veštine i samostalnost',
-      'Finansijska pismenost',
-      'Zdravlje, bezbednost i prva pomoć',
-      'Emocionalna inteligencija i lični razvoj',
-      'Umetnost i kreativnost',
+      'Uče da kuvaju i pripremaju obroke',
+      'Uče da šiju i ušivaju dugmad',
+      'Uče da upravljaju džeparcem i štede',
+      'Uče da pruže prvu pomoć',
+      'Uče da obavljaju sitne kućne popravke',
+      'Uče da zasade biljku ili drvo',
     ],
     conclusion: 'Prijave traju do 18.12. Uz prijavu za upis u Savremenu ostvarujete pravo na Life Skills program potpuno besplatno.',
   },
@@ -76,8 +76,12 @@ export const landingData = {
   skillsInPractice: {
     eyebrow: 'Jedinstveni Life Skills program',
     title: 'Od znanja do važnih životnih veština',
-    intro: 'Od pripreme prvog samostalnog obroka do upravljanja novcem, od brige o zdravlju do razvijanja samopouzdanja – kroz jedinstveni Life Skills program Savremene osnovne škole učenici stiču praktična znanja i veštine koje će im koristiti tokom celog života.',
-    conclusion: '',
+    paragraphs: [
+      'Dajte svom detetu prednost koju će imati celog života.',
+      'Od pripreme obroka i upravljanja novcem do samostalnog donošenja odluka – Life Skills program omogućava deci da već tokom osnovne škole savladaju veštine koje će im biti potrebne u odraslom dobu.',
+      'Iskoristite priliku do 18.12. i obezbedite svom detetu besplatan Life Skills program vredan preko 2.000 evra, uz popust na školarinu do 40%.',
+      'Napravite važan korak za budućnost svog deteta već danas.',
+    ],
     items: [
       {
         title: 'Prvi samostalno pripremljen obrok. Zdrave navike za ceo život.',
@@ -283,7 +287,7 @@ export const landingData = {
   },
   enrollmentCta: {
     eyebrow: 'Upis 2027/28. je počeo',
-    title: 'Vrhunsko obrazovanje i Life Skills za sigurnu budućnost.',
+    title: 'Dajte svom detetu prednost koju će imati celog života.',
     text: 'U Savremenoj osnovnoj školi vaše dete stiče znanje, samopouzdanje i praktične životne veštine: uči da razmišlja samostalno, sarađuje, komunicira i donosi odluke.',
     highlight: 'Uz popust na školarinu do 40% dobijate i besplatan Life Skills program. Obezbedite svom detetu najkvalitetnije školovanje i veštine za sigurnu budućnost. Prijave traju do 18.12.',
     signature: 'Savremena osnovna škola. Više od znanja.',
