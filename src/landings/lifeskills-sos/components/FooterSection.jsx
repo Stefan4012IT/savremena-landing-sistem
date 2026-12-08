@@ -1,4 +1,4 @@
-import sosLogo from '../../malo-mesta/assets/sos_logo_1.svg'
+const sosLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sos_logo_2027_white-horizontal.svg'
 
 const school = {
   name: 'Savremena osnovna škola',

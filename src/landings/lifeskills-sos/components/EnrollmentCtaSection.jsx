@@ -10,7 +10,6 @@ export function EnrollmentCtaSection() {
     <section className="lifeskills-sos-enrollment-cta">
       <div className="lifeskills-sos-enrollment-cta__inner">
         <div className="lifeskills-sos-enrollment-cta__content">
-          <p className="lifeskills-sos-enrollment-cta__eyebrow">{enrollmentCta.eyebrow}</p>
           <h2>{enrollmentCta.title}</h2>
           <p>{enrollmentCta.text}</p>
           <p className="lifeskills-sos-enrollment-cta__highlight">{enrollmentCta.highlight}</p>

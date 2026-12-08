@@ -1,10 +1,10 @@
 import { LeadForm } from './LeadForm'
 import { useLandingData } from '../useLandingData'
 import cambridgeLogo from '../../novo-odeljenje/assets/logos/cambridge-logo-white.png'
-import sosLogo from '../../malo-mesta/assets/sos_logo_1.svg'
 
 const heroImage = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskill_hero_img_1.1.png'
 const heroImageMobile = heroImage
+const sosLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/SOS_horizontalni.svg'
 
 export function HeroSection() {
   const { hero } = useLandingData()

@@ -282,13 +282,13 @@ export const landingData = {
     phoneSecondary: '062/191-80-56',
     contactSuffix: 'ili popunite prijavu, a mi ćemo vas pozvati.',
     closing: 'Uspešna akademska budućnost vašeg deteta počinje jednim pozivom!',
-    advisorImageUrl: 'https://www.savremena-gimnazija.edu.rs/wp-content/uploads/2026/06/sg-katarina-petrovic.jpg',
+    advisorImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/seg-katarina-petrovic.jpg',
   },
   enrollmentCta: {
     eyebrow: 'Upis 2027/28. je počeo',
     title: 'Vrhunsko obrazovanje i Life Skills za sigurnu budućnost.',
     text: 'U Savremenoj osnovnoj školi vaše dete stiče znanje, samopouzdanje i praktične životne veštine: uči da razmišlja samostalno, sarađuje, komunicira i donosi odluke.',
-    highlight: 'Uz popust na školarinu do 40% dobijate i besplatan Life Skills program. Obezbedite svom detetu najkvalitetnije školovanje i veštine za sigurnu budućnost.',
+    highlight: 'Uz popust na školarinu do 40% dobijate i besplatan Life Skills program. Obezbedite svom detetu najkvalitetnije školovanje i veštine za sigurnu budućnost. Prijave traju do 18.12.',
     signature: 'Savremena osnovna škola. Više od znanja.',
   },
   leadForm: {
