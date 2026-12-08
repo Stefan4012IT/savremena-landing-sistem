@@ -286,7 +286,7 @@ export const landingData = {
     advisorImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/seg-katarina-petrovic.jpg',
   },
   enrollmentCta: {
-    eyebrow: 'Upis 2027/28. je počeo',
+    eyebrow: 'Poklon za vaše dete za prijave do 18.12.',
     title: 'Dajte svom detetu prednost koju će imati celog života.',
     text: [
       'Od pripreme obroka i upravljanja novcem do samostalnog donošenja odluka – Life Skills program omogućava deci da već tokom osnovne škole savladaju veštine koje će im biti potrebne u odraslom dobu.',

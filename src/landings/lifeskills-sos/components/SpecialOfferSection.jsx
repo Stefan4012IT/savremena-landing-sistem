@@ -11,7 +11,6 @@ export function SpecialOfferSection() {
     <section className="lifeskills-sos-special-offer">
       <div className="lifeskills-sos-special-offer__box">
         <div>
-          <p className="lifeskills-sos-special-offer__eyebrow">{lifeSkillsGift.eyebrow}</p>
           <h2>{lifeSkillsGift.title}</h2>
           {lifeSkillsGift.deadline ? <p className="lifeskills-sos-special-offer__deadline">{lifeSkillsGift.deadline}</p> : null}
         </div>
