@@ -13,7 +13,7 @@
   position: relative;
   overflow: visible;
   padding: clamp(32px, 5vw, 72px) 0 0;
-  background: #ffa707 url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_sos_hero_background_001.jpg') right center / cover no-repeat;
+  background: #ffa707 url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_sos_hero_background_002-1.jpg') right center / cover no-repeat;
   color: #ffffff;
   --hero-content-left: max(var(--landing-container-padding), calc((100% - var(--landing-container-max)) / 2));
 
@@ -119,6 +119,10 @@
 
   &__copy p + p {
     margin-top: 14px;
+  }
+
+  &__mobile-image {
+    display: none;
   }
 
   &__skills {
@@ -331,6 +335,21 @@
   }
 }
 
+@media (max-width: 992px) {
+  .lifeskills-sos-hero {
+    background-image: url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_sos_hero_background_mob_001.jpg');
+
+    &__mobile-image {
+      display: block;
+      width: calc(100% + (var(--landing-container-padding) * 2));
+      max-width: none;
+      height: auto;
+      margin: 24px calc(var(--landing-container-padding) * -1) 0;
+      object-fit: contain;
+    }
+  }
+}
+
 @media (min-width: 1700px) and (max-width: 1920px) {
   .lifeskills-sos-hero__visual-wrap {
     width: min(920px, 72vw);
@@ -347,13 +366,24 @@
   }
 }
 
-@media (min-width: 1200px) and (max-width: 1439px) {
+@media (min-width: 1441px) and (max-width: 1919px) {
+  .lifeskills-sos-hero__copy {
+    max-width: 500px;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1440px) {
   .lifeskills-sos-hero__visual-wrap {
     width: min(720px, 72vw);
   }
 
   .lifeskills-sos-hero__content {
     width: min(50%, 820px);
+  }
+
+  .lifeskills-sos-hero__copy,
+  .lifeskills-sos-hero__conclusion {
+    max-width: 400px;
   }
 
   .lifeskills-sos-hero__inner {

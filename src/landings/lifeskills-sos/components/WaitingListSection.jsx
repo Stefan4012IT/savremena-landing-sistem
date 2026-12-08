@@ -17,7 +17,7 @@ export function WaitingListSection() {
         </div>
         <div className="lifeskills-sos-waiting-list__image">
           <img
-            src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/malo-mesta-waiting-list_img_1.jpg"
+            src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskils_intro_img_001.jpg"
             alt="Učenici Savremene osnovne škole"
           />
         </div>

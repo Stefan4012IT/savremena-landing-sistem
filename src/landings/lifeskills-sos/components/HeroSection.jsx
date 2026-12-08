@@ -31,6 +31,12 @@ export function HeroSection() {
           <div className="lifeskills-sos-hero__copy">
             {hero.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
+          <img
+            className="lifeskills-sos-hero__mobile-image"
+            src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_sos_hero_img_mob_002.png"
+            alt=""
+            aria-hidden="true"
+          />
           <div className="lifeskills-sos-hero__skills" aria-label="Veštine koje razvijamo">
             {hero.skills.map((skill) => <span key={skill}>{skill}</span>)}
           </div>
