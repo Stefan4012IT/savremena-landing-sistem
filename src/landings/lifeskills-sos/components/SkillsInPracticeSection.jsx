@@ -12,7 +12,11 @@ export function SkillsInPracticeSection() {
           <p>{skillsInPractice.eyebrow}</p>
           <h2>{skillsInPractice.title}</h2>
           <div>
-            {skillsInPractice.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+            {skillsInPractice.paragraphs.map((paragraph, index) => (
+              <p className={index === 2 ? 'lifeskills-sos-skills-practice__highlight' : undefined} key={paragraph}>
+                {paragraph}
+              </p>
+            ))}
           </div>
         </header>
 
