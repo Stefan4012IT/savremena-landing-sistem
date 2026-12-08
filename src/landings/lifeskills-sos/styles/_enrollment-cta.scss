@@ -57,6 +57,10 @@
     text-transform: uppercase;
   }
 
+  &__content > p.lifeskills-sos-enrollment-cta__offer-copy {
+    font-weight: 900;
+  }
+
   &__form-panel {
     border-radius: 24px;
     padding: clamp(20px, 2vw, 28px);

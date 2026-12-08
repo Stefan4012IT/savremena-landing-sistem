@@ -11,8 +11,13 @@ export function EnrollmentCtaSection() {
       <div className="lifeskills-sos-enrollment-cta__inner">
         <div className="lifeskills-sos-enrollment-cta__content">
           <h2>{enrollmentCta.title}</h2>
-          <p>{enrollmentCta.text}</p>
-          <p className="lifeskills-sos-enrollment-cta__highlight">{enrollmentCta.highlight}</p>
+          {Array.isArray(enrollmentCta.text)
+            ? enrollmentCta.text.map((paragraph, index) => (
+                <p className={index === 2 ? 'lifeskills-sos-enrollment-cta__offer-copy' : undefined} key={paragraph}>
+                  {paragraph}
+                </p>
+              ))
+            : <p>{enrollmentCta.text}</p>}
           <p className="lifeskills-sos-enrollment-cta__signature">{enrollmentCta.signature}</p>
         </div>
         <div className="lifeskills-sos-enrollment-cta__form-panel" id="prijava-lifeskills">
