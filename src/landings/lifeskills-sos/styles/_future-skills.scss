@@ -16,7 +16,7 @@
 
   &__eyebrow {
     margin: 0 0 12px;
-    color: var(--color-muted);
+    color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     font-weight: 800;
     letter-spacing: 0;
@@ -26,7 +26,7 @@
   h2,
   h3 {
     margin: 0;
-    color: #07080c;
+    color: #082347;
     line-height: 1.05;
   }
 
@@ -101,7 +101,7 @@
 
   &__chart-title {
     margin: 0 0 24px;
-    color: #07080c;
+    color: #082347;
     font-size: clamp(1.05rem, 1.2vw, 1.18rem);
     font-weight: 800;
   }
@@ -190,7 +190,7 @@
 
   &__stat--light {
     color: #ffffff;
-    background: #981313;
+    background: #a90729;
   }
 
   &__wef-stats &__stat--light {
@@ -230,9 +230,9 @@
   &__transition {
     max-width: 970px;
     margin: clamp(36px, 5vw, 66px) 0;
-    border-left: 4px solid #ffcc0c;
+    border-left: 4px solid #ffa707;
     padding-left: 14px;
-    color: #07080c;
+    color: #082347;
     font-weight: 700;
   }
 
@@ -242,7 +242,7 @@
     gap: clamp(28px, 4vw, 64px);
     padding: clamp(28px, 5vw, 68px);
     color: #ffffff;
-    background: #981313;
+    background: #a90729;
     border-radius: 34px;
   }
 

@@ -1,7 +1,7 @@
 .lifeskills-sos-enrollment-cta {
   padding-top: clamp(56px, 6vw, 96px);
   background: #ffffff;
-  color: #07080c;
+  color: #082347;
 
   &__inner {
     display: grid;
@@ -18,7 +18,7 @@
 
   &__eyebrow {
     margin: 0 0 16px;
-    color: #981313;
+    color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     font-weight: 900;
     text-transform: uppercase;
@@ -26,7 +26,7 @@
 
   h2 {
     margin: 0;
-    color: #07080c;
+    color: #082347;
     font-size: clamp(2rem, 4vw, 4rem);
     line-height: 1.05;
   }
@@ -39,23 +39,28 @@
   }
 
   &__content > p.lifeskills-sos-enrollment-cta__highlight {
-    border-left: 4px solid #ffcc0c;
+    border-left: 4px solid #ffa707;
     padding-left: 16px;
-    color: #07080c;
+    color: #082347;
     font-weight: 850;
   }
 
   &__content > p.lifeskills-sos-enrollment-cta__signature {
-    color: #981313;
+    display: inline-flex;
+    border-radius: 999px;
+    padding: 10px 18px;
+    background: #092f68;
+    color: #ffffff;
     font-weight: 900;
     letter-spacing: 0.02em;
+    line-height: 1.15;
     text-transform: uppercase;
   }
 
   &__form-panel {
     border-radius: 24px;
     padding: clamp(20px, 2vw, 28px);
-    background: #981313;
+    background: #092f68;
     color: #ffffff;
   }
 
@@ -91,8 +96,8 @@
     justify-self: center;
     margin-top: 0;
     padding: 8px 16px;
-    background: #ffcc0c;
-    color: #07080c;
+    background: #ffa707;
+    color: #082347;
     color: #ffffff;
   }
 }

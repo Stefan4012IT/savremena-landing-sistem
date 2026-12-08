@@ -42,7 +42,7 @@ export function HeroSection() {
         </div>
       </div>
       <div className="lifeskills-sos-hero__form-panel" id="prijava">
-        <LeadForm introText="Saznajte više o programu i obezbedite detetu obrazovanje za budućnost." />
+        <LeadForm introText="Svi koji se prijave do 18.12. dobijaju besplatan Life Skills program u vrednosti od 2.000 evra." />
       </div>
     </section>
   )

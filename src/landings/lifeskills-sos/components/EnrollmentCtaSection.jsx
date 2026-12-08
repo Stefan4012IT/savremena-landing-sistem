@@ -16,7 +16,7 @@ export function EnrollmentCtaSection() {
           <p className="lifeskills-sos-enrollment-cta__signature">{enrollmentCta.signature}</p>
         </div>
         <div className="lifeskills-sos-enrollment-cta__form-panel" id="prijava-lifeskills">
-          <LeadForm introText="Saznajte više o programu i obezbedite detetu obrazovanje za budućnost." />
+          <LeadForm introText="Svi koji se prijave do 18.12. dobijaju besplatan Life Skills program u vrednosti od 2.000 evra." />
         </div>
       </div>
     </section>

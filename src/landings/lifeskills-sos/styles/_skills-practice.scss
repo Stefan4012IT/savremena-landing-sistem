@@ -10,14 +10,14 @@
     display: grid;
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     column-gap: clamp(32px, 7vw, 128px);
-    row-gap: 20px;
+    row-gap: 12px;
     align-items: start;
   }
 
   &__heading > p {
     grid-column: 1 / -1;
     margin: 0;
-    color: var(--color-muted);
+    color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     font-weight: 800;
     text-transform: uppercase;
@@ -25,7 +25,7 @@
 
   &__heading h2 {
     margin: 0;
-    color: #07080c;
+    color: #082347;
     font-size: clamp(2rem, 4vw, 4rem);
     line-height: 1.05;
   }
@@ -39,9 +39,9 @@
 
   &__heading > div p + p {
     margin-top: 18px;
-    border-left: 3px solid #ffcc0c;
+    border-left: 3px solid #ffa707;
     padding-left: 14px;
-    color: #07080c;
+    color: #082347;
     font-weight: 800;
   }
 
@@ -96,7 +96,7 @@
 
   &__copy > p:first-child {
     margin: 0;
-    color: #981313;
+    color: #a90729;
     font-size: 0.78rem;
     font-weight: 900;
     letter-spacing: 0.05em;
@@ -106,7 +106,7 @@
 
   &__copy h3 {
     margin: 14px 0 0;
-    color: #07080c;
+    color: #082347;
     font-size: clamp(1.25rem, 1.65vw, 1.75rem);
     line-height: 1.08;
   }
@@ -121,7 +121,7 @@
   &__copy a {
     margin-top: auto;
     padding-top: 18px;
-    color: #981313;
+    color: #a90729;
     font-size: 0.9rem;
     font-weight: 850;
   }

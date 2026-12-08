@@ -1,17 +1,19 @@
 .landing--lifeskills-sos {
   min-height: 100vh;
   overflow-x: clip;
-  --color-primary: #07080c;
-  --color-primary-dark: #07080c;
-  --color-red: #07080c;
-  --gradient-brand: #ffcc0c;
+  --color-primary: #082347;
+  --color-primary-dark: #082347;
+  --color-red: #a90729;
+  --color-text: #082347;
+  --color-muted: #082347;
+  --gradient-brand: #ffa707;
 }
 
 .lifeskills-sos-hero {
   position: relative;
   overflow: visible;
   padding: clamp(32px, 5vw, 72px) 0 0;
-  background: #981313 url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/sos-sg-softskill-background.jpg') center / cover no-repeat;
+  background: #a90729 url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/sos-sg-softskill-background.jpg') center / cover no-repeat;
   color: #ffffff;
   --hero-content-left: max(var(--landing-container-padding), calc((100% - var(--landing-container-max)) / 2));
 
@@ -110,15 +112,21 @@
 
   &__skills {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 8px;
-    margin-top: 22px;
+    width: min(100%, 820px);
+    margin: 22px auto 0;
+    justify-content: center;
   }
 
   &__skills span {
+    display: flex;
+    min-height: 42px;
+    align-items: center;
+    justify-content: center;
     border-radius: 999px;
     padding: 7px 11px;
-    color: #981313;
+    color: #a90729;
     background: #ffffff;
     font-size: clamp(0.78rem, 0.88vw, 0.9rem);
     font-weight: 800;
@@ -128,7 +136,7 @@
 
   &__conclusion {
     margin-top: 20px;
-    border-left: 3px solid #ffcc0c;
+    border-left: 3px solid #ffa707;
     padding-left: 15px;
     color: #ffffff;
     font-weight: 750;
@@ -142,7 +150,7 @@
     width: clamp(540px, 34vw, 660px);
     border-radius: 20px;
     padding: clamp(18px, 2vw, 26px);
-    background: #981313;
+    background: #092f68;
     color: #ffffff;
   }
 
@@ -200,8 +208,8 @@
     min-height: 44px;
     margin-top: 0;
     padding: 10px 18px;
-    background: #ffcc0c;
-    color: #07080c;
+    background: #ffa707;
+    color: #082347;
     color: #ffffff;
   }
 }
@@ -228,7 +236,7 @@
       position: relative;
       right: auto;
       bottom: auto;
-      border-bottom-color: #ffcc0c;
+      border-bottom-color: #ffa707;
       width: min(100%, 680px);
       height: auto;
       min-height: 0;

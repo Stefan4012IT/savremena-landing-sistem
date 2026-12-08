@@ -1,7 +1,7 @@
 .lifeskills-sos-partner-logos {
   padding: clamp(34px, 4vw, 58px) 0;
   background: #ffffff;
-  color: #07080c;
+  color: #082347;
 
   &__grid {
     display: grid;
@@ -14,7 +14,7 @@
 
   &__eyebrow {
     margin: 0 0 12px;
-    color: #787878;
+    color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     font-weight: 800;
     letter-spacing: 0;
@@ -23,7 +23,7 @@
 
   &__header h2 {
     margin: 0;
-    color: #07080c;
+    color: #082347;
     font-size: clamp(2rem, 4vw, 4rem);
     line-height: 1.05;
   }
@@ -31,7 +31,7 @@
   &__text {
     max-width: 760px;
     margin: 20px 0 0;
-    color: #787878;
+    color: #082347;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
   }
 
@@ -65,7 +65,7 @@
     place-items: center;
     max-width: 18ch;
     margin: 0;
-    color: #505050;
+    color: #082347;
     font-size: clamp(0.72rem, 0.9vw, 0.88rem);
     font-weight: 700;
     line-height: 1.3;

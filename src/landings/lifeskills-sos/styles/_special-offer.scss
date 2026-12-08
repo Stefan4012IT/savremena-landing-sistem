@@ -1,6 +1,6 @@
 .lifeskills-sos-special-offer {
   padding-block: clamp(32px, 4vw, 52px);
-  background: #f7b815;
+  background: #ffa707;
   color: #ffffff;
 
   &__box {
@@ -13,24 +13,31 @@
   }
 
   &__eyebrow {
-    margin: 0 0 12px;
+    display: inline-flex;
+    margin: 0 0 18px;
+    border-radius: 999px;
+    padding: 10px 18px;
+    background: #092f68;
     color: #ffffff;
-    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
-    font-weight: 800;
+    font-size: 1rem;
+    font-weight: 900;
+    letter-spacing: 0.03em;
+    line-height: 1.1;
     text-transform: uppercase;
   }
 
   h2 {
     margin: 0;
     color: #ffffff;
-    font-size: clamp(1.75rem, 3.2vw, 3rem);
+    font-size: clamp(2rem, 3vw, 3rem);
+    font-weight: 900;
     line-height: 1.08;
   }
 
   &__deadline {
     margin: 14px 0 0;
-    color: #ffffff;
-    font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+    color: #092f68;
+    font-size: 1rem;
     font-weight: 900;
   }
 
@@ -41,9 +48,10 @@
     justify-content: center;
     border-radius: 50px;
     padding: 13px 20px;
-    background: #9d1516;
+    background: #092f68;
     color: #ffffff;
-    font-weight: 800;
+    font-size: 1rem;
+    font-weight: 900;
     text-align: center;
     text-decoration: none;
   }

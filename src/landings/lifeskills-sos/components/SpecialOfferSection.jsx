@@ -16,7 +16,7 @@ export function SpecialOfferSection() {
           {lifeSkillsGift.deadline ? <p className="lifeskills-sos-special-offer__deadline">{lifeSkillsGift.deadline}</p> : null}
         </div>
         <a className="lifeskills-sos-special-offer__link" href="#prijava-lifeskills">
-          Prijavite se
+          PRIJAVITE SE
         </a>
       </div>
     </section>

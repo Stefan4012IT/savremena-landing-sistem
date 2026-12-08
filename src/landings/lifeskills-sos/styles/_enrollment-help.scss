@@ -19,7 +19,7 @@
   h2 {
     max-width: 980px;
     margin: 0;
-    color: #07080c;
+    color: #082347;
     font-size: clamp(2rem, 4vw, 4rem);
     line-height: 1.05;
   }
@@ -27,19 +27,24 @@
   &__content > p {
     max-width: 1080px;
     margin: 24px 0 0;
-    color: #787878;
+    color: #082347;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     line-height: 1.35;
   }
 
   strong {
+    color: #082347;
     font-weight: 900;
   }
 
   &__contacts a {
-    color: #787878;
+    color: #082347;
     font-weight: 800;
     text-decoration: none;
+  }
+
+  &__contacts {
+    color: #082347;
   }
 
   &__messenger-link {
@@ -81,7 +86,7 @@
     place-items: center;
     overflow: hidden;
     border-radius: 22px;
-    background: #ffcc0c;
+    background: #ffa707;
   }
 
   &__advisor img {
@@ -92,7 +97,7 @@
   }
 
   &__advisor span {
-    color: #07080c;
+    color: #082347;
     font-size: 4.5rem;
     font-weight: 900;
   }
@@ -102,7 +107,7 @@
     justify-self: center;
     border-radius: 20px;
     padding: clamp(20px, 2.2vw, 28px);
-    background: #981313;
+    background: #092f68;
     color: #ffffff;
   }
 
@@ -120,7 +125,7 @@
     min-height: 44px;
     margin-top: 0;
     padding: 10px 18px;
-    color: #981313;
+    color: #a90729;
   }
 }
 

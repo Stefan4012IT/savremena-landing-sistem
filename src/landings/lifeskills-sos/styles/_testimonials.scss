@@ -14,7 +14,7 @@
 
   &__eyebrow {
     margin: 0 0 12px;
-    color: #787878;
+    color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     font-weight: 800;
     text-transform: uppercase;
@@ -41,9 +41,9 @@
   height: 540px;
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid #ffcc0c;
+  border: 1px solid #ffa707;
   border-radius: 22px;
-  background: #ffcc0c;
+  background: #ffa707;
 
   &__body {
     display: flex;
@@ -51,7 +51,7 @@
     flex: 1;
     flex-direction: column;
     padding: 38px 34px 26px;
-    background: #ffcc0c;
+    background: #ffa707;
     color: #ffffff;
   }
 
@@ -241,16 +241,16 @@
 
 .lifeskills-sos-testimonials-carousel__dots button.lifeskills-sos-is-active {
   width: 34px;
-  background: var(--sos-red, #9d1516);
+  background: var(--sos-red, #a90729);
 }
 
 .lifeskills-sos-testimonial-card__video,
 .lifeskills-sos-testimonial-card__avatar {
-  background: #ffcc0c;
+  background: #ffa707;
 }
 
 .lifeskills-sos-testimonial-card__play {
-  background: #981313;
+  background: #a90729;
 }
 
 .lifeskills-sos-testimonial-card__play::after {

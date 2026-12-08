@@ -12,7 +12,7 @@
 
   &__eyebrow {
     margin: 0 0 12px;
-    color: #787878;
+    color: #ffa707;
     font-size: clamp(1.05rem, 1.4vw, 1.22rem);
     font-weight: 800;
     text-transform: uppercase;
@@ -34,15 +34,15 @@
 
   &__content > p.lifeskills-sos-waiting-list__available-link {
     margin-top: 28px;
-    border-left: 4px solid #ffcc0c;
+    border-left: 4px solid #ffa707;
     padding-left: 14px;
-    color: #07080c;
+    color: #082347;
     font-weight: 900;
   }
 
   &__available-link a {
     color: inherit;
-    text-decoration-color: #ffcc0c;
+    text-decoration-color: #ffa707;
     text-decoration-thickness: 2px;
     text-underline-offset: 4px;
   }
