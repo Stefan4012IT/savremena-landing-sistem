@@ -11,7 +11,7 @@ export const landingData = {
   },
   hero: {
     title: 'Nije važno samo šta dete zna, već i šta ume.',
-    subtitle: 'Savremena razvija veštine koje prave razliku.',
+    subtitle: '',
     paragraphs: [
       'U Savremenoj osnovnoj školi vaše dete stiče mnogo više od akademskog znanja – razvija samostalnost, snalažljivost i veštine za ceo život.',
     ],
@@ -23,7 +23,7 @@ export const landingData = {
       'Emocionalna inteligencija i lični razvoj',
       'Umetnost i kreativnost',
     ],
-    conclusion: 'Budućnost ne pripada onima koji znaju da pronađu odgovor, već onima koji umeju da postave pravo pitanje, donesu odluku i pretvore ideju u delo.',
+    conclusion: 'Prijave traju do 18.12. Uz prijavu za upis u Savremenu ostvarujete pravo na Life Skills program potpuno besplatno.',
   },
   introSection: {
     title: 'Škola kakvu bismo i sami voleli da smo imali.',

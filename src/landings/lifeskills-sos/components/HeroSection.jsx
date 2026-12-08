@@ -8,6 +8,9 @@ const sosLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12
 
 export function HeroSection() {
   const { hero } = useLandingData()
+  const titleParts = hero.title.split('već i šta ume.')
+  const conclusionParts = hero.conclusion.split('18.12.')
+  const freeProgramParts = conclusionParts[1]?.split('potpuno besplatno.') ?? []
 
   return (
     <section className="lifeskills-sos-hero">
@@ -22,8 +25,11 @@ export function HeroSection() {
       </header>
       <div className="lifeskills-sos-hero__inner">
         <div className="lifeskills-sos-hero__content">
-          <h1>{hero.title}</h1>
-          <p className="lifeskills-sos-hero__subtitle">{hero.subtitle}</p>
+          <h1>
+            {titleParts[0]}
+            {titleParts.length > 1 ? <strong>već i šta ume.</strong> : null}
+          </h1>
+          {hero.subtitle ? <p className="lifeskills-sos-hero__subtitle">{hero.subtitle}</p> : null}
           <div className="lifeskills-sos-hero__visual-wrap">
             <img className="lifeskills-sos-hero__visual lifeskills-sos-hero__visual--desktop" src={heroImage} alt="Učenik i nastavnica Savremene" />
             <img
@@ -38,7 +44,16 @@ export function HeroSection() {
           <div className="lifeskills-sos-hero__skills" aria-label="Veštine koje razvijamo">
             {hero.skills.map((skill) => <span key={skill}>{skill}</span>)}
           </div>
-          <p className="lifeskills-sos-hero__conclusion">{hero.conclusion}</p>
+          <p className="lifeskills-sos-hero__conclusion">
+            {conclusionParts[0]}
+            {conclusionParts.length > 1 ? (
+              <>
+                <strong>18.12.</strong>
+                {freeProgramParts[0]}
+                {freeProgramParts.length > 1 ? <><strong>potpuno besplatno.</strong>{freeProgramParts[1]}</> : null}
+              </>
+            ) : null}
+          </p>
         </div>
       </div>
       <div className="lifeskills-sos-hero__form-panel" id="prijava">
