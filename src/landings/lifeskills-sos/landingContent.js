@@ -7,7 +7,7 @@ export const landingData = {
     title: 'Life Skills program za decu | Savremena osnovna škola',
     description:
       'U Savremenoj osnovnoj školi deca kroz Life Skills program razvijaju samostalnost, snalažljivost, finansijsku pismenost i veštine za ceo život. Prijavite se do 18.12. i ostvarite pravo na program vredan 2.000 evra potpuno besplatno.',
-    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/SOS_og_1200x628.jpg',
+    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/og_lifeskills_1200x628px.jpg',
   },
   hero: {
     title: 'Nije važno samo šta dete zna, već i šta ume.',
