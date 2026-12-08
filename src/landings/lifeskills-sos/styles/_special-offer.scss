@@ -1,0 +1,56 @@
+.lifeskills-sos-special-offer {
+  padding-block: clamp(32px, 4vw, 52px);
+  background: #f7b815;
+  color: #ffffff;
+
+  &__box {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    justify-items: start;
+    width: min(100% - (var(--landing-container-padding) * 2), var(--landing-container-max));
+    margin-inline: auto;
+  }
+
+  &__eyebrow {
+    margin: 0 0 12px;
+    color: #ffffff;
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1.75rem, 3.2vw, 3rem);
+    line-height: 1.08;
+  }
+
+  &__deadline {
+    margin: 14px 0 0;
+    color: #ffffff;
+    font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+    font-weight: 900;
+  }
+
+  &__link {
+    display: inline-flex;
+    min-height: 50px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50px;
+    padding: 13px 20px;
+    background: #9d1516;
+    color: #ffffff;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .lifeskills-sos-special-offer__box {
+    width: min(100% - 40px, var(--landing-container-max));
+  }
+}

@@ -1,0 +1,48 @@
+@use './hero';
+@use './waiting-list';
+@use './skills-practice';
+@use './form';
+@use './partners';
+@use './program-choice';
+@use './stats';
+@use './benefits';
+@use './special-offer';
+@use './enrollment-cta';
+@use './testimonials';
+@use './enrollment-help';
+@use './footer';
+
+@media (min-width: 981px) {
+  .landing--lifeskills-sos > .lifeskills-sos-partner-logos:not(.lifeskills-sos-hero):not(.lifeskills-sos-footer) {
+    padding-bottom: 96px;
+  }
+
+  .landing--lifeskills-sos > .lifeskills-sos-enrollment-help {
+    padding-top: 0;
+    padding-bottom: 96px;
+  }
+
+  .landing--lifeskills-sos > .lifeskills-sos-stats:not(.lifeskills-sos-hero):not(.lifeskills-sos-footer) {
+    padding-block: 48px;
+  }
+
+}
+
+@media (max-width: 980px) {
+  .lifeskills-sos-program-choice,
+  .lifeskills-sos-partner-logos,
+  .lifeskills-sos-enrollment-help,
+  .lifeskills-sos-testimonials {
+    padding-top: 0;
+    padding-bottom: 56px;
+  }
+
+  .lifeskills-sos-enrollment-help {
+    padding-bottom: 56px;
+  }
+
+  .lifeskills-sos-partner-logos {
+    padding-top: 56px;
+  }
+
+}

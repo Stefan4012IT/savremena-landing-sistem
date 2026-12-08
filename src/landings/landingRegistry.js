@@ -38,6 +38,8 @@ import { MaloMestaLanding } from './malo-mesta/MaloMestaLanding'
 import { defaultLandingData as maloMestaLandingData } from './malo-mesta/landingContent'
 import { SoftskillsSosSgLanding } from './softskills-sos-sg/SoftskillsSosSgLanding'
 import { defaultLandingData as softskillsSosSgLandingData } from './softskills-sos-sg/landingContent'
+import { LifeskillsSosLanding } from './lifeskills-sos/LifeskillsSosLanding'
+import { defaultLandingData as lifeskillsSosLandingData } from './lifeskills-sos/landingContent'
 import { PraviTrenutakSosSgLanding } from './pravi-trenutak-sos-sg/PraviTrenutakSosSgLanding'
 import { defaultLandingData as praviTrenutakSosSgLandingData } from './pravi-trenutak-sos-sg/landingContent'
 import { ParentEducationLanding } from './besplatna-edukacija-za-roditelje/ParentEducationLanding'
@@ -150,6 +152,11 @@ export const landingRegistry = {
   [softskillsSosSgLandingData.slug]: {
     component: SoftskillsSosSgLanding,
     fallbackData: softskillsSosSgLandingData,
+  },
+  [lifeskillsSosLandingData.slug]: {
+    component: LifeskillsSosLanding,
+    fallbackData: lifeskillsSosLandingData,
+    useStaticData: true,
   },
   [praviTrenutakSosSgLandingData.slug]: {
     component: PraviTrenutakSosSgLanding,

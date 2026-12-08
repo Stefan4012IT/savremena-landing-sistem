@@ -20,6 +20,7 @@ import { defaultLandingData as whyWaitEnglish } from '../src/landings/nije-kasno
 import { defaultLandingData as novoOdeljenje } from '../src/landings/novo-odeljenje/landingContent.js'
 import { defaultLandingData as maloMesta } from '../src/landings/malo-mesta/landingContent.js'
 import { defaultLandingData as softskillsSosSg } from '../src/landings/softskills-sos-sg/landingContent.js'
+import { defaultLandingData as lifeskillsSos } from '../src/landings/lifeskills-sos/landingContent.js'
 import { defaultLandingData as blackFridaySosSg } from '../src/landings/black-friday-sos-sg/landingContent.js'
 import { defaultDataContent as blackFridayIs } from '../src/landings/black-friday-is/dataContent.js'
 import { defaultDataContent as blackFridayIsSerbian } from '../src/landings/black-friday-is/dataContent.sr.js'
@@ -51,6 +52,7 @@ const landingData = [
   novoOdeljenje,
   maloMesta,
   softskillsSosSg,
+  lifeskillsSos,
   blackFridaySosSg,
   blackFridayIs,
   blackFridayIsSerbian,

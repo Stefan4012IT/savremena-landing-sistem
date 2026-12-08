@@ -1,0 +1,49 @@
+import { LeadForm } from './LeadForm'
+import { useLandingData } from '../useLandingData'
+import cambridgeLogo from '../../novo-odeljenje/assets/logos/cambridge-logo-white.png'
+import sosLogo from '../../malo-mesta/assets/sos_logo_1.svg'
+
+const heroImage = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskill_hero_img_1.1.png'
+const heroImageMobile = heroImage
+
+export function HeroSection() {
+  const { hero } = useLandingData()
+
+  return (
+    <section className="lifeskills-sos-hero">
+      <header className="lifeskills-sos-hero__header" aria-label="Glavna navigacija">
+        <a className="lifeskills-sos-hero__logo" href="/lifeskills" aria-label="Početna">
+          <img src={sosLogo} alt="Savremena osnovna škola" />
+        </a>
+        <div className="lifeskills-sos-hero__institution-logos" aria-label="Institucionalni logotipi">
+          <img src={cambridgeLogo} alt="Cambridge International Education" />
+          <img src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/ministarstvo_prosvete_logo_color_white.png" alt="Ministarstvo prosvete" />
+        </div>
+      </header>
+      <div className="lifeskills-sos-hero__inner">
+        <div className="lifeskills-sos-hero__content">
+          <h1>{hero.title}</h1>
+          <p className="lifeskills-sos-hero__subtitle">{hero.subtitle}</p>
+          <div className="lifeskills-sos-hero__visual-wrap">
+            <img className="lifeskills-sos-hero__visual lifeskills-sos-hero__visual--desktop" src={heroImage} alt="Učenik i nastavnica Savremene" />
+            <img
+              className="lifeskills-sos-hero__visual lifeskills-sos-hero__visual--mobile"
+              src={heroImageMobile}
+              alt="Učenik i nastavnica Savremene"
+            />
+          </div>
+          <div className="lifeskills-sos-hero__copy">
+            {hero.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
+          </div>
+          <div className="lifeskills-sos-hero__skills" aria-label="Veštine koje razvijamo">
+            {hero.skills.map((skill) => <span key={skill}>{skill}</span>)}
+          </div>
+          <p className="lifeskills-sos-hero__conclusion">{hero.conclusion}</p>
+        </div>
+      </div>
+      <div className="lifeskills-sos-hero__form-panel" id="prijava">
+        <LeadForm introText="Saznajte više o programu i obezbedite detetu obrazovanje za budućnost." />
+      </div>
+    </section>
+  )
+}
