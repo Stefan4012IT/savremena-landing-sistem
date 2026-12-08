@@ -86,7 +86,7 @@ export const landingData = {
       {
         title: 'Prvi samostalno pripremljen obrok. Zdrave navike za ceo život.',
         category: 'Kulinarstvo i zdrava ishrana',
-        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskills-001.jpg',
+        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_img_1.jpg',
         text: 'Kroz kulinarske radionice učenici uče da pripremaju hranu, upoznaju namirnice, razvijaju zdrave navike i postaju samostalniji u kuhinji.',
         linkLabel: 'Pogledajte primer iz prakse – priprema medenjaka',
         href: 'https://www.savremena-osnovna.edu.rs/ucenici-sa-mnogo-ljubavi-pripremili-medenjake-za-drage-osobe/',
@@ -94,7 +94,7 @@ export const landingData = {
       {
         title: 'Male svakodnevne veštine za velike životne korake.',
         category: 'Praktične veštine i samostalnost',
-        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskills-002.jpg',
+        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_img_2.jpg',
         text: 'Od šivenja i ušivanja dugmadi do održavanja domaćinstva i sitnih kućnih popravki, učenici razvijaju samostalnost, snalažljivost i odgovornost.',
         linkLabel: 'Pogledajte primer iz prakse – radionica šivenja',
         href: 'https://www.savremena-osnovna.edu.rs/odrzana-je-prva-radionica-sivenja-ove-godine/',
@@ -102,7 +102,7 @@ export const landingData = {
       {
         title: 'Od prvog džeparca do odgovornih finansijskih odluka.',
         category: 'Finansijska pismenost',
-        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskills-003.jpg',
+        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_img_3.jpg',
         text: 'Stariji osnovci uče kako da raspolažu novcem, planiraju budžet, štede i razvijaju odgovoran odnos prema ličnim finansijama.',
         linkLabel: 'Pogledajte primer iz prakse – radionica „Moj budžet i ja”',
         href: 'https://www.savremena-osnovna.edu.rs/life-skills-program-da-li-zaista-znamo-kako-da-organizujemo-nas-budzet/',
@@ -110,7 +110,7 @@ export const landingData = {
       {
         title: 'Veštine koje mogu da naprave razliku kada je najpotrebnije.',
         category: 'Zdravlje, bezbednost i prva pomoć',
-        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskills-004.jpg',
+        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_img_4.jpg',
         text: 'Kroz praktične radionice učenici upoznaju osnove prve pomoći, samoodbrane i brige o zdravlju, razvijajući sposobnost odgovornog reagovanja u različitim životnim situacijama.',
         linkLabel: 'Pogledajte primer iz prakse – radionica prve pomoći',
         href: 'https://www.savremena-osnovna.edu.rs/ucenici-savremene-osnovne-skole-savladali-osnove-prve-pomoci/',
@@ -118,7 +118,7 @@ export const landingData = {
       {
         title: 'Samopouzdanje koje raste zajedno sa detetom.',
         category: 'Emocionalna inteligencija i lični razvoj',
-        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskills-005.jpg',
+        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_img_5.jpg',
         text: 'Učenici uče da prepoznaju i razumeju svoje emocije, razvijaju empatiju, prevazilaze izazove i grade sigurnost u sopstvene sposobnosti.',
         linkLabel: 'Pogledajte primer iz prakse – Relax Kids radionica',
         href: 'https://www.savremena-osnovna.edu.rs/life-skills-program-relax-kids-radionica/',
@@ -126,7 +126,7 @@ export const landingData = {
       {
         title: 'Od novih interesovanja do otkrivanja sopstvenih talenata.',
         category: 'Umetnost i kreativnost',
-        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskills-006.jpg',
+        imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/lifeskills_img_6.jpg',
         text: 'Kroz kreativne radionice, fotografiju i ručne radove učenici istražuju različite načine izražavanja, razvijaju strpljenje, koncentraciju, maštu i upornost.',
         linkLabel: 'Pogledajte primer iz prakse – radionica heklanja sa Viktorom',
         href: 'https://www.savremena-osnovna.edu.rs/life-skills-program-heklanje-sa-viktorom/',
