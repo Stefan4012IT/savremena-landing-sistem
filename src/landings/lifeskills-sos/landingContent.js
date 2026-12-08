@@ -4,9 +4,9 @@ export const landingData = {
   brandScope: 'SOS',
   gtmId: 'GTM-TPSKNT5',
   seo: {
-    title: 'Life Skills program | Savremena osnovna škola',
+    title: 'Life Skills program za decu | Savremena osnovna škola',
     description:
-      'Savremena osnovna škola razvija kritičko mišljenje, kreativnost, emocionalnu inteligenciju i druge životne veštine važne za budućnost.',
+      'U Savremenoj osnovnoj školi deca kroz Life Skills program razvijaju samostalnost, snalažljivost, finansijsku pismenost i veštine za ceo život. Prijavite se do 18.12. i ostvarite pravo na program vredan 2.000 evra potpuno besplatno.',
     ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/SOS_og_1200x628.jpg',
   },
   hero: {
