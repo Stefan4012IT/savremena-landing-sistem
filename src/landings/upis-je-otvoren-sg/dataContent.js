@@ -45,8 +45,10 @@ export const dataContent = {
   },
   hero: {
     homeUrl: '/poceo-je-upis',
+    logoUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/SG-horizontalni-beli-2027.svg',
     ministryLogoUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/ministarstvo_prosvete_logo_color_white.png',
-    imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/poceo_je_upis_hero_001.png',
+    imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/poceo-je-upis-background-img-001-desk.png',
+    mobileImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/poceo-je-upis-background-img-001-mob.png',
     shapeLeftUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/shape-left.svg',
     shapeRightUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/shape-right_002.svg',
     titlePrefix: 'je u toku',

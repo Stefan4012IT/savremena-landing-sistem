@@ -51,7 +51,7 @@ export function HeroSection() {
         </div>
         <div className="upis-je-otvoren-sg-hero__visual" aria-hidden="true">
           <picture>
-            <source media="(max-width: 991px)" srcSet={hero.imageUrl} />
+            <source media="(max-width: 991px)" srcSet={hero.mobileImageUrl || hero.imageUrl} />
             <img src={hero.imageUrl} alt="" />
           </picture>
           {hero.studentLabel ? <span className="upis-je-otvoren-sg-hero__student-label">{hero.studentLabel}</span> : null}

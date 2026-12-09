@@ -1,5 +1,6 @@
-import logo from '../assets/SG_horizontalni_beli.webp'
 import { useLandingData } from '../useLandingData'
+
+const logo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sg_horizontalni_2027_white.svg'
 
 export function FinalCTASection() {
   const { footer } = useLandingData()
