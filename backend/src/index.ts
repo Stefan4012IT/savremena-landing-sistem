@@ -187,6 +187,10 @@ export default {
    * run jobs, or perform some special logic.
    */
   async bootstrap({ strapi }) {
+    if (process.env.SKIP_LANDING_BOOTSTRAP === 'true') {
+      return
+    }
+
     let existingLanding = await strapi.documents('api::landing.landing').findFirst({
       filters: { slug: najboljaOdlukaLanding.slug },
       populate: landingPopulate,
