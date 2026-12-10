@@ -1,0 +1,58 @@
+.microlearning-advantage-programme-hero {
+  --is-hero-blue: #082347;
+  --is-hero-yellow: #ffa707;
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+  margin-bottom: 240px;
+  background: var(--is-hero-blue) url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is-microlearning-background-hero_001.webp') center top / cover no-repeat;
+  color: #fff;
+
+  &__header { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px clamp(20px, 5vw, 84px); }
+  &__logo { display: block; width: clamp(220px, 24vw, 410px); }
+  &__logo img { display: block; width: 100%; height: auto; }
+  &__institution-logos { display: flex; align-items: center; gap: clamp(16px, 3vw, 38px); }
+  &__institution-logos > img { width: auto; max-width: 180px; max-height: 62px; object-fit: contain; }
+  &__language-switch { display: flex; flex-shrink: 0; }
+  &__language-switch img { width: 44px; height: auto; }
+
+  &__inner {
+    padding: 36px clamp(20px, 5vw, 84px) 180px;
+    min-height: 780px;
+  }
+  &__content { width: 50%; min-width: 0; text-align: left; }
+  &__title { margin: 0 0 28px; color: #fff; font-size: clamp(48px, 4.5vw, 88px); font-weight: 700; line-height: 1.06; letter-spacing: -0.025em; }
+  &__title-emphasis { color: var(--is-hero-yellow); font-weight: 900; }
+  &__message { max-width: 400px; margin: 0; font-size: clamp(22px, 1.8vw, 32px); line-height: 1.4; font-weight: 700; }
+  &__message span { color: #ffa707; }
+  &__form-panel {
+    position: absolute;
+    right: clamp(20px, 5vw, 84px);
+    bottom: 0;
+    transform: translateY(50%);
+    width: min(720px, calc(100% - 40px));
+    min-width: 0;
+    border-radius: 28px;
+    padding: clamp(20px, 2.2vw, 28px);
+    background: var(--is-hero-yellow);
+    color: var(--is-hero-blue);
+    box-shadow: 0 28px 86px rgba(18, 24, 32, 0.28);
+  }
+  &__form-panel .microlearning-advantage-programme-lead-form__header h2,
+  &__form-panel .microlearning-advantage-programme-lead-form__header p,
+  &__form-panel .microlearning-advantage-programme-lead-form__message { color: var(--is-hero-blue); }
+  &__form-panel .microlearning-advantage-programme-lead-form button { background: var(--is-hero-blue); color: #fff; }
+
+  @media (max-width: 991px) {
+    margin-bottom: 0;
+    &__header { gap: 12px; flex-wrap: wrap; }
+    &__logo { width: min(50%, 260px); }
+    &__institution-logos { gap: 10px; }
+    &__institution-logos > img { max-width: 13vw; max-height: 36px; }
+    &__language-switch img { width: 30px; }
+    &__inner { display: grid; min-height: auto; padding-top: 32px; padding-bottom: 60px; gap: 40px; }
+    &__content { width: 100%; }
+    &__title { font-size: clamp(42px, 7vw, 68px); }
+    &__form-panel { position: static; transform: none; width: 100%; max-width: 600px; }
+  }
+}

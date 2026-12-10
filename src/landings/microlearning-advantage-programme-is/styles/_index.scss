@@ -1,0 +1,220 @@
+@use './layout';
+@use './hero';
+@use './sections';
+@use './cards';
+@use './form';
+
+.microlearning-advantage-programme-landing {
+  --sos-yellow: #082347;
+  --is-yellow: #ffa707;
+  --sos-red: #9d1516;
+  --sos-blue: #082347;
+  --sos-green: #427042;
+  --sos-ink: #082347;
+  --is-font-heading: 'Red Hat Display', ui-sans-serif, system-ui, sans-serif;
+  --is-font-body: 'Red Hat Display', ui-sans-serif, system-ui, sans-serif;
+  --color-text: #082347;
+  --color-muted: #082347;
+  color: #082347;
+  --color-blue: var(--sos-blue);
+  --color-primary: #082347;
+  --color-primary-dark: #082347;
+  --color-red: var(--sos-red);
+  --color-yellow: var(--sos-yellow);
+  --color-green: var(--sos-green);
+  --gradient-brand: var(--sos-yellow);
+  --microlearning-advantage-programme-landing-container-max: 1600px;
+  --microlearning-advantage-programme-landing-container-padding: clamp(20px, 4vw, 64px);
+  font-family: var(--is-font-body);
+}
+
+.microlearning-advantage-programme-landing {
+  p,
+  li,
+  a,
+  input,
+  select,
+  button {
+    font-family: var(--is-font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--is-font-heading);
+    font-weight: 700;
+  }
+
+  .microlearning-advantage-programme-section-header__eyebrow,
+  .microlearning-advantage-programme-special-offer__eyebrow {
+    font-family: var(--is-font-heading);
+    font-weight: 600;
+  }
+
+  .microlearning-advantage-programme-special-conditions,
+  .microlearning-advantage-programme-testimonial-card {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-info-card__profile,
+  .microlearning-advantage-programme-benefit-card__image,
+  .microlearning-advantage-programme-modern-education__image-placeholder,
+  .microlearning-advantage-programme-enrollment-help__advisor-photo {
+    background: var(--sos-yellow);
+    background-image: none;
+  }
+
+  .microlearning-advantage-programme-testimonial-card__video,
+  .microlearning-advantage-programme-testimonial-card__avatar {
+    background: var(--sos-yellow);
+  }
+
+  .microlearning-advantage-programme-special-conditions h2,
+  .microlearning-advantage-programme-special-conditions p,
+  .microlearning-advantage-programme-special-conditions li,
+  .microlearning-advantage-programme-special-conditions a,
+  .microlearning-advantage-programme-special-conditions__visual span,
+  .microlearning-advantage-programme-testimonial-card h3,
+  .microlearning-advantage-programme-testimonial-card p,
+  .microlearning-advantage-programme-testimonial-card__video-person,
+  .microlearning-advantage-programme-testimonial-card__avatar span {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-testimonial-card__body {
+    background: var(--sos-yellow);
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-testimonial-card__body h3,
+  .microlearning-advantage-programme-testimonial-card__body p {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-scholarship-offer__ribbon {
+    background: var(--sos-yellow);
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-special-offer {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-special-offer__eyebrow,
+  .microlearning-advantage-programme-special-offer h2 {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-special-offer .microlearning-advantage-programme-landing-link--light {
+    border-color: var(--sos-red);
+    background: var(--sos-red);
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-info-card--direction {
+    background: var(--sos-yellow);
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-info-card--direction .microlearning-advantage-programme-info-card__title,
+  .microlearning-advantage-programme-info-card--direction .microlearning-advantage-programme-info-card__text {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-info-card--direction .microlearning-advantage-programme-info-card__tag,
+  .microlearning-advantage-programme-info-card--direction .microlearning-advantage-programme-info-card__details {
+    color: var(--is-yellow);
+  }
+
+  .microlearning-advantage-programme-info-card--direction .microlearning-advantage-programme-info-card__profile span {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-program-choice .microlearning-advantage-programme-landing-link {
+    border-color: var(--sos-red);
+    background: var(--sos-red);
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-testimonial-card,
+  .microlearning-advantage-programme-info-card--direction,
+  .microlearning-advantage-programme-program-choice__logo-card,
+  .microlearning-advantage-programme-benefit-card {
+    box-shadow: none;
+  }
+
+  .microlearning-advantage-programme-testimonial-card {
+    border: 1px solid var(--sos-yellow);
+  }
+
+  .microlearning-advantage-programme-stats-section {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-stats-section__value,
+  .microlearning-advantage-programme-stats-section__label {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-landing-footer {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-landing-footer__contact,
+  .microlearning-advantage-programme-landing-footer__contact span,
+  .microlearning-advantage-programme-landing-footer__contact a {
+    color: #ffffff;
+  }
+
+  .microlearning-advantage-programme-special-conditions__visual {
+    border-color: rgba(7, 8, 12, 0.28);
+    background: rgba(7, 8, 12, 0.08);
+  }
+
+  .microlearning-advantage-programme-testimonial-card__play {
+    background: var(--sos-red);
+  }
+
+  .microlearning-advantage-programme-testimonial-card__play::after {
+    border-color: rgba(157, 21, 22, 0.34);
+  }
+
+  .microlearning-advantage-programme-testimonial-card__play svg {
+    fill: #ffffff;
+  }
+
+  .microlearning-advantage-programme-section-header__title,
+  .microlearning-advantage-programme-scholarship-offer__headline h2,
+  .microlearning-advantage-programme-program-choice__content h2,
+  .microlearning-advantage-programme-enrollment-help h2,
+  .microlearning-advantage-programme-benefit-card h3,
+  .microlearning-advantage-programme-scholarship-offer__process-title,
+  .microlearning-advantage-programme-testimonial-card__footer strong,
+  .microlearning-advantage-programme-testimonial-card__footer > div:last-child > span {
+    color: #082347;
+  }
+
+  .microlearning-advantage-programme-section-header__eyebrow,
+  .microlearning-advantage-programme-special-offer__eyebrow,
+  .microlearning-advantage-programme-college-promo__eyebrow,
+  .microlearning-advantage-programme-school-stage__eyebrow {
+    margin-bottom: 12px;
+    font-size: 22px;
+  }
+
+  .microlearning-advantage-programme-school-stage__content p.microlearning-advantage-programme-school-stage__eyebrow {
+    margin-bottom: 12px;
+    font-size: 22px;
+  }
+}

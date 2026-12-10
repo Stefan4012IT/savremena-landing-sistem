@@ -1,0 +1,68 @@
+.microlearning-advantage-programme-landing {
+  .microlearning-advantage-programme-program,
+  .microlearning-advantage-programme-outcomes,
+  .microlearning-advantage-programme-understanding,
+  .microlearning-advantage-programme-lifelong { padding: clamp(60px, 6vw, 112px) 0; }
+
+  .microlearning-advantage-programme-program { padding-top: 48px; }
+
+  .microlearning-advantage-programme-program,
+  .microlearning-advantage-programme-outcomes,
+  .microlearning-advantage-programme-understanding,
+  .microlearning-advantage-programme-lifelong {
+    h2 { margin: 0 0 28px; font-size: clamp(30px, 3vw, 48px); line-height: 1.15; color: #082347; }
+    h3 { margin: 0 0 16px; font-size: clamp(22px, 1.7vw, 28px); line-height: 1.25; color: #082347; }
+    p { font-size: 18px; line-height: 1.65; color: #082347; margin: 0 0 24px; }
+    p:last-child { margin-bottom: 0; }
+  }
+
+  p.microlearning-advantage-programme-micro-eyebrow { color: #ffa707; font-size: 18px; font-weight: 800; line-height: 1.4; margin: 0 0 16px; }
+
+  .microlearning-advantage-programme-artwork {
+    aspect-ratio: 16 / 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border: 1px dashed rgba(8, 35, 71, .25);
+    border-radius: 24px;
+    background: #edf1f6;
+    color: #082347;
+    overflow: hidden;
+    span { font-size: 64px; font-weight: 900; color: #ffa707; }
+    small { font-size: 14px; font-weight: 600; text-align: center; padding: 0 16px; }
+  }
+
+  .microlearning-advantage-programme-program__grid,
+  .microlearning-advantage-programme-outcomes__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
+  .microlearning-advantage-programme-program__card { min-width: 0; }
+  .microlearning-advantage-programme-program__card > div:last-child { padding-top: 24px; }
+  p.microlearning-advantage-programme-program__statement { margin-top: 40px; padding: 28px 32px; border-left: 5px solid #ffa707; border-radius: 0 16px 16px 0; background: #f2f5f9; font-size: 22px; }
+  .microlearning-advantage-programme-outcomes { background: #f2f5f9; }
+  .microlearning-advantage-programme-outcomes__card { background: #fff; padding: 28px; border-radius: 24px; }
+  .microlearning-advantage-programme-artwork--icon { width: 88px; aspect-ratio: 1; gap: 0; margin-bottom: 24px; border-radius: 20px; span { font-size: 32px; } small { padding: 0; font-size: 11px; } }
+  .microlearning-advantage-programme-micro-button { display: inline-flex; align-items: center; gap: 20px; background: #ffa707; color: #082347; border-radius: 20px; padding: 18px 28px; text-decoration: none; font-weight: 900; font-size: 18px; margin-top: 36px; }
+  .microlearning-advantage-programme-understanding__inner,
+  .microlearning-advantage-programme-lifelong__inner { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: center; gap: clamp(32px, 5vw, 80px); }
+  .microlearning-advantage-programme-understanding__inner > .microlearning-advantage-programme-artwork,
+  .microlearning-advantage-programme-lifelong__inner > .microlearning-advantage-programme-artwork { aspect-ratio: 4 / 3; }
+  .microlearning-advantage-programme-understanding__link { color: #082347; text-decoration: underline; text-underline-offset: 4px; font-weight: 800; font-size: 18px; }
+  .microlearning-advantage-programme-lifelong { background: #f2f5f9; }
+
+  @media (max-width: 991px) {
+    .microlearning-advantage-programme-program__grid { grid-template-columns: 1fr; }
+    .microlearning-advantage-programme-program__card { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .microlearning-advantage-programme-program__card > div:last-child { padding-top: 0; }
+    .microlearning-advantage-programme-outcomes__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .microlearning-advantage-programme-understanding__inner,
+    .microlearning-advantage-programme-lifelong__inner { grid-template-columns: 1fr; }
+    .microlearning-advantage-programme-lifelong__inner > .microlearning-advantage-programme-artwork { order: 2; }
+    .microlearning-advantage-programme-program { padding-top: 60px; }
+  }
+  @media (max-width: 600px) {
+    .microlearning-advantage-programme-program__card,
+    .microlearning-advantage-programme-outcomes__grid { grid-template-columns: 1fr; }
+    p.microlearning-advantage-programme-program__statement { padding: 22px; font-size: 20px; }
+  }
+}
