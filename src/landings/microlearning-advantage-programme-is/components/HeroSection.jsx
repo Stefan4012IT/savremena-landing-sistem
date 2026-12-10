@@ -30,7 +30,7 @@ export function HeroSection() {
       <div className="microlearning-advantage-programme-hero__inner">
         <div className="microlearning-advantage-programme-hero__content" aria-label="Uvod u landing">
           <h1 className="microlearning-advantage-programme-hero__title">
-            Every Mind Learns <span className="microlearning-advantage-programme-hero__title-emphasis">Differently</span> – That’s Your Advantage
+            Every mind learns <span className="microlearning-advantage-programme-hero__title-emphasis">differently</span> – that’s your advantage
           </h1>
           <div className="microlearning-advantage-programme-hero__copy">
             <p className="microlearning-advantage-programme-hero__message">{isEnglish ? 'International School turns the way ' : 'International School pretvara način na koji '}<span>{isEnglish ? 'your child learns into exceptional results.' : 'vaše dete uči u izuzetne rezultate.'}</span></p>
