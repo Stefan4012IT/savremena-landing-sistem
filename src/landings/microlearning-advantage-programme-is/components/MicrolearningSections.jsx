@@ -1,5 +1,6 @@
 import { useLandingData } from '../useLandingData'
 import { englishMicrolearningContent as english } from '../microlearningContent.en'
+import { PhotoMarquee } from './PhotoMarquee'
 import understandingIcon from '../assets/icons/understanding.png'
 import potentialIcon from '../assets/icons/potential.png'
 import motivationIcon from '../assets/icons/motivation.png'
@@ -10,7 +11,7 @@ import independenceIcon from '../assets/icons/independence.png'
 const benefitIcons = [understandingIcon, potentialIcon, motivationIcon, responsiveTeachingIcon, confidenceIcon, independenceIcon]
 
 const approaches = [
-  ['Višemesečna edukacija i sertifikacija nastavnika u oblasti neurodivergentnosti', 'Nastavnici i stručni tim škole prolaze višemesečnu coaching obuku sa ciljem sticanja sertifikacije i dodatne ekspertize u oblasti neurodivergentnosti. Fokus obuke je na razumevanju različitih načina na koje učenici razmišljaju, uče, komuniciraju i usvajaju znanje, kao i na primeni nastavnih metoda koje uvažavaju njihove individualne kognitivne karakteristike, sposobnosti i potrebe.'],
+  ['Edukacija i sertifikacija nastavnika u oblasti neurodivergentnosti', 'Nastavnici i stručni tim škole prolaze višemesečnu coaching obuku sa ciljem sticanja sertifikacije i dodatne ekspertize u oblasti neurodivergentnosti. Fokus obuke je na razumevanju različitih načina na koje učenici razmišljaju, uče, komuniciraju i usvajaju znanje, kao i na primeni nastavnih metoda koje uvažavaju njihove individualne kognitivne karakteristike, sposobnosti i potrebe.'],
   ['Nastavne metode zasnovane na istraživanju', 'International School sprovodi istraživanje faktora koji utiču na usvajanje znanja – od načina obrade informacija i održavanja pažnje, preko boje glasa nastavnika, do strukture i izbora nastavnih materijala. Rezultati istraživanja biće osnova za unapređenje nastavnog procesa prema stvarnim potrebama učenika.'],
   ['Microlearning planovi i metakognitivne strategije', 'U zavisnosti od potreba učenika, program obuhvata prilagođavanje nastavnih metoda i didaktičkih materijala, primenu metakognitivnih strategija i kreiranje microlearning planova koji omogućavaju postepeno savladavanje složenijih sadržaja.'],
 ]
@@ -47,7 +48,14 @@ export function MicrolearningSections() {
           <div className="microlearning-advantage-programme-program__grid">
             {(isEnglish ? english.approaches : approaches).map(([title, copy], index) => (
               <article className="microlearning-advantage-programme-program__card" key={title}>
-                <ArtworkSpace name={`Ilustracija programa 0${index + 1}`} />
+                <img
+                  className="microlearning-advantage-programme-program__image"
+                  src={`https://www.international-school.edu.rs/wp-content/uploads/2026/12/mclr_adventage_${index + 1}.jpg`}
+                  alt={title}
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                />
                 <div><h3>{title}</h3><p>{copy}</p></div>
               </article>
             ))}
@@ -56,6 +64,7 @@ export function MicrolearningSections() {
         </div>
       </section>
 
+      <PhotoMarquee />
       <section className="microlearning-advantage-programme-outcomes" aria-labelledby="microlearning-outcomes-title">
         <div className="microlearning-advantage-programme-landing-container">
           <p className="microlearning-advantage-programme-micro-eyebrow">{isEnglish ? "Benefits for your child" : "Prednosti za vaše dete"}</p>

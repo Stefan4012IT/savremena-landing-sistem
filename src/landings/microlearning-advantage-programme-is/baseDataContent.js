@@ -128,7 +128,7 @@ export const landingData = {
   },
   specialOffer: {
     eyebrow: 'Važan korak ka budućnosti',
-    title: 'Iskoristite priliku da obezbedite mesto u International Schoolu',
+    title: 'Iskoristite povoljnije uslove upisa u International School.',
     text:
       'Ako vaše dete nije upisalo školu koju je želelo, još uvek imate mogućnost da izaberete obrazovanje koje mu pruža sigurnost, podršku i bolju pripremu za budućnost.',
   },

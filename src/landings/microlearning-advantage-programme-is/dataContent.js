@@ -105,7 +105,7 @@ export const defaultDataContent = {
   seo: {
     title: 'Microlearning Advantage Programme | International School',
     description: 'Discover International School’s Microlearning Advantage Programme: learning tailored to your child’s needs to develop potential and achieve Cambridge success.',
-    ogImageUrl: '',
+    ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/12/og_microlearning_1200x628.jpg',
   },
   hero: {
     ...serbianLandingData.hero,
@@ -189,7 +189,7 @@ export const defaultDataContent = {
   specialOffer: {
     ...serbianLandingData.specialOffer,
     eyebrow: 'An important step towards the future',
-    title: 'Secure your place at International School',
+    title: 'Take advantage of favourable enrolment terms at International School.',
     text: 'If your child has not enrolled at the school they hoped for, there is still an opportunity to choose an education that provides security, support and better preparation for the future.',
   },
   enrollmentHelp: {

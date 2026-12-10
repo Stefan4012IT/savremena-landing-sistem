@@ -10,7 +10,7 @@ export const defaultDataContent = {
     title: 'Microlearning Advantage Programme | International School',
     description:
       'Otkrijte Microlearning Advantage Programme u International Schoolu: metode učenja prilagođene potrebama vašeg deteta za razvoj potencijala i Cambridge uspeh.',
-    ogImageUrl: '',
+    ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/12/og_microlearning_1200x628.jpg',
   },
   hero: {
     ...baseDataContent.hero,

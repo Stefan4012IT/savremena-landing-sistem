@@ -37,6 +37,7 @@
   .microlearning-advantage-programme-program__grid,
   .microlearning-advantage-programme-outcomes__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
   .microlearning-advantage-programme-program__card { min-width: 0; }
+  .microlearning-advantage-programme-program__image { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 24px; }
   .microlearning-advantage-programme-program__card > div:last-child { padding-top: 24px; }
   p.microlearning-advantage-programme-program__statement {
     margin-top: 40px;
@@ -44,7 +45,7 @@
     border-left: 4px solid #ffa707;
     border-radius: 0 16px 16px 0;
     background: rgba(8, 35, 71, 0.045);
-    font-weight: 500;
+    font-weight: 700;
   }
   .microlearning-advantage-programme-outcomes { background: #f2f5f9; }
   .microlearning-advantage-programme-outcomes__card { background: #fff; padding: 28px; border-radius: 24px; }

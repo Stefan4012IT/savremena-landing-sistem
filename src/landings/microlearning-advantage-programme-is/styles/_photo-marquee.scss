@@ -1,0 +1,32 @@
+.microlearning-advantage-programme-photo-marquee {
+  --marquee-height: 644px;
+  --marquee-image-width: 2050px;
+  --marquee-duration: 20.5s;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  min-height: var(--marquee-height);
+  padding: 48px 20px 80px;
+  background: #082347;
+  color: #fff;
+
+  &__background {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url('https://sr.international-school.edu.rs/wp-content/uploads/2024/09/slider-box-8.jpg') repeat-x left center / var(--marquee-image-width) var(--marquee-height);
+    animation: microlearning-photo-pan var(--marquee-duration) linear infinite;
+  }
+  &__content { max-width: 960px; text-align: center; }
+  &__content svg { display: block; margin: 0 auto 32px; color: #ffa707; }
+  &__content h2 { margin: 0; color: #fff; font-size: clamp(30px, 3vw, 48px); line-height: 1.15; font-weight: 700; }
+  @media (max-width: 1199px) { --marquee-height: 476px; --marquee-image-width: 1515.22px; --marquee-duration: 15.1522s; }
+  @media (max-width: 959px) { --marquee-height: 350px; --marquee-image-width: 1114.13px; --marquee-duration: 11.1413s; }
+}
+
+@keyframes microlearning-photo-pan {
+  from { background-position-x: 0; }
+  to { background-position-x: calc(-1 * var(--marquee-image-width)); }
+}

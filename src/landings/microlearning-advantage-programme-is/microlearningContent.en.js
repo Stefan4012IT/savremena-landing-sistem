@@ -3,7 +3,7 @@ export const englishMicrolearningContent = {
   "intro": "At International School, the learning process is shaped by a specialised programme tailored to each student’s individual needs and designed to develop their potential. It is based on teachers’ professional development, research into cognitive processes and contemporary international educational practices.",
   "approaches": [
     [
-      "Comprehensive teacher training and certification in neurodivergence",
+      "Teacher training and certification in neurodivergence",
       "Teachers and the school’s specialist team undertake a multi-month coaching programme aimed at gaining certification and developing further expertise in neurodivergence. The training focuses on understanding the different ways students think, learn, communicate and acquire knowledge, as well as applying teaching methods that take account of their individual cognitive characteristics, abilities and needs."
     ],
     [

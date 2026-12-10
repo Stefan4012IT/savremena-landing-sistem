@@ -7,7 +7,7 @@ export function FinalCTASection() {
   return (
     <footer className="microlearning-advantage-programme-landing-footer">
       <div className="microlearning-advantage-programme-landing-container microlearning-advantage-programme-landing-footer__inner">
-        <img className="microlearning-advantage-programme-landing-footer__logo" src="https://www.international-school.edu.rs/wp-content/uploads/2020/03/IS_logo_white.svg" alt="International School" />
+        <img className="microlearning-advantage-programme-landing-footer__logo" src="https://www.international-school.edu.rs/wp-content/uploads/2026/12/IS_horizontalni_negativ_white_2027.svg" alt="International School" />
         <address className="microlearning-advantage-programme-landing-footer__contact">
           <span>{footer.addressLine1}</span>
           <span>{footer.addressLine2}</span>
