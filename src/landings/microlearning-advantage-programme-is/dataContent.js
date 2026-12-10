@@ -103,9 +103,9 @@ export const defaultDataContent = {
   locale: 'en',
   name: 'Microlearning Advantage Programme | International School',
   seo: {
-    title: 'Enrolment for 2027/28 is open | International School',
-    description: 'Enrolment for the 2027/28 school year at International School is open. Secure your child’s place and a prestigious Cambridge education in English.',
-    ogImageUrl: 'https://sr.international-school.edu.rs/wp-content/uploads/2026/10/IS-enrollmtnt-1200x628-1.jpg',
+    title: 'Microlearning Advantage Programme | International School',
+    description: 'Discover International School’s Microlearning Advantage Programme: learning tailored to your child’s needs to develop potential and achieve Cambridge success.',
+    ogImageUrl: '',
   },
   hero: {
     ...serbianLandingData.hero,

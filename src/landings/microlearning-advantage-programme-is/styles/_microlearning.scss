@@ -38,9 +38,17 @@
   .microlearning-advantage-programme-outcomes__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 40px; }
   .microlearning-advantage-programme-program__card { min-width: 0; }
   .microlearning-advantage-programme-program__card > div:last-child { padding-top: 24px; }
-  p.microlearning-advantage-programme-program__statement { margin-top: 40px; padding: 28px 32px; border-left: 5px solid #ffa707; border-radius: 0 16px 16px 0; background: #f2f5f9; font-size: 22px; }
+  p.microlearning-advantage-programme-program__statement {
+    margin-top: 40px;
+    padding: clamp(20px, 2.5vw, 32px);
+    border-left: 4px solid #ffa707;
+    border-radius: 0 16px 16px 0;
+    background: rgba(8, 35, 71, 0.045);
+    font-weight: 500;
+  }
   .microlearning-advantage-programme-outcomes { background: #f2f5f9; }
   .microlearning-advantage-programme-outcomes__card { background: #fff; padding: 28px; border-radius: 24px; }
+  .microlearning-advantage-programme-outcomes__icon { display: block; width: 88px; height: 88px; object-fit: contain; margin-bottom: 24px; }
   .microlearning-advantage-programme-artwork--icon { width: 88px; aspect-ratio: 1; gap: 0; margin-bottom: 24px; border-radius: 20px; span { font-size: 32px; } small { padding: 0; font-size: 11px; } }
   .microlearning-advantage-programme-micro-button { display: inline-flex; align-items: center; gap: 20px; background: #ffa707; color: #082347; border-radius: 20px; padding: 18px 28px; text-decoration: none; font-weight: 900; font-size: 18px; margin-top: 36px; }
   .microlearning-advantage-programme-understanding__inner,
@@ -63,6 +71,5 @@
   @media (max-width: 600px) {
     .microlearning-advantage-programme-program__card,
     .microlearning-advantage-programme-outcomes__grid { grid-template-columns: 1fr; }
-    p.microlearning-advantage-programme-program__statement { padding: 22px; font-size: 20px; }
   }
 }

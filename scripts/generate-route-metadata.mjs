@@ -11,6 +11,8 @@ import { defaultDataContent as upisJeOtvorenSosAbTest } from '../src/landings/up
 import { defaultDataContent as upisJeOtvorenSg } from '../src/landings/upis-je-otvoren-sg/dataContent.js'
 import { defaultDataContent as upisJeOtvorenIs } from '../src/landings/upis-je-otvoren-is/dataContent.js'
 import { defaultDataContent as upisJeOtvorenIsSerbian } from '../src/landings/upis-je-otvoren-is/dataContent.sr.js'
+import { defaultDataContent as microlearningEnglish } from '../src/landings/microlearning-advantage-programme-is/dataContent.js'
+import { defaultDataContent as microlearningSerbian } from '../src/landings/microlearning-advantage-programme-is/dataContent.sr.js'
 import { defaultDataContent as softskillsIs } from '../src/landings/softskills-is/dataContent.js'
 import { defaultDataContent as softskillsIsSerbian } from '../src/landings/softskills-is/dataContent.sr.js'
 import { defaultDataContent as openDayIsSecondary } from '../src/landings/open-day-is-secondary/dataContent.js'
@@ -43,6 +45,8 @@ const landingData = [
   upisJeOtvorenSg,
   upisJeOtvorenIs,
   upisJeOtvorenIsSerbian,
+  microlearningEnglish,
+  microlearningSerbian,
   softskillsIs,
   softskillsIsSerbian,
   openDayIsSecondary,

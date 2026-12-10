@@ -1,8 +1,16 @@
 import { useLandingData } from '../useLandingData'
 import { englishMicrolearningContent as english } from '../microlearningContent.en'
+import understandingIcon from '../assets/icons/understanding.png'
+import potentialIcon from '../assets/icons/potential.png'
+import motivationIcon from '../assets/icons/motivation.png'
+import responsiveTeachingIcon from '../assets/icons/responsive-teaching.png'
+import confidenceIcon from '../assets/icons/confidence.png'
+import independenceIcon from '../assets/icons/independence.png'
+
+const benefitIcons = [understandingIcon, potentialIcon, motivationIcon, responsiveTeachingIcon, confidenceIcon, independenceIcon]
 
 const approaches = [
-  ['Višemesečna edukacija i sertifikacija nastavnika', 'Nastavnici i stručni tim škole prolaze višemesečnu coaching obuku sa ciljem sticanja sertifikacije i dodatne ekspertize za prepoznavanje različitih načina na koje učenici razmišljaju, uče, komuniciraju i usvajaju znanje.'],
+  ['Višemesečna edukacija i sertifikacija nastavnika u oblasti neurodivergentnosti', 'Nastavnici i stručni tim škole prolaze višemesečnu coaching obuku sa ciljem sticanja sertifikacije i dodatne ekspertize u oblasti neurodivergentnosti. Fokus obuke je na razumevanju različitih načina na koje učenici razmišljaju, uče, komuniciraju i usvajaju znanje, kao i na primeni nastavnih metoda koje uvažavaju njihove individualne kognitivne karakteristike, sposobnosti i potrebe.'],
   ['Nastavne metode zasnovane na istraživanju', 'International School sprovodi istraživanje faktora koji utiču na usvajanje znanja – od načina obrade informacija i održavanja pažnje, preko boje glasa nastavnika, do strukture i izbora nastavnih materijala. Rezultati istraživanja biće osnova za unapređenje nastavnog procesa prema stvarnim potrebama učenika.'],
   ['Microlearning planovi i metakognitivne strategije', 'U zavisnosti od potreba učenika, program obuhvata prilagođavanje nastavnih metoda i didaktičkih materijala, primenu metakognitivnih strategija i kreiranje microlearning planova koji omogućavaju postepeno savladavanje složenijih sadržaja.'],
 ]
@@ -34,7 +42,7 @@ export function MicrolearningSections() {
       <section className="microlearning-advantage-programme-program" aria-labelledby="microlearning-program-title">
         <div className="microlearning-advantage-programme-landing-container">
           <p className="microlearning-advantage-programme-micro-eyebrow">Microlearning Advantage Programme</p>
-          <h2 id="microlearning-program-title">{isEnglish ? english.title : "Microlearning Advantage Programme – inovativni program International Schoola za uspešnije učenje"}</h2>
+          <h2 id="microlearning-program-title">{isEnglish ? english.title : "Microlearning Advantage Programme – inovativni program za uspešnije učenje"}</h2>
           <p className="microlearning-advantage-programme-program__intro">{isEnglish ? english.intro : "U International Schoolu proces učenja razvija se kroz poseban program koji se prilagođava svakom učeniku i podržava razvoj njegovih potencijala, zasnovan na stručnom usavršavanju nastavnika, istraživanju kognitivnih procesa i savremenim svetskim praksama u obrazovanju."}</p>
           <div className="microlearning-advantage-programme-program__grid">
             {(isEnglish ? english.approaches : approaches).map(([title, copy], index) => (
@@ -44,7 +52,7 @@ export function MicrolearningSections() {
               </article>
             ))}
           </div>
-          <p className="microlearning-advantage-programme-program__statement"><strong>{isEnglish ? english.statement : "Visoki Cambridge standardi ostaju isti, ali se put do njih prilagođava potrebama učenika."}</strong></p>
+          <p className="microlearning-advantage-programme-program__statement">{isEnglish ? english.statement : "Ključ uspeha naših učenika leži u prilagođavanju metoda učenja njihovim individualnim sposobnostima i potrebama. Razumevanjem načina na koji svaki učenik razmišlja i usvaja znanje omogućavamo mu da razvije svoj puni potencijal, ostvari izuzetne akademske rezultate i dostigne visoke Cambridge standarde obrazovanja."}</p>
         </div>
       </section>
 
@@ -55,7 +63,7 @@ export function MicrolearningSections() {
           <div className="microlearning-advantage-programme-outcomes__grid">
             {(isEnglish ? english.benefits : benefits).map(([title, copy], index) => (
               <article className="microlearning-advantage-programme-outcomes__card" key={title}>
-                <ArtworkSpace name={`Ikonica 0${index + 1}`} icon />
+                <img className="microlearning-advantage-programme-outcomes__icon" src={benefitIcons[index]} alt="" width="88" height="88" loading="lazy" />
                 <h3>{title}</h3><p>{copy}</p>
               </article>
             ))}

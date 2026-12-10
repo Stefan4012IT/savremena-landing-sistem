@@ -7,10 +7,10 @@ export const defaultDataContent = {
   locale: 'sr',
   name: 'Microlearning Advantage Programme | International School',
   seo: {
-    title: 'Upis za 2027/28. je otvoren | International School',
+    title: 'Microlearning Advantage Programme | International School',
     description:
-      'Upis za školsku 2027/28. godinu u International School je otvoren. Obezbedite detetu mesto na vreme i prestižno Cambridge obrazovanje na engleskom jeziku.',
-    ogImageUrl: 'https://sr.international-school.edu.rs/wp-content/uploads/2026/10/IS-enrollmtnt-1200x628-1.jpg',
+      'Otkrijte Microlearning Advantage Programme u International Schoolu: metode učenja prilagođene potrebama vašeg deteta za razvoj potencijala i Cambridge uspeh.',
+    ogImageUrl: '',
   },
   hero: {
     ...baseDataContent.hero,

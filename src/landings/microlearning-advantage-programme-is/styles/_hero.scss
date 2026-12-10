@@ -25,6 +25,7 @@
   &__title-emphasis { color: var(--is-hero-yellow); font-weight: 900; }
   &__message { max-width: 400px; margin: 0; font-size: clamp(22px, 1.8vw, 32px); line-height: 1.4; font-weight: 700; }
   &__message span { color: #ffa707; }
+  &__mobile-image { display: none; }
   &__form-panel {
     position: absolute;
     right: clamp(20px, 5vw, 84px);
@@ -54,5 +55,26 @@
     &__content { width: 100%; }
     &__title { font-size: clamp(42px, 7vw, 68px); }
     &__form-panel { position: static; transform: none; width: 100%; max-width: 600px; }
+  }
+
+  @media (width < 776px) {
+    background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is-microlearning-background-hero-mob.webp');
+
+    &__inner { padding-inline: 0; }
+    &__title,
+    &__message { margin-inline: 20px; }
+    &__form-panel { width: auto; margin-inline: 20px; }
+
+    &__mobile-image {
+      display: block;
+      width: 100%;
+      max-width: none;
+      height: auto;
+      margin-top: 28px;
+    }
+  }
+
+  @media (width < 500px) {
+    &__title { font-size: 32px; }
   }
 }

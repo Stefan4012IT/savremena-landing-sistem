@@ -1,10 +1,10 @@
 export const englishMicrolearningContent = {
-  "title": "Microlearning Advantage Programme – International School’s innovative programme for more effective learning",
+  "title": "Microlearning Advantage Programme – an innovative programme for more effective learning",
   "intro": "At International School, the learning process is shaped by a specialised programme tailored to each student’s individual needs and designed to develop their potential. It is based on teachers’ professional development, research into cognitive processes and contemporary international educational practices.",
   "approaches": [
     [
-      "Comprehensive teacher training and certification",
-      "Teachers and the school’s specialist team undertake a multi-month coaching programme aimed at gaining certification and developing further expertise in recognising the different ways students think, learn, communicate and acquire knowledge."
+      "Comprehensive teacher training and certification in neurodivergence",
+      "Teachers and the school’s specialist team undertake a multi-month coaching programme aimed at gaining certification and developing further expertise in neurodivergence. The training focuses on understanding the different ways students think, learn, communicate and acquire knowledge, as well as applying teaching methods that take account of their individual cognitive characteristics, abilities and needs."
     ],
     [
       "Research-informed teaching methods",
@@ -15,7 +15,7 @@ export const englishMicrolearningContent = {
       "Depending on students’ individual needs, the programme incorporates adaptations to teaching methods and educational materials, the application of metacognitive strategies and the development of microlearning plans that enable students to gradually master more complex content."
     ]
   ],
-  "statement": "The same high Cambridge standards remain, while the path to achieving them is tailored to each student’s needs.",
+  "statement": "The key to our students’ success lies in adapting learning methods to their individual abilities and needs. By understanding how each student thinks and acquires knowledge, we enable them to develop their full potential, achieve exceptional academic results and meet high Cambridge educational standards.",
   "outcomesTitle": "What does this approach to education mean for your child?",
   "benefits": [
     [
