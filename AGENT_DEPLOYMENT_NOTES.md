@@ -90,6 +90,46 @@ curl -I https://iss.savremena.edu.rs/
 
 For JS changes, inspect the production HTML asset and confirm the expected string exists in the downloaded JS.
 
+### Reliable prebuilt frontend deploy
+
+The source repository is currently too large for Railway's code-snapshot upload (about 185 MB). The reliable production flow is to build locally and upload only the generated `dist` package (about 13 MB). This deploys only the `Frontend` service; it does not deploy `backend/`.
+
+```sh
+npm run build
+DEPLOY_DIR="$(mktemp -d /private/tmp/savremena-static-deploy.XXXXXX)"
+cp -a dist "$DEPLOY_DIR/dist"
+cat > "$DEPLOY_DIR/package.json" <<'EOF'
+{
+  "private": true,
+  "scripts": {
+    "start": "serve dist -l tcp://0.0.0.0:${PORT:-4173}"
+  },
+  "dependencies": {
+    "serve": "^14.2.6"
+  }
+}
+EOF
+cat > "$DEPLOY_DIR/nixpacks.toml" <<'EOF'
+[start]
+cmd = "npm start"
+EOF
+
+railway deployment up "$DEPLOY_DIR" \
+  --project 24f67c1a-2071-4cb7-b302-96705b9316b0 \
+  --service Frontend \
+  --environment production \
+  --message "Deploy prebuilt frontend"
+```
+
+The `PORT` expression is required because Railway assigns the runtime port dynamically. After deployment, verify the deployment status and the public response:
+
+```sh
+railway deployment list --service Frontend --environment production --limit 1
+curl -I https://iss.savremena.edu.rs/
+```
+
+Do not use `railway up` from the repository root for the frontend deployment, and do not select `Backend / Strapi` for frontend changes.
+
 ## Backend Deploy
 
 If backend code changed, deploy the `Backend / Strapi` Railway service.
