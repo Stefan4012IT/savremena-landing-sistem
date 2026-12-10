@@ -1,9 +1,9 @@
 import { LeadForm } from './LeadForm'
 import { useLandingData } from '../useLandingData'
 import cambridgeLogo from '../../novo-odeljenje/assets/logos/cambridge-logo-white.png'
-import savremenaGroupLogo from '../../malo-mesta/assets/Logo_sos_sg_001.svg'
 
-const heroImage = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/10/softskill_hero_img_1.1.png'
+const savremenaGroupLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sos-sg-logo-2027.svg'
+const heroImage = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sofskills_hero_img_002.png'
 const heroImageMobile = heroImage
 
 export function HeroSection() {

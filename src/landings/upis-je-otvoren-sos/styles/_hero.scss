@@ -407,6 +407,16 @@
   }
 }
 
+@media (min-width: 1440px) and (max-width: 1919px) {
+  .upis-je-otvoren-sos-hero__title-copy {
+    font-size: 100px;
+  }
+
+  .upis-je-otvoren-sos-hero__title-emphasis {
+    font-size: 200px;
+  }
+}
+
 @media (min-width: 992px) and (max-width: 1200px) {
   .upis-je-otvoren-sos-hero {
     min-height: 780px;

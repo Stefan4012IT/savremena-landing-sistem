@@ -45,9 +45,9 @@ export const dataContent = {
   },
   hero: {
     homeUrl: '/upis-je-otvoren',
-    logoUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/SOS_log_color_white.svg',
+    logoUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/SG-horizontalni-beli-2027.svg',
     ministryLogoUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/07/ministarstvo_prosvete_logo_color_white.png',
-    imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/upis_je_otvoren_img_001.png',
+    imageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/upis_je_otvoren_sos_hero_img.png',
     mobileImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/hero_img_004_mobile.png',
     studentLabel: 'Luna II-1',
     shapeLeftUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/shape-left.svg',

@@ -1,5 +1,5 @@
-import sosLogo from '../../malo-mesta/assets/sos_logo_1.svg'
-import sgLogo from '../../malo-mesta/assets/sg_beli.svg'
+const sosLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/SOS_horizontalni_negativ_white_2027.svg'
+const sgLogo = 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sg_horizontalni_2027_white.svg'
 
 const schools = [
   {

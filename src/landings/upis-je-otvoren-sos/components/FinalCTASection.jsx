@@ -7,7 +7,7 @@ export function FinalCTASection() {
   return (
     <footer className="upis-je-otvoren-sos-landing-footer">
       <div className="upis-je-otvoren-sos-landing-container upis-je-otvoren-sos-landing-footer__inner">
-        <img className="upis-je-otvoren-sos-landing-footer__logo" src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/09/sos_beli.svg" alt="Savremena osnovna škola" />
+        <img className="upis-je-otvoren-sos-landing-footer__logo" src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/sos_logo_2027_white-horizontal.svg" alt="Savremena osnovna škola" />
         <address className="upis-je-otvoren-sos-landing-footer__contact">
           <span>{footer.addressLine1}</span>
           <span>{footer.addressLine2}</span>
