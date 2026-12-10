@@ -25,16 +25,6 @@ const benefits = [
   ['Veća samostalnost u učenju', 'Učenici razvijaju efikasnije strategije učenja koje mogu da koriste tokom celokupnog obrazovanja.'],
 ]
 
-function ArtworkSpace({ name, icon = false, dimensions = '1200 × 750 px' }) {
-  const { locale } = useLandingData()
-  return (
-    <div className={`microlearning-advantage-programme-artwork${icon ? ' microlearning-advantage-programme-artwork--icon' : ''}`} role="img" aria-label={locale === 'en' ? `Illustration placeholder: ${icon ? 'icon' : 'programme'}, ${icon ? '264 × 264 px' : dimensions}` : `Predviđeno mesto za ilustraciju: ${name}`}>
-      <span aria-hidden="true">{icon ? '✦' : 'IS'}</span>
-      <small>{icon ? '264 × 264 px' : dimensions}</small>
-    </div>
-  )
-}
-
 export function MicrolearningSections() {
   const { locale } = useLandingData()
   const isEnglish = locale === 'en'
@@ -90,13 +80,13 @@ export function MicrolearningSections() {
             <p>{isEnglish ? english.understanding[1] : "Nastavne metode unapređuju se na osnovu istraživanja faktora koji utiču na proces učenja, sa ciljem da učenici efikasnije usvajaju znanje, prevazilaze izazove i razvijaju svoje sposobnosti uz očuvanje visokih Cambridge akademskih standarda."}</p>
             <a className="microlearning-advantage-programme-understanding__link" href="https://sr.international-school.edu.rs/jedina-skola-u-regionu-program-za-uspesnije-ucenje-i-razvoj-potencijala-neurodivergentnih-ucenika/">{isEnglish ? english.learnMore : "Saznajte više o programu za neurodivergentne učenike"} <span aria-hidden="true">→</span></a>
           </div>
-          <ArtworkSpace name="One Classroom. Many Brains" dimensions="1200 × 900 px" />
+          <img className="microlearning-advantage-programme-section-image" src="https://www.international-school.edu.rs/wp-content/uploads/2026/12/microlearning_img_1.jpg" alt={isEnglish ? 'One Classroom. Many Brains.' : 'Razumevanje različitih načina učenja'} width="1200" height="900" loading="lazy" />
         </div>
       </section>
 
       <section className="microlearning-advantage-programme-lifelong" aria-labelledby="microlearning-lifelong-title">
         <div className="microlearning-advantage-programme-landing-container microlearning-advantage-programme-lifelong__inner">
-          <ArtworkSpace name="Prednost za ceo život" dimensions="1200 × 900 px" />
+          <img className="microlearning-advantage-programme-section-image" src="https://www.international-school.edu.rs/wp-content/uploads/2026/12/microlearning_img_2.jpg" alt={isEnglish ? 'Learning strategies for life' : 'Strategije učenja za ceo život'} width="1200" height="900" loading="lazy" />
           <div>
             <p className="microlearning-advantage-programme-micro-eyebrow">{isEnglish ? "An advantage that lasts" : "Prednost koja ostaje"}</p>
             <h2 id="microlearning-lifelong-title">{isEnglish ? english.lifelongTitle : "Razumevanje sopstvenog načina učenja je prednost za ceo život"}</h2>
