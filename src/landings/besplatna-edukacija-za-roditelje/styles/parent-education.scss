@@ -31,7 +31,12 @@
   &__button { display: inline-flex; min-height: 50px; width: fit-content; align-items: center; justify-content: center; margin-top: 30px; border: 1px solid var(--pe-red); border-radius: 50px; padding: 13px 20px; background: var(--pe-red); color: #fff; font-size: 1rem; font-weight: 800; text-align: center; text-decoration: none; }
   &__event { padding-block: clamp(72px, 9vw, 128px); }
   &__event--sand { padding-block: 0; }
+  &__event--closed { padding: clamp(32px, 4vw, 56px) clamp(16px, 2vw, 28px); }
   &__event--sand, &__why { background: #fff; }
+  &__event--closed { position: relative; overflow: hidden; }
+  &__event--closed::after { position: absolute; z-index: 2; inset: 0; background: rgba(8, 35, 71, .58); content: ''; pointer-events: none; }
+  &__event--closed > .parent-education__container { position: relative; z-index: 1; width: min(1160px, 100%); }
+  &__event-status { position: absolute; z-index: 3; top: 50%; left: 50%; border: 3px solid #fff; border-radius: 999px; padding: 14px 30px; color: #fff; font-size: clamp(1.4rem, 3vw, 2.4rem); font-weight: 900; letter-spacing: .04em; text-transform: uppercase; transform: translate(-50%, -50%) rotate(-5deg); pointer-events: none; }
   &__program-area { display: grid; width: min(1160px, calc(100% - 40px)); grid-template-columns: minmax(0, 1fr) minmax(360px, 400px); gap: clamp(42px, 6vw, 88px); margin-inline: auto; align-items: stretch; background: #fff; }
   &__program-main { min-width: 0; background: #fff; }
   &__program-main .parent-education__container { width: 100%; margin: 0; }
@@ -132,6 +137,8 @@
     &__button { width: 100%; margin-top: 24px; }
     &__event { padding-block: 64px; }
     &__event--sand { padding-block: 0; }
+    &__event--closed { padding: 32px 16px; }
+    &__event--closed > .parent-education__container { width: 100%; }
     &__speaker { grid-template-columns: 78px minmax(0, 1fr); gap: 16px; align-items: center; }
     &__speaker img { width: 78px; }
     &__speaker p { margin-top: 0; }

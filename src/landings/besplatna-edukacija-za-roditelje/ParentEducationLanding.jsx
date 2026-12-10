@@ -66,7 +66,7 @@ function EventForm({ events, slug }) {
       <input className="parent-education__honeypot" type="text" name="website" tabIndex="-1" autoComplete="off" aria-hidden="true" />
       <select name="event" aria-label="Izaberite predavanje" required defaultValue="">
         <option value="" disabled>Izaberite predavanje</option>
-        {events.map((event) => <option value={event.title} key={event.id}>{event.title}</option>)}
+        {events.filter((event) => event.registrationOpen !== false).map((event) => <option value={event.title} key={event.id}>{event.title}</option>)}
       </select>
       <input name="name" placeholder="Ime i prezime" autoComplete="name" required />
       <input name="email" type="email" placeholder="E-mail" autoComplete="email" required />
@@ -84,7 +84,8 @@ function EventSection({ event, index }) {
   const detailLabels = ['Datum', 'Vreme', 'Lokacija', 'Trajanje']
 
   return (
-    <section className={`parent-education__event parent-education__event--${index % 2 ? 'sand' : 'white'}`} id={event.id}>
+    <section className={`parent-education__event parent-education__event--${index % 2 ? 'sand' : 'white'}${event.registrationOpen === false ? ' parent-education__event--closed' : ''}`} id={event.id}>
+      {event.registrationOpen === false ? <span className="parent-education__event-status" aria-label="Predavanje je završeno">Završeno</span> : null}
       <div className="parent-education__container">
         <div className="parent-education__event-copy">
           <p className="parent-education__eyebrow">{event.label}</p>
