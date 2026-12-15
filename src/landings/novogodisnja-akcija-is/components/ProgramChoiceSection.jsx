@@ -1,5 +1,5 @@
-import cambridgeLogo from '../assets/cambridge-international-logo.webp'
-import ministryLogo from '../assets/ministarstvo-prosvete-logo.webp'
+import cambridgeLogo from '../../black-friday-is/assets/cambridge-international-logo.webp'
+import ministryLogo from '../../black-friday-is/assets/ministarstvo-prosvete-logo.webp'
 import { useLandingData } from '../useLandingData'
 
 export function ProgramChoiceSection() {

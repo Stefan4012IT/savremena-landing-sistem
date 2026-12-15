@@ -1,4 +1,4 @@
-import cambridgeLogo from '../assets/logos/cambridge-logo-white.png'
+import cambridgeLogo from '../../black-friday-is/assets/logos/cambridge-logo-white.png'
 import { LeadForm } from './LeadForm'
 import { useLandingData } from '../useLandingData'
 
