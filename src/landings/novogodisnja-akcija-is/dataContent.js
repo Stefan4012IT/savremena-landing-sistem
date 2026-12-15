@@ -114,8 +114,8 @@ export const defaultDataContent = {
   locale: 'en',
   name: 'The right moment | International School',
   seo: {
-    title: 'Black Friday: Up to 38% Off Tuition | International School',
-    description: 'Enrol your child at International School today and receive up to 38% off tuition. Choose a Cambridge international education for their future.',
+    title: 'Black Friday: Up to 37% Off Tuition | International School',
+    description: 'Enrol your child at International School today and receive up to 37% off tuition. Choose a Cambridge international education for their future.',
     ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_og_jos_samo_danas_1200x628-eng.jpg',
   },
   blackFridayOverview: null,
@@ -131,10 +131,10 @@ export const defaultDataContent = {
     ],
     eventDate: 'ONLY TODAY',
     eventDescriptionStart: 'Enrol at International School and receive up to ',
-    eventDescriptionEmphasis: '38% off tuition.',
+    eventDescriptionEmphasis: '37% off tuition.',
     copyParagraphs: [
       'While many people this week are focusing on discounts and deals on products, International School is offering you something far more valuable – the opportunity to invest in your child’s future.',
-      'With an exclusive discount of up to 38%, available only today, you can give your child an education that prepares them for the best universities and opens the door to an international future.',
+      'With an exclusive discount of up to 37%, available only today, you can give your child an education that prepares them for the best universities and opens the door to an international future.',
       'Do not miss the opportunity to secure a world-class education for your child’s happy and successful future!',
     ],
     titleFirstLine: '2027/28',
@@ -218,8 +218,8 @@ export const defaultDataContent = {
   },
   specialOffer: {
     ...serbianLandingData.specialOffer,
-    title: 'Up to 38% off tuition – an opportunity you do not want to miss!',
-    text: 'Give your child an outstanding education with up to 38% off tuition only today. International School provides an inspiring environment that develops talent, encourages creativity and prepares students for academic and professional success around the world.',
+    title: 'Up to 37% off tuition – an opportunity you do not want to miss!',
+    text: 'Give your child an outstanding education with up to 37% off tuition only today. International School provides an inspiring environment that develops talent, encourages creativity and prepares students for academic and professional success around the world.',
   },
   enrollmentHelp: {
     ...serbianLandingData.enrollmentHelp,

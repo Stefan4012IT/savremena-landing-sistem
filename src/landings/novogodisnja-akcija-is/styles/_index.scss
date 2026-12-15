@@ -7,6 +7,7 @@
 @use './cards';
 @use './form';
 @use './contact-widget';
+@use './snow';
 
 .novogodisnja-akcija-is-landing {
   --sos-yellow: #06234b;
@@ -30,6 +31,10 @@
 }
 
 .novogodisnja-akcija-is-landing {
+  h1 strong {
+    font-size: .88em;
+  }
+
   p,
   li,
   a,

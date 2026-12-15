@@ -1,5 +1,5 @@
 .novogodisnja-akcija-is-scholarship-offer {
-  background: #ffffff;
+  background: transparent;
 
   .novogodisnja-akcija-is-landing & {
     padding-top: 220px;
@@ -110,7 +110,7 @@
 
 .novogodisnja-akcija-is-modern-education,
 .novogodisnja-akcija-is-benefits-section {
-  background: #ffffff;
+  background: transparent;
 }
 
 @media (max-width: 1040px) {
@@ -229,12 +229,12 @@
 }
 
 .novogodisnja-akcija-is-testimonials-section {
-  background: #ffffff;
+  background: transparent;
 }
 
 .novogodisnja-akcija-is-partner-logos {
   padding: 96px 0 0;
-  background: #ffffff;
+  background: transparent;
 
   &__grid {
     display: grid;
@@ -272,10 +272,29 @@
 }
 
 .novogodisnja-akcija-is-stats-section {
+  position: relative;
+  overflow: hidden;
+  padding-bottom: clamp(164px, 15vw, 280px);
   background: var(--gradient-brand);
   color: #ffffff;
 
+  &::after {
+    position: absolute;
+    z-index: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100%;
+    min-width: 980px;
+    aspect-ratio: 3 / 1;
+    background: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/novogodisnja-akcija-is-winter-scene.png') center bottom / 100% auto no-repeat;
+    content: '';
+    pointer-events: none;
+    transform: translateX(-50%);
+  }
+
   &__grid {
+    position: relative;
+    z-index: 1;
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: clamp(18px, 2.2vw, 34px);
@@ -305,10 +324,11 @@
     font-weight: 800;
     line-height: 1.14;
   }
+
 }
 
 .novogodisnja-akcija-is-future-space {
-  background: #ffffff;
+  background: transparent;
 
   &__carousel {
     overflow-x: auto;
@@ -426,7 +446,7 @@
 
 .novogodisnja-akcija-is-directions-section,
 .novogodisnja-akcija-is-enrollment-help {
-  background: #ffffff;
+  background: transparent;
 }
 
 .novogodisnja-akcija-is-directions-section {
@@ -437,7 +457,7 @@
 }
 
 .novogodisnja-akcija-is-school-stage {
-  background: #ffffff;
+  background: transparent;
 
   &__box {
     position: relative;
@@ -547,7 +567,7 @@
 }
 
 .novogodisnja-akcija-is-college-promo {
-  background: #ffffff;
+  background: transparent;
 
   &__box {
     position: relative;
@@ -623,7 +643,7 @@
 }
 
 .novogodisnja-akcija-is-program-choice {
-  background: #ffffff;
+  background: transparent;
 
   &__grid {
     display: grid;
@@ -677,11 +697,29 @@
 }
 
 .novogodisnja-akcija-is-special-offer {
-  padding-block: clamp(32px, 4vw, 52px);
+  position: relative;
+  overflow: hidden;
+  padding: clamp(32px, 4vw, 52px) 0 clamp(164px, 15vw, 280px);
   background: var(--gradient-brand);
   color: #ffffff;
 
+  &::after {
+    position: absolute;
+    z-index: 0;
+    bottom: 0;
+    left: 50%;
+    width: 100%;
+    min-width: 980px;
+    aspect-ratio: 3 / 1;
+    background: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/novogodisnja-akcija-is-winter-scene.png') center bottom / 100% auto no-repeat;
+    content: '';
+    pointer-events: none;
+    transform: translateX(-50%);
+  }
+
   &__box {
+    position: relative;
+    z-index: 1;
     display: grid;
     grid-template-columns: 1fr;
     gap: 16px;
@@ -711,8 +749,6 @@
   }
 
   &__text {
-    width: min(100%, 1160px);
-    max-width: 1160px;
     margin: 14px 0 0;
     color: rgba(255, 255, 255, 0.9);
     font-size: clamp(1rem, 1.4vw, 1.2rem);
@@ -735,7 +771,7 @@
 }
 
 .novogodisnja-akcija-is-enrollment-help {
-  background: #ffffff;
+  background: transparent;
   padding-top: 0;
 
   &__inner {
@@ -947,6 +983,15 @@
 }
 
 @media (max-width: 680px) {
+  .novogodisnja-akcija-is-stats-section,
+  .novogodisnja-akcija-is-special-offer {
+    padding-bottom: 174px;
+
+    &::after {
+      min-width: 760px;
+    }
+  }
+
   .novogodisnja-akcija-is-stats-section__grid {
     grid-template-columns: 1fr;
     gap: 34px;

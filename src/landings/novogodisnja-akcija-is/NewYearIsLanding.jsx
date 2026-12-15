@@ -14,6 +14,7 @@ import { EnrollmentCtaSection } from './components/EnrollmentCtaSection'
 import { TestimonialsSection } from './components/TestimonialsSection'
 import { FinalCTASection } from './components/FinalCTASection'
 import { ContactWidget } from './components/ContactWidget'
+import { SnowOverlay } from './components/SnowOverlay'
 import { CanvasBackgroundPreview } from './components/CanvasBackgroundPreview'
 import { LandingDataProvider } from './LandingDataProvider'
 
@@ -24,6 +25,7 @@ export function NewYearIsLanding({ data }) {
   return (
     <LandingDataProvider value={data}>
       <main className="novogodisnja-akcija-is-root novogodisnja-akcija-is-landing">
+        <SnowOverlay />
         <HeroSection />
         {showCanvasPreview ? <CanvasBackgroundPreview /> : null}
         <EmotionalTurnSection />

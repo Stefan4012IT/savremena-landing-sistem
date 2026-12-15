@@ -1,8 +1,8 @@
 import { useLandingData } from '../useLandingData'
 
 function renderOfferText(text, isEnglish) {
-  const highlights = isEnglish ? /^(38%|only today)$/ : /^(38%|još samo danas!)$/
-  const parts = text.split(isEnglish ? /(38%|only today)/g : /(38%|još samo danas!)/g)
+  const highlights = isEnglish ? /^(37%|only today)$/ : /^(37%|još samo danas!)$/
+  const parts = text.split(isEnglish ? /(37%|only today)/g : /(37%|još samo danas!)/g)
 
   return parts.map((part, index) => (highlights.test(part) ? <strong key={`${part}-${index}`}>{part}</strong> : part))
 }

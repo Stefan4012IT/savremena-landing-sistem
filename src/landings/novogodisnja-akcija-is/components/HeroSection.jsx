@@ -29,14 +29,22 @@ function EventStrip({ hero, isEnglish, className = '' }) {
 }
 
 function renderCampaignParagraph(paragraph, isEnglish) {
-  const emphasisPattern = isEnglish ? /(38%|only today)/g : /(38%|još samo danas)/g
-  const emphasizedParts = new Set(isEnglish ? ['38%', 'only today'] : ['38%', 'još samo danas'])
+  const emphasisPattern = isEnglish ? /(37%|only today)/g : /(37%|još samo danas)/g
+  const emphasizedParts = new Set(isEnglish ? ['37%', 'only today'] : ['37%', 'još samo danas'])
 
   return paragraph.split(emphasisPattern).map((part, index) => (
     emphasizedParts.has(part)
       ? <strong key={`${part}-${index}`}>{part}</strong>
       : part
   ))
+}
+
+function renderTitle(text, highlight) {
+  if (!highlight || !text.includes(highlight)) return text
+
+  const [before, ...after] = text.split(highlight)
+
+  return <>{before}<strong className="novogodisnja-akcija-is-hero__title-highlight">{highlight}</strong>{after.join(highlight)}</>
 }
 
 export function HeroSection() {
@@ -69,11 +77,13 @@ export function HeroSection() {
       <div className="novogodisnja-akcija-is-hero__inner">
         <div className="novogodisnja-akcija-is-hero__content" aria-label={isEnglish ? 'This is an investment in your child’s international future' : 'Ovo je investicija u internacionalnu budućnost vašeg deteta'}>
           <h1 className="novogodisnja-akcija-is-hero__title">
-            {hero.titleLines.map(({ text, emphasis }, index) => (
-              <span className="novogodisnja-akcija-is-hero__title-line" key={`${text}-${index}`}>
-                {emphasis ? <strong className="novogodisnja-akcija-is-hero__title-emphasis">{text}</strong> : text}
-              </span>
-            ))}
+            {hero.titleLines.length === 1 && !hero.titleLines[0].emphasis
+              ? renderTitle(hero.titleLines[0].text, hero.titleHighlight)
+              : hero.titleLines.map(({ text, emphasis }, index) => (
+                <span className="novogodisnja-akcija-is-hero__title-line" key={`${text}-${index}`}>
+                  {emphasis ? <strong className="novogodisnja-akcija-is-hero__title-emphasis">{text}</strong> : text}
+                </span>
+              ))}
           </h1>
           <div className="novogodisnja-akcija-is-hero__mobile-layer-wrap">
             <img
