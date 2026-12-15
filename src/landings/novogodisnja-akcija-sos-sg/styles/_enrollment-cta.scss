@@ -1,0 +1,159 @@
+.novogodisnja-akcija-sos-sg-enrollment-cta {
+  background: transparent;
+  color: #07080c;
+
+  &__inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(360px, 0.72fr);
+    gap: 96px;
+    width: min(100% - (var(--landing-container-padding) * 2), var(--landing-container-max));
+    margin: auto;
+    align-items: center;
+  }
+
+  &__content {
+    max-width: 760px;
+  }
+
+  &__side {
+    display: grid;
+    gap: 28px;
+  }
+
+  &__eyebrow {
+    margin: 0 0 16px;
+    color: #8d0c1f;
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    margin: 0;
+    color: #07080c;
+    font-size: clamp(2rem, 4vw, 4rem);
+    line-height: 1.05;
+  }
+
+  &__content > p:not(.novogodisnja-akcija-sos-sg-enrollment-cta__eyebrow) {
+    margin: 22px 0 0;
+    color: var(--color-text);
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    line-height: 1.45;
+  }
+
+  &__content > p.novogodisnja-akcija-sos-sg-enrollment-cta__highlight {
+    border-left: 4px solid #ffa700;
+    padding-left: 16px;
+    color: #07080c;
+    font-weight: 850;
+  }
+
+  &__price {
+    color: #ffa700;
+    font-weight: 850;
+  }
+
+  &__steps-title {
+    margin: 0;
+    color: #07080c;
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    font-weight: 800;
+  }
+
+  &__steps {
+    display: grid;
+    gap: 10px;
+    margin: 12px 0 0;
+    padding-left: 1.4em;
+    color: var(--color-text);
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    line-height: 1.45;
+  }
+
+  &__steps a {
+    color: #8d0c1f;
+    font-weight: 800;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+  }
+
+  &__form-panel {
+    border-radius: 24px;
+    padding: clamp(20px, 2vw, 28px);
+    background: #8d0c1f;
+    color: #ffffff;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form {
+    gap: 8px;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form__header {
+    gap: 4px;
+    margin-bottom: 0;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form__header h2 {
+    color: #ffffff;
+    font-size: clamp(1.35rem, 1.7vw, 1.75rem);
+    line-height: 1.08;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form input,
+  &__form-panel .novogodisnja-akcija-sos-sg-form select {
+    min-height: 40px;
+    padding: 8px 12px;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form button {
+    width: fit-content;
+    min-height: 38px;
+    justify-self: center;
+    margin-top: 0;
+    padding: 8px 16px;
+    background: #ffa700;
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 1439px) {
+  .novogodisnja-akcija-sos-sg-enrollment-cta__inner {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .novogodisnja-akcija-sos-sg-enrollment-cta__content {
+    width: 100%;
+    max-width: none;
+  }
+
+  .novogodisnja-akcija-sos-sg-enrollment-cta__form-panel {
+    width: 100%;
+  }
+
+  .novogodisnja-akcija-sos-sg-enrollment-cta__side {
+    width: 100%;
+  }
+}
+
+@media (min-width: 981px) and (max-width: 1439px) {
+  .novogodisnja-akcija-sos-sg-enrollment-cta__side {
+    width: 75%;
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 980px) {
+  .novogodisnja-akcija-sos-sg-enrollment-cta__side {
+    grid-template-columns: 1fr;
+  }
+
+  .novogodisnja-akcija-sos-sg-enrollment-cta__steps-wrap {
+    order: 1;
+  }
+
+  .novogodisnja-akcija-sos-sg-enrollment-cta__form-panel {
+    order: 2;
+  }
+}

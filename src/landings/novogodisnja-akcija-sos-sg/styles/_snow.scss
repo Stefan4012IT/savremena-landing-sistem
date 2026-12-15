@@ -1,0 +1,47 @@
+.novogodisnja-akcija-sos-sg-snow {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.novogodisnja-akcija-sos-sg-snow__flake {
+  position: absolute;
+  top: -12vh;
+  left: var(--snow-left);
+  width: var(--snow-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: rgb(255 255 255 / var(--snow-opacity));
+  box-shadow: 0 0 calc(var(--snow-size) * 1.5) rgb(255 255 255 / 0.42);
+  animation: novogodisnja-akcija-sos-sg-snowfall var(--snow-duration) linear var(--snow-delay) infinite;
+}
+
+@keyframes novogodisnja-akcija-sos-sg-snowfall {
+  from {
+    transform: translate3d(0, -4vh, 0);
+  }
+
+  25% {
+    transform: translate3d(var(--snow-sway-right), 25vh, 0);
+  }
+
+  50% {
+    transform: translate3d(var(--snow-sway-left), 55vh, 0);
+  }
+
+  75% {
+    transform: translate3d(var(--snow-sway-right), 85vh, 0);
+  }
+
+  to {
+    transform: translate3d(var(--snow-drift), 118vh, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .novogodisnja-akcija-sos-sg-snow__flake {
+    animation-play-state: paused;
+  }
+}

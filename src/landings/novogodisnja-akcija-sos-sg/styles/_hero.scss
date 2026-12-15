@@ -1,0 +1,535 @@
+.landing--novogodisnja-akcija-sos-sg {
+  min-height: 100vh;
+  overflow-x: hidden;
+  overflow-x: clip;
+  background: #ffffff;
+  --color-primary: #07080c;
+  --color-primary-dark: #07080c;
+  --color-red: #8d0c1f;
+  --gradient-brand: #ffa700;
+}
+
+.novogodisnja-akcija-sos-sg-hero {
+  position: relative;
+  overflow: visible;
+  padding: clamp(32px, 5vw, 72px) 0 0;
+  background: #ffffff url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/novogodisnja_akcija_2027_background_hero.webp') center / cover no-repeat;
+  color: #002965;
+  --hero-content-left: max(var(--landing-container-padding), calc((100% - var(--landing-container-max)) / 2));
+
+  &__header {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 22px var(--hero-content-left);
+  }
+
+  &__logo {
+    display: inline-flex;
+    width: clamp(260px, 22vw, 360px);
+    min-height: 56px;
+    align-items: center;
+    text-decoration: none;
+  }
+
+  &__logo img {
+    width: 100%;
+    height: auto;
+  }
+
+  &__institution-logos {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(18px, 3vw, 38px);
+  }
+
+  &__institution-logos img {
+    display: block;
+    width: auto;
+    max-width: min(28vw, 220px);
+    max-height: clamp(38px, 5vw, 62px);
+    object-fit: contain;
+  }
+
+  &__school-logos {
+    position: absolute;
+    bottom: 24px;
+    left: var(--hero-content-left);
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 2.5vw, 36px);
+  }
+
+  &__school-logos img {
+    display: block;
+    width: auto;
+    max-width: min(22vw, 250px);
+    height: clamp(34px, 4vw, 52px);
+    object-fit: contain;
+  }
+
+  &__inner {
+    position: static;
+    width: min(100% - (var(--landing-container-padding) * 2), var(--landing-container-max));
+    min-height: 790px;
+    margin: 0 auto;
+    padding-top: 120px;
+  }
+
+  &__content {
+    position: static;
+    width: min(100%, 1280px);
+  }
+
+  &__mobile-image-wrap {
+    display: none;
+  }
+
+  &__content > :not(.novogodisnja-akcija-sos-sg-hero__visual-wrap) {
+    position: relative;
+    z-index: 1;
+  }
+
+  h1 {
+    display: grid;
+    justify-items: start;
+    max-width: 50%;
+    margin: 0;
+    color: #ffffff;
+    font-size: 4.6rem;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.045em;
+  }
+
+  &__title-prefix,
+  &__title-emphasis,
+  &__title-continuation {
+    display: block;
+  }
+
+  &__title-emphasis {
+    color: #ffa700;
+    font-size: 1.5em;
+    font-weight: 900;
+    line-height: 0.9;
+  }
+
+  &__title-continuation {
+    max-width: 600px;
+  }
+
+  &__highlight {
+    color: #ffa700;
+    font-weight: 850;
+  }
+
+  &__bold {
+    color: #ffa700;
+    font-weight: 900;
+  }
+
+  &__title-bold {
+    color: #ffa700;
+    font-weight: 950;
+  }
+
+  &__subtitle {
+    margin: clamp(18px, 2.5vw, 30px) 0 0;
+    color: #002965;
+    font-size: clamp(1.35rem, 2vw, 1.8rem);
+    font-weight: 850;
+    line-height: 1.12;
+  }
+
+  &__copy {
+    width: 700px;
+    max-width: 100%;
+    margin-top: 24px;
+  }
+
+  &__conclusion,
+  &__copy p {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1rem, 1.18vw, 1.16rem);
+    font-weight: 550;
+    line-height: 1.5;
+  }
+
+  &__copy p {
+    font-size: 20px;
+  }
+
+  &__copy p + p {
+    margin-top: 14px;
+  }
+
+  &__skills {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 22px;
+  }
+
+  &__skills span {
+    border-radius: 999px;
+    padding: 7px 11px;
+    color: #8d0c1f;
+    background: #ffffff;
+    font-size: clamp(0.78rem, 0.88vw, 0.9rem);
+    font-weight: 800;
+    line-height: 1.15;
+    text-align: center;
+  }
+
+  &__conclusion {
+    margin-top: 20px;
+    border-left: 3px solid #ffa700;
+    padding-left: 15px;
+    color: #002965;
+    font-weight: 750;
+  }
+
+  &__form-panel {
+    position: absolute;
+    right: auto;
+    left: var(--hero-content-left);
+    top: 100%;
+    bottom: auto;
+    z-index: 3;
+    width: clamp(540px, 34vw, 660px);
+    border: 1px solid rgba(255, 255, 255, 0.24);
+    border-radius: 20px;
+    padding: clamp(18px, 2vw, 26px);
+    background: rgba(46, 22, 22, 0.36);
+    backdrop-filter: blur(20px) saturate(115%);
+    -webkit-backdrop-filter: blur(20px) saturate(115%);
+    color: #ffffff;
+    transform: translateY(-66.6667%);
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form {
+    gap: 10px;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form__header {
+    gap: 4px;
+    margin-bottom: 0;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form__header h2 {
+    color: #ffffff;
+    font-size: clamp(1.45rem, 2vw, 2rem);
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form__header p {
+    margin: 0;
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form input,
+  &__form-panel .novogodisnja-akcija-sos-sg-form select {
+    min-height: 42px;
+    padding: 8px 12px;
+  }
+
+  &__form-panel .novogodisnja-akcija-sos-sg-form button {
+    min-height: 44px;
+    margin-top: 0;
+    padding: 10px 18px;
+    background: #8d0c1f;
+    color: #ffffff;
+  }
+}
+
+@media (max-width: 1040px) {
+  .novogodisnja-akcija-sos-sg-hero {
+    margin-bottom: 0;
+    padding-bottom: 56px;
+    &__inner {
+      min-height: auto;
+      padding-top: 112px;
+    }
+
+    &__content {
+      width: 100%;
+      max-width: 100%;
+      position: relative;
+    }
+
+    h1 {
+      max-width: 100%;
+    }
+
+    &__form-panel {
+      position: relative;
+      top: auto;
+      left: auto;
+      right: auto;
+      bottom: auto;
+      width: min(100% - (var(--landing-container-padding) * 2), 590px);
+      margin: 34px auto 0;
+      transform: none;
+    }
+
+    &__school-logos {
+      position: static;
+      width: min(100% - (var(--landing-container-padding) * 2), var(--landing-container-max));
+      margin: 24px auto 0;
+    }
+
+    &__school-logos img {
+      max-width: 32vw;
+      height: 42px;
+    }
+  }
+}
+
+@media (max-width: 1040px) {
+  .novogodisnja-akcija-sos-sg-hero {
+    padding-bottom: 0;
+    background-image: none;
+    background-color: #ffffff;
+
+    &__header {
+      gap: 14px;
+      padding: 16px var(--hero-content-left);
+    }
+
+    &__logo {
+      width: min(45vw, 190px);
+      min-height: 46px;
+    }
+
+    &__institution-logos {
+      gap: 10px;
+    }
+
+    &__institution-logos img {
+      max-width: 20vw;
+      max-height: 34px;
+    }
+
+    &__school-logos {
+      gap: 14px;
+    }
+
+    &__school-logos img {
+      max-width: 42vw;
+      height: 34px;
+    }
+
+    &__inner {
+      box-sizing: border-box;
+      width: 100%;
+      gap: 18px;
+      padding: 64px 0 0;
+    }
+
+    h1 {
+      box-sizing: border-box;
+      width: 100%;
+      max-width: 100%;
+      position: relative;
+      isolation: isolate;
+      font-size: clamp(2.8rem, 12vw, 4.8rem);
+      line-height: 0.88;
+      padding: clamp(28px, 8vw, 48px) var(--landing-container-padding);
+    }
+
+    h1::before {
+      position: absolute;
+      z-index: -1;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/novogodisnja_akcija_2027_background_hero.webp') center / cover no-repeat;
+      content: '';
+    }
+
+    &__content > :not(h1) {
+      margin-inline: var(--landing-container-padding);
+    }
+
+    &__copy {
+      width: auto;
+    }
+
+    &__copy p {
+      font-size: 22px;
+      line-height: 1.1;
+    }
+
+    &__skills {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    &__form-panel {
+      width: calc(100% - (var(--landing-container-padding) * 2));
+      margin-top: 26px;
+      padding: 20px;
+    }
+  }
+}
+
+@media (max-width: 599px) {
+  .novogodisnja-akcija-sos-sg-hero h1::before {
+    background-position: right top;
+  }
+}
+
+@media (min-width: 1041px) and (max-width: 1599px) {
+  .novogodisnja-akcija-sos-sg-hero {
+    background-position: 85% 50%;
+  }
+
+}
+
+@media (min-width: 701px) and (max-width: 1040px) {
+  .novogodisnja-akcija-sos-sg-hero {
+    background-position: right top;
+  }
+}
+
+@media (max-width: 1040px) {
+  .novogodisnja-akcija-sos-sg-hero h1::before {
+    background-position: right top;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .novogodisnja-akcija-sos-sg-hero__inner {
+    min-height: 720px;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1600px) {
+  .novogodisnja-akcija-sos-sg-hero {
+    &__copy {
+      width: 35%;
+    }
+
+    &__form-panel {
+      right: var(--hero-content-left);
+      left: auto;
+      transform: translateY(-50%);
+    }
+  }
+}
+
+@media (min-width: 1041px) and (max-width: 1399px) {
+  .novogodisnja-akcija-sos-sg-hero {
+    background-position: 47% 50%;
+
+    &__copy {
+      width: 45%;
+    }
+
+    &__form-panel {
+      right: var(--hero-content-left);
+      left: auto;
+      transform: translateY(-30%);
+    }
+  }
+
+  .novogodisnja-akcija-sos-sg-school-intro {
+    padding-top: 240px;
+  }
+}
+
+@media (min-width: 1041px) and (max-width: 1699px) {
+  .novogodisnja-akcija-sos-sg-hero__content {
+    width: min(100%, 1280px);
+  }
+}
+
+@media (min-width: 776px) and (max-width: 1040px) {
+  .novogodisnja-akcija-sos-sg-school-intro {
+    padding-top: 0;
+  }
+
+  .novogodisnja-akcija-sos-sg-hero {
+    background-image: url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/novogodisnja_akcija_2027_background_hero.webp');
+    background-position: right top;
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+
+    h1 {
+      width: 50%;
+      padding-top: 0;
+      font-size: clamp(2.8rem, 12vw, 2.8rem);
+    }
+
+    &__title-emphasis {
+      padding-top: 8px;
+      font-size: 1em;
+    }
+
+    h1::before {
+      background: none;
+    }
+
+    &__copy {
+      margin-top: 164px;
+      padding: 24px;
+      background: #ffffff;
+    }
+
+    &__copy p {
+      color: #787878;
+    }
+  }
+}
+
+@media (max-width: 775px) {
+  .novogodisnja-akcija-sos-sg-school-intro {
+    padding-top: 0 !important;
+  }
+
+  .novogodisnja-akcija-sos-sg-hero {
+    padding: 0 0 24px;
+    background-color: #ffffff;
+    background-image: url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/novogodisnja_akcija_2027_background_hero.webp');
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    h1::before {
+      content: none;
+    }
+
+    .novogodisnja-akcija-sos-sg-hero__content > .novogodisnja-akcija-sos-sg-hero__mobile-image-wrap {
+      display: block;
+      width: 100vw;
+      margin-inline: calc(50% - 50vw);
+      border-bottom: 3px solid #ffa700;
+    }
+
+    &__mobile-image {
+      display: block;
+      width: calc(100% - (var(--landing-container-padding) * 2));
+      height: auto;
+      margin: 0 auto;
+    }
+
+    &__copy p {
+      color: #ffffff;
+    }
+
+    &__title-emphasis {
+      padding-top: 8px;
+      font-size: 1.15em;
+    }
+  }
+}

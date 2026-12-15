@@ -1,0 +1,63 @@
+.novogodisnja-akcija-sos-sg-testimonials {
+  background: #ffffff;
+
+  .section-header__eyebrow {
+    color: #8d0c1f;
+  }
+
+  .testimonials-carousel,
+  .testimonials-carousel__track {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  .testimonial-card,
+  .testimonial-card__body {
+    background: #8d0c1f;
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .testimonial-card {
+    box-shadow: none;
+  }
+
+  .testimonial-card__footer {
+    box-sizing: border-box;
+    border: 2px solid #8d0c1f;
+    border-radius: 0 0 22px 22px;
+  }
+
+  .testimonial-card h3,
+  .testimonial-card p,
+  .testimonial-card__video-person,
+  .testimonial-card__avatar span {
+    color: #ffffff;
+  }
+
+  .testimonial-card__video,
+  .testimonial-card__avatar {
+    background: #8d0c1f;
+  }
+
+  .testimonial-card__play {
+    background: #ffffff;
+  }
+
+  .testimonial-card__play::after {
+    border-color: rgba(255, 255, 255, 0.6);
+  }
+
+  .testimonial-card__play svg {
+    fill: #8d0c1f;
+  }
+
+  .testimonials-carousel__dots button {
+    background: rgba(7, 8, 12, 0.24);
+  }
+
+  .testimonials-carousel__dots button.is-active {
+    background: #8d0c1f;
+  }
+}

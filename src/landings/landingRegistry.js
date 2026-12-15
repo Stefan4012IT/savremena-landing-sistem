@@ -2,6 +2,8 @@ import { NajboljaOdlukaLanding } from './najbolja-odluka/NajboljaOdlukaLanding'
 import { defaultLandingData as najboljaOdlukaLandingData } from './najbolja-odluka/landingContent'
 import { BlackFridaySosSgLanding } from './black-friday-sos-sg/BlackFridaySosSgLanding'
 import { defaultLandingData as blackFridaySosSgLandingData } from './black-friday-sos-sg/landingContent'
+import { NewYearSosSgLanding } from './novogodisnja-akcija-sos-sg/NewYearSosSgLanding'
+import { defaultLandingData as newYearSosSgLandingData } from './novogodisnja-akcija-sos-sg/landingContent'
 import { NovoOdeljenjeLanding } from './novo-odeljenje/NovoOdeljenjeLanding'
 import { defaultLandingData as novoOdeljenjeLandingData } from './novo-odeljenje/landingContent'
 import { DesetSlobodnihMestaLanding } from './10-slobodnih-mesta/DesetSlobodnihMestaLanding'
@@ -28,6 +30,9 @@ import { defaultDataContent as praviTrenutakIsSerbianData } from './pravi-trenut
 import { BlackFridayIsLanding } from './black-friday-is/BlackFridayIsLanding'
 import { defaultDataContent as blackFridayIsData } from './black-friday-is/dataContent'
 import { defaultDataContent as blackFridayIsSerbianData } from './black-friday-is/dataContent.sr'
+import { NewYearIsLanding } from './novogodisnja-akcija-is/NewYearIsLanding'
+import { defaultDataContent as newYearIsData } from './novogodisnja-akcija-is/dataContent'
+import { defaultDataContent as newYearIsSerbianData } from './novogodisnja-akcija-is/dataContent.sr'
 import { SoftskillsIsLanding } from './softskills-is/SoftskillsIsLanding'
 import { defaultDataContent as softskillsIsData } from './softskills-is/dataContent'
 import { defaultDataContent as softskillsIsSerbianData } from './softskills-is/dataContent.sr'
@@ -57,6 +62,10 @@ export const landingRegistry = {
   [blackFridaySosSgLandingData.slug]: {
     component: BlackFridaySosSgLanding,
     fallbackData: blackFridaySosSgLandingData,
+  },
+  [newYearSosSgLandingData.slug]: {
+    component: NewYearSosSgLanding,
+    fallbackData: newYearSosSgLandingData,
   },
   [novoOdeljenjeLandingData.slug]: {
     component: NovoOdeljenjeLanding,
@@ -127,6 +136,16 @@ export const landingRegistry = {
   [blackFridayIsSerbianData.slug]: {
     component: BlackFridayIsLanding,
     fallbackData: blackFridayIsSerbianData,
+    useStaticData: true,
+  },
+  [newYearIsData.slug]: {
+    component: NewYearIsLanding,
+    fallbackData: newYearIsData,
+    useStaticData: true,
+  },
+  [newYearIsSerbianData.slug]: {
+    component: NewYearIsLanding,
+    fallbackData: newYearIsSerbianData,
     useStaticData: true,
   },
   [softskillsIsData.slug]: {

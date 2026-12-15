@@ -1,0 +1,221 @@
+@use './layout';
+@use './hero';
+@use './sections';
+@use './black-friday-overview';
+@use './quote-marquee';
+@use './enrollment-cta';
+@use './cards';
+@use './form';
+@use './contact-widget';
+
+.novogodisnja-akcija-is-landing {
+  --sos-yellow: #06234b;
+  --is-yellow: #f7b815;
+  --sos-red: #9d1516;
+  --sos-blue: #06234b;
+  --sos-green: #427042;
+  --sos-ink: #07080c;
+  --is-font-heading: 'Red Hat Display', ui-sans-serif, system-ui, sans-serif;
+  --is-font-body: 'Red Hat Display', ui-sans-serif, system-ui, sans-serif;
+  --color-blue: var(--sos-blue);
+  --color-primary: #07080c;
+  --color-primary-dark: #07080c;
+  --color-red: var(--sos-red);
+  --color-yellow: var(--sos-yellow);
+  --color-green: var(--sos-green);
+  --gradient-brand: var(--sos-yellow);
+  --novogodisnja-akcija-is-landing-container-max: 1600px;
+  --novogodisnja-akcija-is-landing-container-padding: clamp(20px, 4vw, 64px);
+  font-family: var(--is-font-body);
+}
+
+.novogodisnja-akcija-is-landing {
+  p,
+  li,
+  a,
+  input,
+  select,
+  button {
+    font-family: var(--is-font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--is-font-heading);
+    font-weight: 700;
+  }
+
+  .novogodisnja-akcija-is-section-header__eyebrow,
+  .novogodisnja-akcija-is-special-offer__eyebrow {
+    font-family: var(--is-font-heading);
+    font-weight: 600;
+  }
+
+  .novogodisnja-akcija-is-special-conditions,
+  .novogodisnja-akcija-is-testimonial-card {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-info-card__profile,
+  .novogodisnja-akcija-is-benefit-card__image,
+  .novogodisnja-akcija-is-modern-education__image-placeholder,
+  .novogodisnja-akcija-is-enrollment-help__advisor-photo {
+    background: var(--sos-yellow);
+    background-image: none;
+  }
+
+  .novogodisnja-akcija-is-testimonial-card__video,
+  .novogodisnja-akcija-is-testimonial-card__avatar {
+    background: var(--sos-yellow);
+  }
+
+  .novogodisnja-akcija-is-special-conditions h2,
+  .novogodisnja-akcija-is-special-conditions p,
+  .novogodisnja-akcija-is-special-conditions li,
+  .novogodisnja-akcija-is-special-conditions a,
+  .novogodisnja-akcija-is-special-conditions__visual span,
+  .novogodisnja-akcija-is-testimonial-card h3,
+  .novogodisnja-akcija-is-testimonial-card p,
+  .novogodisnja-akcija-is-testimonial-card__video-person,
+  .novogodisnja-akcija-is-testimonial-card__avatar span {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-testimonial-card__body {
+    background: var(--sos-yellow);
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-testimonial-card__body h3,
+  .novogodisnja-akcija-is-testimonial-card__body p {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-scholarship-offer__ribbon {
+    background: var(--sos-yellow);
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-special-offer {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-special-offer__eyebrow,
+  .novogodisnja-akcija-is-special-offer h2 {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-special-offer .novogodisnja-akcija-is-landing-link--light {
+    border-color: #f7b815;
+    background: #f7b815;
+    color: #06234b;
+  }
+
+  .novogodisnja-akcija-is-info-card--direction {
+    background: var(--sos-yellow);
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-info-card--direction .novogodisnja-akcija-is-info-card__title,
+  .novogodisnja-akcija-is-info-card--direction .novogodisnja-akcija-is-info-card__text {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-info-card--direction .novogodisnja-akcija-is-info-card__tag,
+  .novogodisnja-akcija-is-info-card--direction .novogodisnja-akcija-is-info-card__details {
+    color: var(--is-yellow);
+  }
+
+  .novogodisnja-akcija-is-info-card--direction .novogodisnja-akcija-is-info-card__profile span {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-program-choice .novogodisnja-akcija-is-landing-link {
+    border-color: var(--sos-red);
+    background: var(--sos-red);
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-testimonial-card,
+  .novogodisnja-akcija-is-info-card--direction,
+  .novogodisnja-akcija-is-program-choice__logo-card,
+  .novogodisnja-akcija-is-benefit-card {
+    box-shadow: none;
+  }
+
+  .novogodisnja-akcija-is-testimonial-card {
+    border: 1px solid var(--sos-yellow);
+  }
+
+  .novogodisnja-akcija-is-stats-section {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-stats-section__value,
+  .novogodisnja-akcija-is-stats-section__label {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-landing-footer {
+    background: var(--sos-yellow);
+    background-image: none;
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-landing-footer__contact,
+  .novogodisnja-akcija-is-landing-footer__contact span,
+  .novogodisnja-akcija-is-landing-footer__contact a {
+    color: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-special-conditions__visual {
+    border-color: rgba(7, 8, 12, 0.28);
+    background: rgba(7, 8, 12, 0.08);
+  }
+
+  .novogodisnja-akcija-is-testimonial-card__play {
+    background: var(--sos-red);
+  }
+
+  .novogodisnja-akcija-is-testimonial-card__play::after {
+    border-color: rgba(157, 21, 22, 0.34);
+  }
+
+  .novogodisnja-akcija-is-testimonial-card__play svg {
+    fill: #ffffff;
+  }
+
+  .novogodisnja-akcija-is-section-header__title,
+  .novogodisnja-akcija-is-scholarship-offer__headline h2,
+  .novogodisnja-akcija-is-program-choice__content h2,
+  .novogodisnja-akcija-is-enrollment-help h2,
+  .novogodisnja-akcija-is-benefit-card h3,
+  .novogodisnja-akcija-is-scholarship-offer__process-title,
+  .novogodisnja-akcija-is-testimonial-card__footer strong,
+  .novogodisnja-akcija-is-testimonial-card__footer > div:last-child > span {
+    color: #06234b;
+  }
+
+  .novogodisnja-akcija-is-section-header__eyebrow,
+  .novogodisnja-akcija-is-special-offer__eyebrow,
+  .novogodisnja-akcija-is-college-promo__eyebrow,
+  .novogodisnja-akcija-is-school-stage__eyebrow {
+    margin-bottom: 12px;
+    font-size: 22px;
+  }
+
+  .novogodisnja-akcija-is-school-stage__content p.novogodisnja-akcija-is-school-stage__eyebrow {
+    margin-bottom: 12px;
+    font-size: 22px;
+  }
+}

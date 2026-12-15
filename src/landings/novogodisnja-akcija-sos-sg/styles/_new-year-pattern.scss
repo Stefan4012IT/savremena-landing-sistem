@@ -1,0 +1,48 @@
+.landing--novogodisnja-akcija-sos-sg {
+  position: relative;
+  isolation: isolate;
+  background: #ffffff;
+}
+
+.landing--novogodisnja-akcija-sos-sg::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0 clamp(14px, 3vw, 56px);
+  clip-path: polygon(0 0, calc(100% - 76px) 0, 100% 76px, 100% calc(100% - 76px), calc(100% - 76px) 100%, 0 100%);
+  background-color: #ffffff;
+  background-image: url("data:image/svg+xml,%3Csvg width='260' height='260' viewBox='0 0 260 260' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%238d0c1f' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.4' opacity='.075'%3E%3Cpath d='M42 28v28M28 42h28M32 32l20 20M52 32 32 52'/%3E%3Cpath d='m155 20 4 10 10 4-10 4-4 10-4-10-10-4 10-4z'/%3E%3Cpath d='M214 72c0-8 14-8 14 0 0 8-14 8-14 0Zm7 7v12m-7 0h14'/%3E%3Cpath d='m74 134 18-28 18 28H98v18H86v-18zM70 152h44'/%3E%3Cpath d='M177 142v30m-15 0h30m-25-15h20'/%3E%3Ccircle cx='40' cy='207' r='11'/%3E%3Cpath d='M40 196v-7m-5-2h10M93 211l4 10 10 4-10 4-4 10-4-10-10-4 10-4z'/%3E%3Cpath d='M201 216v22m-11-11h22m-18-18 14 14m0-14-14 14'/%3E%3C/g%3E%3C/svg%3E");
+  background-attachment: fixed;
+  box-shadow: 0 18px 42px rgb(46 22 22 / 0.14);
+  content: '';
+  pointer-events: none;
+}
+
+.landing--novogodisnja-akcija-sos-sg > section,
+.landing--novogodisnja-akcija-sos-sg > footer {
+  position: relative;
+  z-index: 1;
+}
+
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-school-intro,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-offer-strip,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-program-choice,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-partner-logos,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-future-skills,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-skills-practice,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-benefits,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-enrollment-help,
+.landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-testimonials {
+  background-color: transparent;
+}
+
+@media (max-width: 760px) {
+  .landing--novogodisnja-akcija-sos-sg {
+    &::before {
+      inset-inline: 8px;
+      clip-path: polygon(0 0, calc(100% - 38px) 0, 100% 38px, 100% calc(100% - 38px), calc(100% - 38px) 100%, 0 100%);
+      background-attachment: scroll;
+      background-size: 220px 220px;
+      box-shadow: 0 12px 28px rgb(46 22 22 / 0.12);
+    }
+  }
+}

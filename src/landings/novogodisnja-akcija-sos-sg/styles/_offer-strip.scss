@@ -1,0 +1,141 @@
+.novogodisnja-akcija-sos-sg-offer-strip {
+  padding: clamp(64px, 8vw, 112px) 0;
+  background: #ffffff;
+  color: #07080c;
+
+  &__inner {
+    display: grid;
+    gap: clamp(36px, 5vw, 64px);
+    width: min(100% - (var(--landing-container-padding) * 2), var(--landing-container-max));
+    margin-inline: auto;
+  }
+
+  &__header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px clamp(32px, 6vw, 96px);
+    max-width: none;
+    align-items: end;
+  }
+
+  &__top {
+    display: block;
+  }
+
+  &__eyebrow {
+    flex: 0 0 100%;
+    margin: 0 0 12px;
+    color: #8d0c1f;
+    font-size: clamp(1.05rem, 1.4vw, 1.22rem);
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  &__title {
+    flex: 0 1 900px;
+    max-width: none;
+    margin: 0;
+    color: #07080c;
+    font-size: clamp(2rem, 4vw, 4rem);
+    line-height: 1.05;
+  }
+
+  &__intro {
+    flex: 1 1 320px;
+    max-width: none;
+    margin: 0;
+    color: #4e5969;
+    font-size: clamp(1rem, 1.3vw, 1.2rem);
+    line-height: 1.6;
+  }
+
+  &__visual {
+    display: flex;
+    align-items: center;
+    min-height: 100%;
+    overflow: hidden;
+  }
+
+  &__visual img {
+    display: block;
+    width: 100%;
+    border-bottom: 2px solid #8d0c1f;
+    object-fit: contain;
+  }
+
+  &__schools {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 0.58fr) minmax(0, 1fr);
+    gap: clamp(18px, 2.5vw, 32px);
+    align-items: stretch;
+  }
+
+  &__school {
+    display: grid;
+    gap: 28px;
+    grid-template-rows: 52px 4.4rem 1fr;
+    min-height: 100%;
+    padding: clamp(28px, 4vw, 48px);
+    border-radius: 24px;
+    background: #8d0c1f;
+    box-shadow: 0 16px 32px rgb(152 19 19 / 12%);
+  }
+
+  &__school img {
+    width: auto;
+    max-width: min(100%, 310px);
+    height: 52px;
+    object-fit: contain;
+    object-position: left center;
+  }
+
+  &__school h3 {
+    max-width: 440px;
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1.45rem, 2.2vw, 2rem);
+    line-height: 1.1;
+  }
+
+  &__school p {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(1rem, 1.25vw, 1.15rem);
+    line-height: 1.62;
+  }
+}
+
+@media (max-width: 1919px) {
+  .novogodisnja-akcija-sos-sg-offer-strip {
+    &__header {
+      flex-direction: column;
+      align-items: stretch;
+      max-width: 900px;
+    }
+
+    &__title,
+    &__intro {
+      flex-basis: auto;
+    }
+  }
+}
+
+@media (max-width: 760px) {
+  .novogodisnja-akcija-sos-sg-offer-strip {
+    &__top,
+    &__schools {
+      grid-template-columns: 1fr;
+    }
+
+    &__visual {
+      width: 75%;
+      min-height: 220px;
+      margin-inline: auto;
+    }
+
+    &__school {
+      padding: 28px;
+      border-radius: 18px;
+    }
+  }
+}

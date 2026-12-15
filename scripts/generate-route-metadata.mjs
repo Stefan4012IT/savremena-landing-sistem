@@ -26,6 +26,8 @@ import { defaultLandingData as lifeskillsSos } from '../src/landings/lifeskills-
 import { defaultLandingData as blackFridaySosSg } from '../src/landings/black-friday-sos-sg/landingContent.js'
 import { defaultDataContent as blackFridayIs } from '../src/landings/black-friday-is/dataContent.js'
 import { defaultDataContent as blackFridayIsSerbian } from '../src/landings/black-friday-is/dataContent.sr.js'
+import { defaultDataContent as newYearIs } from '../src/landings/novogodisnja-akcija-is/dataContent.js'
+import { defaultDataContent as newYearIsSerbian } from '../src/landings/novogodisnja-akcija-is/dataContent.sr.js'
 import { defaultLandingData as praviTrenutakSosSg } from '../src/landings/pravi-trenutak-sos-sg/landingContent.js'
 import { defaultDataContent as praviTrenutakIs } from '../src/landings/pravi-trenutak-is/dataContent.js'
 import { defaultDataContent as praviTrenutakIsSerbian } from '../src/landings/pravi-trenutak-is/dataContent.sr.js'
@@ -60,6 +62,8 @@ const landingData = [
   blackFridaySosSg,
   blackFridayIs,
   blackFridayIsSerbian,
+  newYearIs,
+  newYearIsSerbian,
   praviTrenutakSosSg,
   praviTrenutakIs,
   praviTrenutakIsSerbian,

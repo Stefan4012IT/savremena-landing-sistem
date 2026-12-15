@@ -1,0 +1,86 @@
+@use './hero';
+@use './paper-background';
+@use './snow';
+@use './contact-widget';
+@use './school-intro';
+@use './photo-marquee';
+@use './offer-strip';
+@use './quote-marquee';
+@use './future-skills';
+@use './skills-practice';
+@use './available-seats';
+@use './form';
+@use './partners';
+@use './program-choice';
+@use './stats';
+@use './benefits';
+@use './enrollment-cta';
+@use './testimonials';
+@use './enrollment-help';
+@use './footer';
+
+@media (min-width: 981px) {
+  .landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-partner-logos:not(.novogodisnja-akcija-sos-sg-hero):not(.novogodisnja-akcija-sos-sg-footer) {
+    padding-bottom: 96px;
+  }
+
+  .landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-future-skills {
+    padding-bottom: 96px;
+  }
+
+  .landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-benefits {
+    padding-block: 96px;
+  }
+
+  .landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-enrollment-help {
+    padding-top: 0;
+    padding-bottom: 96px;
+  }
+
+  .landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-stats:not(.novogodisnja-akcija-sos-sg-hero):not(.novogodisnja-akcija-sos-sg-footer) {
+    padding-block: 48px;
+  }
+
+  .landing--novogodisnja-akcija-sos-sg > .novogodisnja-akcija-sos-sg-testimonials:not(.novogodisnja-akcija-sos-sg-hero):not(.novogodisnja-akcija-sos-sg-footer) {
+    padding-bottom: 96px;
+  }
+}
+
+@media (max-width: 980px) {
+  .novogodisnja-akcija-sos-sg-available-seats,
+  .novogodisnja-akcija-sos-sg-partner-logos,
+  .novogodisnja-akcija-sos-sg-future-skills,
+  .novogodisnja-akcija-sos-sg-enrollment-help,
+  .novogodisnja-akcija-sos-sg-testimonials {
+    padding-top: 0;
+    padding-bottom: 56px;
+  }
+
+  .novogodisnja-akcija-sos-sg-program-choice {
+    padding-block: 56px;
+  }
+
+  .novogodisnja-akcija-sos-sg-enrollment-help {
+    padding-bottom: 56px;
+  }
+
+  .novogodisnja-akcija-sos-sg-future-skills {
+    padding-top: 56px;
+  }
+
+  .novogodisnja-akcija-sos-sg-benefits {
+    padding-block: 56px;
+  }
+
+  .novogodisnja-akcija-sos-sg-testimonials {
+    padding-top: 56px;
+  }
+
+  .novogodisnja-akcija-sos-sg-partner-logos {
+    padding-top: 0;
+  }
+
+  .novogodisnja-akcija-sos-sg-waiting-list {
+    padding-top: 56px;
+  }
+}
