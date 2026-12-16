@@ -1,0 +1,59 @@
+.novogodisnja-akcija-is-photo-marquee {
+  --marquee-height: 644px;
+  --marquee-image-width: 2050px;
+  --marquee-duration: 20.5s;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  min-height: var(--marquee-height);
+  overflow: hidden;
+  padding: 48px 20px 80px;
+  background: #082347;
+  color: #ffffff;
+
+  &__background {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background: url('https://sr.international-school.edu.rs/wp-content/uploads/2024/09/slider-box-8.jpg') repeat-x left center / var(--marquee-image-width) var(--marquee-height);
+    animation: novogodisnja-akcija-is-photo-pan var(--marquee-duration) linear infinite;
+  }
+
+  &__content {
+    max-width: 960px;
+    text-align: center;
+  }
+
+  &__content img {
+    display: block;
+    margin: 0 auto 32px;
+    width: 80px;
+    height: 80px;
+  }
+
+  &__content h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 700;
+    line-height: 1.15;
+  }
+
+  @media (max-width: 1199px) {
+    --marquee-height: 476px;
+    --marquee-image-width: 1515.22px;
+    --marquee-duration: 15.1522s;
+  }
+
+  @media (max-width: 959px) {
+    --marquee-height: 350px;
+    --marquee-image-width: 1114.13px;
+    --marquee-duration: 11.1413s;
+  }
+}
+
+@keyframes novogodisnja-akcija-is-photo-pan {
+  from { background-position-x: 0; }
+  to { background-position-x: calc(-1 * var(--marquee-image-width)); }
+}

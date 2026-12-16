@@ -29,8 +29,12 @@ function EventStrip({ hero, isEnglish, className = '' }) {
 }
 
 function renderCampaignParagraph(paragraph, isEnglish) {
-  const emphasisPattern = isEnglish ? /(37%|only today)/g : /(37%|još samo danas|posebne uslove upisa\.)/g
-  const emphasizedParts = new Set(isEnglish ? ['37%', 'only today'] : ['37%', 'još samo danas', 'posebne uslove upisa.'])
+  const emphasisPattern = isEnglish
+    ? /(37%|only today|special enrolment terms)/g
+    : /(37%|još samo danas|posebne uslove upisa\.)/g
+  const emphasizedParts = new Set(isEnglish
+    ? ['37%', 'only today', 'special enrolment terms']
+    : ['37%', 'još samo danas', 'posebne uslove upisa.'])
 
   return paragraph.split(emphasisPattern).map((part, index) => (
     emphasizedParts.has(part)
@@ -75,7 +79,7 @@ export function HeroSection() {
         </div>
       </header>
       <div className="novogodisnja-akcija-is-hero__inner">
-        <div className="novogodisnja-akcija-is-hero__content" aria-label={isEnglish ? 'This is an investment in your child’s international future' : 'Ovo je investicija u internacionalnu budućnost vašeg deteta'}>
+        <div className="novogodisnja-akcija-is-hero__content" aria-label={isEnglish ? 'New Year offer for Cambridge education' : 'Ovo je investicija u internacionalnu budućnost vašeg deteta'}>
           <h1 className="novogodisnja-akcija-is-hero__title">
             {hero.titleLines.length === 1 && !hero.titleLines[0].emphasis
               ? renderTitle(hero.titleLines[0].text, hero.titleHighlight)

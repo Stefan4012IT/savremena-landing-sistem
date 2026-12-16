@@ -5,12 +5,12 @@ export const defaultDataContent = {
   slug: 'novogodisnja-akcija-is',
   apiSlug: 'novogodisnja-akcija-is-sr',
   locale: 'sr',
-  name: 'Pravi trenutak | International School',
+  name: 'Novogodišnja akcija | International School',
   seo: {
-    title: 'Black Friday popust do 37% na školarinu | International School',
+    title: 'Novogodišnja akcija: do 37% popusta na školarinu | International School',
     description:
-      'Još samo danas ostvarite popust do 37% na školarinu u International Schoolu. Izaberite međunarodno Cambridge obrazovanje za budućnost vašeg deteta.',
-    ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_og_jos_samo_danas_1200x628-srb.jpg',
+      'Prijavite se do 8. januara i ostvarite do 37% popusta na školarinu u International Schoolu. Poklonite detetu Cambridge obrazovanje na engleskom jeziku.',
+    ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/12/og_is_novogodisnja_1200x628.jpg',
   },
   hero: {
     ...baseDataContent.hero,

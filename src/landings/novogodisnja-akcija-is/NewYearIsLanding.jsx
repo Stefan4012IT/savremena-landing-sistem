@@ -1,5 +1,6 @@
 import { HeroSection } from './components/HeroSection'
 import { EmotionalTurnSection } from './components/EmotionalTurnSection'
+import { PhotoMarqueeSection } from './components/PhotoMarqueeSection'
 import { BlackFridayOverviewSection } from './components/BlackFridayOverviewSection'
 import { QuoteMarqueeSection } from './components/QuoteMarqueeSection'
 import { ModernEducationSection } from './components/ModernEducationSection'
@@ -29,6 +30,7 @@ export function NewYearIsLanding({ data }) {
         <HeroSection />
         {showCanvasPreview ? <CanvasBackgroundPreview /> : null}
         <EmotionalTurnSection />
+        <PhotoMarqueeSection />
         <BlackFridayOverviewSection />
         <QuoteMarqueeSection />
         <ModernEducationSection />
