@@ -8,11 +8,15 @@ const defaultSeoDescription = 'Savremeno obrazovanje za sigurnu budućnost učen
 
 const faviconPackages = {
   IS: 'favicon_io_IS',
+  SEG: 'favicon_io_SOS-SG',
   default: 'favicon_io_SOS-SG',
 }
 
 const faviconFiles = [
   { rel: 'apple-touch-icon', href: 'apple-touch-icon.png' },
+  { rel: 'icon', type: 'image/svg+xml', href: 'favicon.svg' },
+  { rel: 'icon', type: 'image/png', sizes: '96x96', href: 'favicon-96x96.png' },
+  { rel: 'icon', type: 'image/png', sizes: '48x48', href: 'favicon-48x48.png' },
   { rel: 'icon', type: 'image/png', sizes: '32x32', href: 'favicon-32x32.png' },
   { rel: 'icon', type: 'image/png', sizes: '16x16', href: 'favicon-16x16.png' },
   { rel: 'shortcut icon', href: 'favicon.ico' },
@@ -31,7 +35,12 @@ function getCurrentSlug() {
 }
 
 function getFaviconPackage(brandScope) {
-  return String(brandScope).trim().toUpperCase() === 'IS' ? faviconPackages.IS : faviconPackages.default
+  const scope = String(brandScope).trim().toUpperCase()
+
+  if (scope === 'IS') return faviconPackages.IS
+  if (['SOS', 'SG', 'SOS+SG'].includes(scope)) return faviconPackages.SEG
+
+  return faviconPackages.default
 }
 
 function getInstitutionName(brandScope) {

@@ -6,7 +6,7 @@
   isolation: isolate;
   overflow: visible;
   background-color: var(--is-hero-blue);
-  background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_temp_background.jpg');
+  background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_hero_011.jpg');
   background-position: right top;
   background-repeat: no-repeat;
   background-size: cover;
@@ -281,6 +281,14 @@
   &__form-panel .novogodisnja-akcija-is-lead-form--hero button {
     background: var(--is-hero-yellow);
     color: var(--is-hero-blue);
+  }
+}
+
+@media (max-width: 1040px) {
+  .novogodisnja-akcija-is-hero__mobile-layer-wrap {
+    width: 50vw !important;
+    margin: 0 auto !important;
+    margin-left: auto !important;
   }
 }
 
@@ -641,10 +649,193 @@
   }
 }
 
+@media (max-width: 992px) {
+  .novogodisnja-akcija-is-hero .novogodisnja-akcija-is-hero__campaign-copy {
+    width: 100%;
+  }
+}
+
 @media (min-width: 992px) and (max-width: 1040px) {
   .novogodisnja-akcija-is-hero__title {
     width: 100%;
     max-width: 100%;
+  }
+}
+
+@media (max-width: 1040px) {
+  .novogodisnja-akcija-is-hero {
+    background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_bacground_hero_mob.jpg') !important;
+  }
+
+  .novogodisnja-akcija-is-hero .novogodisnja-akcija-is-hero__campaign-copy {
+    width: 100% !important;
+    max-width: none;
+  }
+}
+
+@media (max-width: 776px) {
+  .novogodisnja-akcija-is-hero__mobile-layer-wrap {
+    position: relative;
+    isolation: isolate;
+    width: 70vw !important;
+    margin: 0 calc(50% - 50vw) 0 auto !important;
+    margin-left: auto !important;
+    justify-self: end;
+    overflow: hidden;
+  }
+
+  .novogodisnja-akcija-is-hero__mobile-layer-wrap::after {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+    width: 22%;
+    height: 15%;
+    background: radial-gradient(ellipse at 0% 100%, rgba(6, 35, 75, 0.84), transparent 72%);
+    content: '';
+    pointer-events: none;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+}
+
+@media (max-width: 500px) {
+  .novogodisnja-akcija-is-hero__mobile-layer-wrap {
+    width: 100vw !important;
+    margin: 0 !important;
+    margin-left: calc(50% - 50vw) !important;
+    justify-self: auto;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1040px) {
+  .novogodisnja-akcija-is-hero {
+    min-height: 600px !important;
+    z-index: 5;
+    overflow: visible !important;
+    background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_hero_011.jpg') !important;
+  }
+
+  .novogodisnja-akcija-is-hero__inner {
+    min-height: 600px !important;
+    padding-bottom: 160px;
+  }
+
+  .novogodisnja-akcija-is-hero__mobile-layer-wrap {
+    display: none !important;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel {
+    position: absolute !important;
+    z-index: 20;
+    right: auto !important;
+    bottom: 0 !important;
+    left: 20px !important;
+    width: min(640px, calc(100% - 40px)) !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    transform: translateY(50%) !important;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__header {
+    margin-bottom: 10px;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__header h2 {
+    font-size: 1.35rem;
+  }
+
+  .novogodisnja-akcija-is-landing .novogodisnja-akcija-is-scholarship-offer {
+    padding-top: 220px !important;
+  }
+}
+
+@media (min-width: 776px) and (max-width: 991px) {
+  .novogodisnja-akcija-is-hero {
+    min-height: 700px !important;
+    z-index: 5;
+    overflow: visible !important;
+    background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_hero_011.jpg') !important;
+  }
+
+  .novogodisnja-akcija-is-hero__inner {
+    min-height: 700px !important;
+    padding-bottom: 160px;
+  }
+
+  .novogodisnja-akcija-is-hero__title {
+    width: 50% !important;
+    max-width: 50% !important;
+    font-size: clamp(2.3rem, 3.8vw, 3rem) !important;
+  }
+
+  .novogodisnja-akcija-is-hero__subtitle {
+    width: 40% !important;
+    max-width: 40% !important;
+    font-size: clamp(1.2rem, 2vw, 1.55rem) !important;
+  }
+
+  .novogodisnja-akcija-is-hero .novogodisnja-akcija-is-hero__campaign-copy {
+    width: 70% !important;
+    max-width: 70% !important;
+  }
+
+  .novogodisnja-akcija-is-hero__mobile-layer-wrap {
+    display: none !important;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel {
+    position: absolute !important;
+    z-index: 20;
+    right: auto !important;
+    bottom: 0 !important;
+    left: 20px !important;
+    width: min(560px, calc(100% - 40px)) !important;
+    margin: 0 !important;
+    padding: 16px !important;
+    transform: translateY(50%) !important;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form--hero {
+    gap: 10px;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__header {
+    gap: 4px;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__header h2 {
+    font-size: 1.2rem;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__header p {
+    font-size: 0.82rem;
+    line-height: 1.25;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__row {
+    gap: 8px;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form__row--phone {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form input,
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form select {
+    min-height: 40px;
+    padding: 7px 10px;
+    font-size: 0.84rem;
+  }
+
+  .novogodisnja-akcija-is-hero__form-panel .novogodisnja-akcija-is-lead-form button {
+    min-height: 40px;
+    padding: 8px 18px;
+    font-size: 0.88rem;
+  }
+
+  .novogodisnja-akcija-is-landing .novogodisnja-akcija-is-scholarship-offer {
+    padding-top: 200px !important;
   }
 }
 
@@ -909,6 +1100,16 @@
     font-weight: 950;
   }
 
+  &__subtitle {
+    width: 45%;
+    margin: 0;
+    color: var(--is-hero-yellow);
+    font-family: inherit;
+    font-size: 2rem;
+    font-weight: 900;
+    line-height: 1.08;
+  }
+
   &__title-line {
     display: block;
     white-space: nowrap;
@@ -933,6 +1134,7 @@
   }
 
   &__campaign-copy strong {
+    color: var(--is-hero-yellow);
     font-weight: 900;
   }
 }
@@ -1081,6 +1283,12 @@
       text-align: left;
     }
 
+    &__subtitle {
+      width: 100%;
+      max-width: 720px;
+      font-size: clamp(1.3rem, 4.6vw, 2.1rem);
+    }
+
     &__campaign-copy {
       width: 100%;
       max-width: 760px;
@@ -1130,7 +1338,7 @@
 }
 
 .novogodisnja-akcija-is-hero--en {
-  background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_temp_background.jpg');
+  background-image: url('https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_hero_011.jpg');
 }
 
 .novogodisnja-akcija-is-hero__background-image,
@@ -1180,7 +1388,8 @@
 
     &__content {
       position: static;
-      display: block;
+      display: grid;
+      gap: clamp(16px, 2vw, 24px);
       width: 100%;
       max-width: none;
       text-align: left;
@@ -1188,10 +1397,17 @@
     }
 
     &__title {
+      order: initial;
       max-width: 100%;
       margin: 0;
       font-size: clamp(2.35rem, 8.4vw, 5.6rem);
       text-align: left;
+    }
+
+    &__subtitle,
+    &__mobile-layer-wrap,
+    &__campaign-copy {
+      order: initial;
     }
 
     &__title-line:first-child {
@@ -1209,9 +1425,14 @@
     &__mobile-layer-wrap {
       display: block;
       width: 100vw;
-      margin: 20px 0 0;
-      border-bottom: 3px solid var(--is-hero-yellow);
+      margin: 0;
+      border-bottom: 1px solid var(--is-hero-yellow);
       margin-left: calc(50% - 50vw);
+    }
+
+    &__mobile-layer-wrap picture {
+      display: block;
+      width: 100%;
     }
 
     &__mobile-layer-image {

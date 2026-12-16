@@ -29,8 +29,8 @@ function EventStrip({ hero, isEnglish, className = '' }) {
 }
 
 function renderCampaignParagraph(paragraph, isEnglish) {
-  const emphasisPattern = isEnglish ? /(37%|only today)/g : /(37%|još samo danas)/g
-  const emphasizedParts = new Set(isEnglish ? ['37%', 'only today'] : ['37%', 'još samo danas'])
+  const emphasisPattern = isEnglish ? /(37%|only today)/g : /(37%|još samo danas|posebne uslove upisa\.)/g
+  const emphasizedParts = new Set(isEnglish ? ['37%', 'only today'] : ['37%', 'još samo danas', 'posebne uslove upisa.'])
 
   return paragraph.split(emphasisPattern).map((part, index) => (
     emphasizedParts.has(part)
@@ -85,14 +85,18 @@ export function HeroSection() {
                 </span>
               ))}
           </h1>
+          {hero.subtitle ? <h3 className="novogodisnja-akcija-is-hero__subtitle">{hero.subtitle}</h3> : null}
           <div className="novogodisnja-akcija-is-hero__mobile-layer-wrap">
-            <img
-              className="novogodisnja-akcija-is-hero__mobile-layer-image"
-              src={isEnglish
-                ? 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_jos_samo_danas_img_hero.png'
-                : 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is-black-friday-layer-hero-mob.png'}
-              alt=""
-            />
+            <picture>
+              <source media="(max-width: 1040px)" srcSet="https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_background_hero_img.png" />
+              <img
+                className="novogodisnja-akcija-is-hero__mobile-layer-image"
+                src={isEnglish
+                  ? 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_jos_samo_danas_img_hero.png'
+                  : 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is-black-friday-layer-hero-mob.png'}
+                alt=""
+              />
+            </picture>
           </div>
           <div className="novogodisnja-akcija-is-hero__campaign-copy">
             {hero.copyParagraphs?.map((paragraph) => (

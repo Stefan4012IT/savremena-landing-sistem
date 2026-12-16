@@ -15,15 +15,15 @@ export const defaultDataContent = {
   hero: {
     ...baseDataContent.hero,
     titleLines: [
-      { text: 'Poklonite svom detetu internacionalno Cambridge obrazovanje' },
+      { text: 'Donesite najpametniju novogodišnju odluku!' },
     ],
-    titleHighlight: 'Cambridge obrazovanje',
+    subtitle: 'Ove praznične sezone poklonite svom detetu više od poklona.',
     eventDate: 'JOŠ SAMO DANAS',
     eventDescriptionStart: 'Upišite dete u International School i ostvarite popust do ',
     eventDescriptionEmphasis: '37% na školarinu.',
     copyParagraphs: [
-      'Nova godina je vreme za donošenje važnih odluka koje život menjaju nabolje.',
-      'Sada je baš zbog toga idealan trenutak da svom detetu poklonite najvredniji novogodišnji poklon: internacionalno Cambridge obrazovanje na engleskom jeziku po najpovoljnijim uslovima.',
+      'Izaberite internacionalno Cambridge obrazovanje na engleskom jeziku koje će vašem detetu omogućiti da razvija svoje talente, ostvari ambicije i stekne međunarodno priznate kvalifikacije za nastavak školovanja na prestižnim svetskim univerzitetima.',
+      'International School vam je povodom praznika pripremio posebne uslove upisa.',
     ],
     titleFirstLine: 'Upis za',
     titleSecondLine: '2027/28. je u',
@@ -67,7 +67,7 @@ export const defaultDataContent = {
   blackFridayOverview: {
     title: 'Najmoderniji obrazovni sistem za globalne lidere',
     intro: 'International School je Future Ready School, koji spaja najbolje svetske obrazovne prakse i tehnologiju kako bi učenicima pružio vrhunsko obrazovanje i pripremio ih za uspeh u globalnom svetu. Sa akreditacijom Cambridge univerziteta i prestižnim Global Perspectives programom, International School se izdvaja kao idealan izbor za roditelje koji žele najbolje za svoju decu.',
-    imageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/11/is_image_002.png',
+    imageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/12/is_novogodisnja_deca_001.png',
     features: [
       {
         title: 'Inspirativno okruženje za razvoj talenata',
