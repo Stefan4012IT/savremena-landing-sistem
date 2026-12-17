@@ -13,7 +13,7 @@ export const landingData = {
   },
   hero: {
     titlePrefix: 'Obezbedite svom detetu najvredniji novogodišnji poklon',
-    titleBold: ['najvredniji'],
+    titleBold: ['detetu najvredniji novogodišnji poklon'],
     titleEmphasis: '',
     titleContinuation: '',
     subtitle: '',

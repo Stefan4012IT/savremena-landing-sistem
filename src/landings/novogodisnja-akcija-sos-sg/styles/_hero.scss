@@ -101,7 +101,7 @@
   h1 {
     display: grid;
     justify-items: start;
-    max-width: 50%;
+    max-width: 60%;
     margin: 0;
     color: #ffffff;
     font-size: 4.6rem;
@@ -140,6 +140,15 @@
   &__title-bold {
     color: #ffa700;
     font-weight: 950;
+  }
+
+  &__title-heavy {
+    color: inherit;
+    font-weight: 950;
+  }
+
+  &__title-heavy span {
+    color: #ffa700;
   }
 
   &__subtitle {
@@ -537,17 +546,18 @@
 
 @media (max-width: 499px) {
   .novogodisnja-akcija-sos-sg-hero {
-    background-image: url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sos-sg_novogodisnja_hero_500x1500.jpg');
-    background-position: 50% 50%;
+    background-image: url('https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sos-sg_novogodisnja_hero_500x2000.jpg');
+    background-position: 50% 0%;
     background-size: cover;
     background-repeat: no-repeat;
 
     h1 {
+      font-size: 40px;
       line-height: 1;
     }
 
     &__copy {
-      margin-top: 720px;
+      margin-top: 420px;
     }
   }
 }

@@ -18,6 +18,15 @@ function renderHighlightedText(text, highlights = [], className = 'highlight') {
   ))
 }
 
+function renderHeroTitle(text) {
+  const phrase = 'detetu najvredniji novogodišnji poklon'
+  const [before, after] = text.split(phrase)
+
+  if (after === undefined) return text
+
+  return <>{before}<strong className="novogodisnja-akcija-sos-sg-hero__title-heavy">detetu <span>najvredniji</span> novogodišnji poklon</strong>{after}</>
+}
+
 export function HeroSection() {
   const { hero } = useLandingData()
 
@@ -35,7 +44,7 @@ export function HeroSection() {
       <div className="novogodisnja-akcija-sos-sg-hero__inner">
         <div className="novogodisnja-akcija-sos-sg-hero__content">
           <h1>
-            <span className="novogodisnja-akcija-sos-sg-hero__title-prefix">{renderHighlightedText(hero.titlePrefix, hero.titleBold, 'title-bold')}</span>
+            <span className="novogodisnja-akcija-sos-sg-hero__title-prefix">{renderHeroTitle(hero.titlePrefix)}</span>
             <span className="novogodisnja-akcija-sos-sg-hero__title-emphasis">{hero.titleEmphasis}</span>
             <span className="novogodisnja-akcija-sos-sg-hero__title-continuation">{hero.titleContinuation}</span>
           </h1>
