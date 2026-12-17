@@ -285,7 +285,7 @@ export const landingData = {
     phoneLabel: 'Telefon',
     childAgePlaceholder: 'Uzrast deteta',
     childAgeLabel: 'Uzrast deteta',
-    formName: 'black-friday',
+    formName: 'novogodisnja-akcija-sos-sg',
     submitLabel: 'Pošaljite prijavu',
     successTitle: 'Prijava je poslata',
     successMessage: 'Hvala vam. Naš tim za upis će vas uskoro kontaktirati.',
