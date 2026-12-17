@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/generate-route-metadata.mjs && cp dist/index.html dist/404.html",
+    "build": "VITE_STRAPI_URL=https://backend-strapi-production-c3d1.up.railway.app vite build && node scripts/generate-route-metadata.mjs && cp dist/index.html dist/404.html",
     "start": "serve dist -l tcp://0.0.0.0:${PORT:-4173}",
     "lint": "eslint .",
     "preview": "vite preview",

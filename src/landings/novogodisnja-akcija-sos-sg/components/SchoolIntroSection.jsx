@@ -23,7 +23,7 @@ export function SchoolIntroSection() {
         </div>
         <div className="novogodisnja-akcija-sos-sg-school-intro__visual">
           <img
-            src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/black_friday_landing_img_002.jpg"
+            src="https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sos-sg_novogodisnja_intro_img.jpg"
             alt=""
           />
         </div>

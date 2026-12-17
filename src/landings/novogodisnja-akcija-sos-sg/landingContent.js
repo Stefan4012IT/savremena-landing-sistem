@@ -2,14 +2,14 @@ import { testimonials as novoOdeljenjeTestimonialCards } from '../novo-odeljenje
 
 export const landingData = {
   slug: 'novogodisnja-akcija',
-  name: 'Pravi trenutak — SOS + SG',
+  name: 'Novogodišnja akcija | Savremena',
   brandScope: 'SOS+SG',
   gtmId: 'GTM-PDD7NJ3',
   seo: {
-    title: 'Black Friday popust do 42% na školarinu | Savremena',
+    title: 'Novogodišnja akcija: do 40% popusta na školarinu | Savremena',
     description:
-      'Do 30. novembra ostvarite ekskluzivni popust do 42% na školarinu u Savremenoj osnovnoj školi i Savremenoj gimnaziji.',
-    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/11/og_bf_sos-sg-jos-danas-1200x628-3.jpg',
+      'Prijavite se do 5. januara i ostvarite do 40% popusta na školarinu u Savremenoj osnovnoj školi ili Savremenoj gimnaziji. Poklonite detetu savremeno obrazovanje i sigurniji put ka budućnosti.',
+    ogImageUrl: 'https://www.savremena-osnovna.edu.rs/wp-content/uploads/2026/12/sos-sg_og_novogodisnja_1200x628.jpg',
   },
   hero: {
     titlePrefix: 'Obezbedite svom detetu najvredniji novogodišnji poklon',
