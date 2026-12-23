@@ -94,8 +94,10 @@ For JS changes, inspect the production HTML asset and confirm the expected strin
 
 The source repository is currently too large for Railway's code-snapshot upload (about 185 MB). The reliable production flow is to build locally and upload only the generated `dist` package (about 13 MB). This deploys only the `Frontend` service; it does not deploy `backend/`.
 
+Vite embeds `VITE_STRAPI_URL` at build time. The prebuilt package MUST be built with the production API URL; Railway runtime variables cannot repair a missing value in compiled JavaScript. Without it both forms throw `Lead webhook API URL is not configured.` Verify that the built JS contains the production backend URL before uploading.
+
 ```sh
-npm run build
+VITE_STRAPI_URL=https://backend-strapi-production-c3d1.up.railway.app npm run build
 DEPLOY_DIR="$(mktemp -d /private/tmp/savremena-static-deploy.XXXXXX)"
 cp -a dist "$DEPLOY_DIR/dist"
 cat > "$DEPLOY_DIR/package.json" <<'EOF'

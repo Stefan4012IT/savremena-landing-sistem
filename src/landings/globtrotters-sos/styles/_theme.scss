@@ -1,0 +1,33 @@
+.globtrotters-sos.landing--globtrotters-sos {
+  --color-primary: #082347;
+  --color-primary-dark: #082347;
+  --color-blue: #092f68;
+  --color-yellow: #ffa707;
+  --color-text: #082347;
+  --color-muted: #082347;
+
+  h2 { font-weight: 900; }
+  .globtrotters-sos__event-copy > h2,
+  .globtrotters-sos__why h2,
+  .globtrotters-sos__final h2 { font-size: clamp(2rem, 4vw, 4rem); line-height: 1.05; }
+  .globtrotters-sos__eyebrow { color: #ffa707; font-size: clamp(1.05rem, 1.4vw, 1.22rem); font-weight: 800; letter-spacing: 0; }
+  .globtrotters-sos__event-copy > p:not(.globtrotters-sos__eyebrow):not(.globtrotters-sos__subtitle),
+  .globtrotters-sos__why p:not(.globtrotters-sos__eyebrow) { color: #082347; font-size: clamp(1.05rem, 1.4vw, 1.22rem); line-height: 1.5; }
+  .globtrotters-sos__button { border-radius: 20px; font-size: 1rem; font-weight: 900; }
+  .globtrotters-sos__final .globtrotters-sos__button--light { border-color: #ffa707; background: #ffa707; color: #082347; }
+  .globtrotters-sos__speaker-name,
+  .globtrotters-sos__subtitle,
+  .globtrotters-sos__why a { color: #082347; }
+
+  @media (min-width: 981px) {
+    > .globtrotters-sos-partner-logos { padding-bottom: 96px; }
+    > .globtrotters-sos-enrollment-help { padding-top: 0; padding-bottom: 96px; }
+    > .globtrotters-sos-stats { padding-block: 48px; }
+  }
+  @media (max-width: 980px) {
+    .globtrotters-sos-partner-logos,
+    .globtrotters-sos-enrollment-help,
+    .globtrotters-sos-testimonials { padding-top: 0; padding-bottom: 56px; }
+    .globtrotters-sos-partner-logos { padding-top: 56px; }
+  }
+}

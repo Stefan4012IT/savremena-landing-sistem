@@ -32,6 +32,7 @@ import { defaultLandingData as praviTrenutakSosSg } from '../src/landings/pravi-
 import { defaultDataContent as praviTrenutakIs } from '../src/landings/pravi-trenutak-is/dataContent.js'
 import { defaultDataContent as praviTrenutakIsSerbian } from '../src/landings/pravi-trenutak-is/dataContent.sr.js'
 import { defaultLandingData as parentEducation } from '../src/landings/besplatna-edukacija-za-roditelje/landingContent.js'
+import { defaultLandingData as globtrotters } from '../src/landings/globtrotters-sos/landingContent.js'
 
 const distDirectory = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', 'dist')
 const templatePath = path.join(distDirectory, 'index.html')
@@ -68,6 +69,12 @@ const landingData = [
   praviTrenutakIs,
   praviTrenutakIsSerbian,
   parentEducation,
+  globtrotters,
+  {
+    ...globtrotters,
+    slug: `${globtrotters.slug}/hvala`,
+    seo: { ...globtrotters.seo, title: 'Prijava je primljena | Globtrotters' },
+  },
   {
     ...parentEducation,
     slug: `${parentEducation.slug}/hvala`,

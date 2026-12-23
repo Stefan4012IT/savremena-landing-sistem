@@ -51,6 +51,9 @@ import { defaultLandingData as lifeskillsSosLandingData } from './lifeskills-sos
 import { PraviTrenutakSosSgLanding } from './pravi-trenutak-sos-sg/PraviTrenutakSosSgLanding'
 import { defaultLandingData as praviTrenutakSosSgLandingData } from './pravi-trenutak-sos-sg/landingContent'
 import { ParentEducationLanding } from './besplatna-edukacija-za-roditelje/ParentEducationLanding'
+import { GlobtrottersSosLanding } from './globtrotters-sos/GlobtrottersSosLanding'
+import { GlobtrottersSosThankYou } from './globtrotters-sos/GlobtrottersSosThankYou'
+import { defaultLandingData as globtrottersSosLandingData } from './globtrotters-sos/landingContent'
 import { ParentEducationThankYou } from './besplatna-edukacija-za-roditelje/ParentEducationThankYou'
 import { defaultLandingData as parentEducationLandingData } from './besplatna-edukacija-za-roditelje/landingContent'
 
@@ -197,6 +200,16 @@ export const landingRegistry = {
   [parentEducationLandingData.slug]: {
     component: ParentEducationLanding,
     fallbackData: parentEducationLandingData,
+    useStaticData: true,
+  },
+  [globtrottersSosLandingData.slug]: {
+    component: GlobtrottersSosLanding,
+    fallbackData: globtrottersSosLandingData,
+    useStaticData: true,
+  },
+  [`${globtrottersSosLandingData.slug}/hvala`]: {
+    component: GlobtrottersSosThankYou,
+    fallbackData: globtrottersSosLandingData,
     useStaticData: true,
   },
   [`${parentEducationLandingData.slug}/hvala`]: {
