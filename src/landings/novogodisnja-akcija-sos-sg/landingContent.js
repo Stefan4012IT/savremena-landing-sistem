@@ -265,7 +265,7 @@ export const landingData = {
       'Neka među planovima za 2027. godinu bude i obrazovanje koje odgovara interesovanjima, talentima i ambicijama vašeg deteta.',
     ],
     highlight: 'Uz posebne praznične pogodnosti, sada je pravi trenutak da napravite taj korak.',
-    closing: 'Prijavite se do 5. januara i obezbedite upis po ceni od 383 evra mesečno. Ne čekajte sutra za odluku. Odluka o njihovoj budućnosti se donosi danas.',
+    closing: 'Prijavite se do 5. januara i obezbedite upis po ceni od 407 evra mesečno. Ne čekajte sutra za odluku. Odluka o njihovoj budućnosti se donosi danas.',
     stepsTitle: 'Prijavite svoje dete već sada:',
     steps: [
       'Popunite onlajn-prijavu ili pozovite na 011/40-11-223 i rezervišite mesto po sniženoj ceni.',

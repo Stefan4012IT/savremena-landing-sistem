@@ -4,7 +4,7 @@ import { useLandingData } from '../useLandingData'
 const phoneNumber = '011/40-11-223'
 const phoneHref = 'tel:+381114011223'
 const deadline = '5. januara'
-const price = '383 evra'
+const price = '407 evra'
 
 function renderPhoneLink(text) {
   const [before, after] = text.split(phoneNumber)
