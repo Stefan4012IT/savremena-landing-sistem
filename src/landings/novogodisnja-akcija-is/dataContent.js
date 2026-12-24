@@ -115,7 +115,7 @@ export const defaultDataContent = {
   name: 'New Year Offer | International School',
   seo: {
     title: 'New Year Offer: Up to 37% Off Tuition | International School',
-    description: 'Apply by 8 January and receive up to 37% off tuition at International School. Choose a Cambridge education in English for your child’s future.',
+    description: 'Apply by 5 January and receive up to 37% off tuition at International School. Choose a Cambridge education in English for your child’s future.',
     ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/12/og_is_novogodisnja_1200x628.jpg',
   },
   blackFridayOverview: {
@@ -255,9 +255,9 @@ export const defaultDataContent = {
     title: 'Make the best New Year’s decision',
     paragraphs: [
       'The beginning of the year is the right time to plan for the future and invest in what truly matters. Give your child a modern Cambridge education in English and the opportunity to fulfil their ambitions in an international environment.',
-      'Special New Year enrolment terms at International School are valid until 8 January.',
+      'Special New Year enrolment terms at International School are valid until 5 January.',
     ],
-    highlight: 'Apply by 8 January and receive up to 37% off tuition.',
+    highlight: 'Apply by 5 January and receive up to 37% off tuition.',
     closing: 'As you make plans for 2027, think about the years ahead as well. Choose an education that will open up a wide range of academic and professional opportunities for your child around the world.',
   },
   leadForm: {

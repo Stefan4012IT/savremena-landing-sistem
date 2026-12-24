@@ -9,7 +9,7 @@ export const defaultDataContent = {
   seo: {
     title: 'Novogodišnja akcija: do 37% popusta na školarinu | International School',
     description:
-      'Prijavite se do 8. januara i ostvarite do 37% popusta na školarinu u International Schoolu. Poklonite detetu Cambridge obrazovanje na engleskom jeziku.',
+      'Prijavite se do 5. januara i ostvarite do 37% popusta na školarinu u International Schoolu. Poklonite detetu Cambridge obrazovanje na engleskom jeziku.',
     ogImageUrl: 'https://www.international-school.edu.rs/wp-content/uploads/2026/12/og_is_novogodisnja_1200x628.jpg',
   },
   hero: {
@@ -44,9 +44,9 @@ export const defaultDataContent = {
     title: 'Donesite najbolju novogodišnju odluku',
     paragraphs: [
       'Početak godine je pravo vreme za planiranje budućnosti i ulaganje u ono što je zaista važno. Omogućite svom detetu savremeno Cambridge obrazovanje na engleskom jeziku i priliku da svoje ambicije ostvari u internacionalnom okruženju.',
-      'Posebni novogodišnji uslovi za upis u International School važe do 8. januara.',
+      'Posebni novogodišnji uslovi za upis u International School važe do 5. januara.',
     ],
-    highlight: 'Prijavite se do 8. januara i ostvarite do 37% popusta na školarinu.',
+    highlight: 'Prijavite se do 5. januara i ostvarite do 37% popusta na školarinu.',
     closing: 'Dok pravite planove za 2027. godinu, razmišljajte i o godinama koje dolaze. Izaberite obrazovanje koje će vašem detetu otvoriti brojne akademske i profesionalne mogućnosti širom sveta.',
   },
   emotionalTurn: {
